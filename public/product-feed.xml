@@ -4,7 +4,7 @@
     <title>פארק הצעצועים</title>
     <link>https://parktoys.co.il</link>
     <description>Product feed for פארק הצעצועים</description>
-    <lastBuildDate>Sat, 28 Nov 2026 18:45:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:42:28 GMT</lastBuildDate>
     <item>
       <g:id>5b3b780a-b1eb-40ca-83ce-f4ef8fb932b2</g:id>
       <g:title>סליים מארט עגלת קניות</g:title>
@@ -85,7 +85,7 @@
       <g:link>https://parktoys.co.il/product/chlyph-pvtr-chyph-lw7f6y</g:link>
       <g:item_group_id>554d5491-12b9-4a11-acaa-58fd855db8e2</g:item_group_id>
       <g:image_link>https://parktoys.co.il/assets/product-enhanced-1795519856113-kcolsm.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>120.00 ILS</g:price>
       <g:sale_price>100.00 ILS</g:sale_price>
       <g:condition>new</g:condition>
@@ -100,7 +100,7 @@
       <g:link>https://parktoys.co.il/product/chlyph-pvtr-chyph-lw7f6y</g:link>
       <g:item_group_id>554d5491-12b9-4a11-acaa-58fd855db8e2</g:item_group_id>
       <g:image_link>https://parktoys.co.il/assets/product-enhanced-1795519856113-kcolsm.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>120.00 ILS</g:price>
       <g:sale_price>100.00 ILS</g:sale_price>
       <g:condition>new</g:condition>
@@ -323,7 +323,7 @@
       <g:link>https://parktoys.co.il/product/kpvtsvn-mdryd-4islsd</g:link>
       <g:item_group_id>2bfa270c-4fc3-4080-a895-d931717946e2</g:item_group_id>
       <g:image_link>https://parktoys.co.il/assets/product-enhanced-1795014463994-wwduk7.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>100.00 ILS</g:price>
       <g:sale_price>70.00 ILS</g:sale_price>
       <g:condition>new</g:condition>
@@ -383,7 +383,7 @@
       <g:link>https://parktoys.co.il/product/chlypt-pvtr-mdryd-9c8ee0</g:link>
       <g:item_group_id>d018d9d7-3fce-4670-a842-f01420ab37a6</g:item_group_id>
       <g:image_link>https://parktoys.co.il/assets/product-enhanced-1795012555448-kyukf.webp</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>120.00 ILS</g:price>
       <g:condition>new</g:condition>
       <g:brand>פארק הצעצועים</g:brand>
@@ -397,7 +397,7 @@
       <g:link>https://parktoys.co.il/product/chlypt-pvtr-mdryd-9c8ee0</g:link>
       <g:item_group_id>d018d9d7-3fce-4670-a842-f01420ab37a6</g:item_group_id>
       <g:image_link>https://parktoys.co.il/assets/product-enhanced-1795012555448-kyukf.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>120.00 ILS</g:price>
       <g:condition>new</g:condition>
       <g:brand>פארק הצעצועים</g:brand>
@@ -439,7 +439,7 @@
       <g:link>https://parktoys.co.il/product/chlypt-pvtr-mdryd-9c8ee0</g:link>
       <g:item_group_id>d018d9d7-3fce-4670-a842-f01420ab37a6</g:item_group_id>
       <g:image_link>https://parktoys.co.il/assets/product-enhanced-1795012555448-kyukf.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>120.00 ILS</g:price>
       <g:condition>new</g:condition>
       <g:brand>פארק הצעצועים</g:brand>
@@ -453,7 +453,7 @@
       <g:link>https://parktoys.co.il/product/chlypt-pvtr-mdryd-9c8ee0</g:link>
       <g:item_group_id>d018d9d7-3fce-4670-a842-f01420ab37a6</g:item_group_id>
       <g:image_link>https://parktoys.co.il/assets/product-enhanced-1795012555448-kyukf.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>120.00 ILS</g:price>
       <g:condition>new</g:condition>
       <g:brand>פארק הצעצועים</g:brand>
@@ -2681,7 +2681,7 @@
       <g:link>https://parktoys.co.il/product/chlypt-kdvrgl-argtynh-arvkh-msy-b6mqb1</g:link>
       <g:item_group_id>e9fbc6ff-2b98-4886-a15f-6ee854765bcb</g:item_group_id>
       <g:image_link>https://parktoys.co.il/assets/product-enhanced-1792656806241-h9u5k.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>120.00 ILS</g:price>
       <g:sale_price>99.00 ILS</g:sale_price>
       <g:condition>new</g:condition>
@@ -2696,7 +2696,7 @@
       <g:link>https://parktoys.co.il/product/chlypt-kdvrgl-argtynh-arvkh-msy-b6mqb1</g:link>
       <g:item_group_id>e9fbc6ff-2b98-4886-a15f-6ee854765bcb</g:item_group_id>
       <g:image_link>https://parktoys.co.il/assets/product-enhanced-1792656806241-h9u5k.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>120.00 ILS</g:price>
       <g:sale_price>99.00 ILS</g:sale_price>
       <g:condition>new</g:condition>
@@ -3123,9 +3123,9 @@
       <g:id>948c218f-6d79-4ea6-a22d-5029c9c66b19</g:id>
       <g:title>מצלמה מדפיסה סטיץ</g:title>
       <g:description>• מצלמה דיגיטלית לצילום תמונות ולתיעוד רגעים מהיום־יום • רזולוציית צילום של 48 מגה־פיקסל • אפשרות להקלטת וידאו לצילום סרטונים לצד תמונות • הדפסה מיידית בשחור־לבן ישירות מהמצלמה, ללא צורך במחשב • כרטיס זיכרון בנפח 8GB כלול לשמירת תמונות וסרטונים • 4 גלילי נייר להדפסה כלולים בערכה • 6 טושים צבעוניים לצביעה ולקישוט התמונות המודפסות • רצועת נשיאה לנשיאת המצלמה בנוחות • משלבת צילום ויצירה ומעודדת התבוננות בסביבה וביטוי אישי תכולה ✔ מצלמה דיגיטלית מדפיסה ✔ 4 גלילי נייר להדפסה ✔ 6 טושים צבעוניים ✔ כרטיס זיכרון בנפח 8GB ✔ רצועת נשיאה ✔ כבל USB ✔ הוראות הפעלה</g:description>
-      <g:link>https://parktoys.co.il/product/mtslmh-mdpysh-styts-dfw2gm</g:link>
+      <g:link>https://parktoys.co.il/product/mtslmh-mdpysh-styts-e3wcxc</g:link>
       <g:image_link>https://parktoys.co.il/assets/product-1791729244646-1ovifb.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>139.00 ILS</g:price>
       <g:condition>new</g:condition>
       <g:brand>פארק הצעצועים</g:brand>
@@ -6568,7 +6568,7 @@
       <g:description>מיקרופון עם רמקול ממותג סטיץ עם אורות וצלילים עם חיבור לטלפון</g:description>
       <g:link>https://parktoys.co.il/product/mykrvpvn-am-rmkvlym-styts-jrt23b</g:link>
       <g:image_link>https://parktoys.co.il/assets/product-enhanced-1785939379786-b5br5.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>79.90 ILS</g:price>
       <g:condition>new</g:condition>
       <g:brand>פארק הצעצועים</g:brand>
@@ -10079,7 +10079,7 @@
       <g:description>הכניסו את הקסם של סטיץ&apos; למטבח של הילדים! מטבח משחק מרהיב ומעוצב בהשראת הדמות האהובה מסרטי &quot;לילו וסטיץ&apos;&quot;, המעניק חוויית משחק אינטראקטיבית, עשירה ומלאת דמיון. מה בחבילה? עיצוב צבעוני ומדליק: המטבח מעוטר באיורים של סטיץ&apos; ובצבעי התכלת והכחול המזוהים איתו. אפקטים של אורות וצלילים: להעצמת חוויית הבישול, המטבח כולל פונקציות קוליות ואורות המדמים עבודה במטבח אמיתי. אביזרים נלווים: הערכה כוללת מגוון כלי מטבח ואביזרים המאפשרים לילדים להתחיל &quot;לבשל&quot; מיד (כלי אוכל, סירים, אביזרי הגשה ועוד). מבנה פונקציונלי: המטבח כולל אזור עבודה, כיריים, כיור ואזורי אחסון לכלי המשחק. למה כדאי? פיתוח מיומנויות: מעודד משחקי תפקידים, מפתח את הדמיון, משפר את המוטוריקה העדינה ומלמד על עולם המטבח והאחריות. מתנה מושלמת: פתרון נהדר לימי הולדת או חגים עבור מעריצי סטיץ&apos; הקטנים. איכות ובטיחות: עשוי מחומרים עמידים ואיכותיים המותאמים לילדים.</g:description>
       <g:link>https://parktoys.co.il/product/mtbch-mpvar-avrvt-vtslylym-styts-stitch-9eiwl3</g:link>
       <g:image_link>https://parktoys.co.il/assets/product-enhanced-1784025475405-jgrxmf.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>300.00 ILS</g:price>
       <g:sale_price>249.00 ILS</g:sale_price>
       <g:condition>new</g:condition>
@@ -10431,7 +10431,7 @@
       <g:description>הכניסו את הקסם של דיסני לחדר הילדים עם ספת הישיבה המהודרת בדמותו של סטיץ&apos; (Stitch) האהוב! הספה מושלמת כפריט עיצובי שמוסיף צבע ושמחה לחדר, ומשמשת כפינה אישית ונוחה לילדים למנוחה, קריאת ספרים או צפייה בטלוויזיה. למה הילדים (וההורים) יאהבו אותה? עיצוב אייקוני: דמותו של סטיץ&apos; בעיצוב צבעוני ומדויק שכל ילד וילדה ישמחו לקבל. נוחות מקסימלית: ספה רכה ומרופדת המותאמת במיוחד למבנה הגוף של ילדים, המעניקה תמיכה ונוחות בזמן הישיבה. איכות ללא פשרות: עשויה מחומרים עמידים ואיכותיים שנשמרים לאורך זמן. שדרוג</g:description>
       <g:link>https://parktoys.co.il/product/spt-styts-mhvdrt-lyldym-rkh-mavtsbt-vmpnkt-wx0b9o</g:link>
       <g:image_link>https://parktoys.co.il/assets/product-enhanced-1783513468096-411s78.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>299.00 ILS</g:price>
       <g:condition>new</g:condition>
       <g:brand>סטיץ</g:brand>
@@ -11533,7 +11533,7 @@
       <g:description>סטיץ נידו מגע נעים וכיפי</g:description>
       <g:link>https://parktoys.co.il/product/styts-nydv-7h9mhs</g:link>
       <g:image_link>https://parktoys.co.il/assets/product-enhanced-1782473155809-oq1fb.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>15.00 ILS</g:price>
       <g:condition>new</g:condition>
       <g:brand>פארק הצעצועים</g:brand>
@@ -11547,7 +11547,7 @@
       <g:link>https://parktoys.co.il/product/dysny-styts-bvbt-prvvh-ayntraktybyt-35-sm-2ypatg</g:link>
       <g:image_link>https://parktoys.co.il/assets/product-1782424208499-12jmz.webp</g:image_link>
       <g:additional_image_link>https://parktoys.co.il/assets/product-1782424281689-v3gul.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>399.00 ILS</g:price>
       <g:condition>new</g:condition>
       <g:brand>פארק הצעצועים</g:brand>
