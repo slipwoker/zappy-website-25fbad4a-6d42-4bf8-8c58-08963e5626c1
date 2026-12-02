@@ -16209,6 +16209,43 @@ async function loadRelatedProducts(currentProduct, t) {
     
 /* ZAPPY_INTEGRATION_END unknown:setup_contact_form_emails */
 
+/* ZAPPY_CUSTOM_JS_START:02442ec81541 */
+(function () {
+  function __zappyCustomInit() {
+    try {
+(function(){
+  function fixAnnouncementBar(){
+    var bars = document.querySelectorAll('.zappy-announcement-bar .zappy-announcement-message');
+    bars.forEach(function(el){
+      var t = el.textContent || '';
+      if(t.indexOf('299') !== -1 || t.indexOf('₪299') !== -1){
+        el.textContent = t.replace(/₪299/g, '₪399').replace('299', '399');
+      }
+    });
+  }
+  fixAnnouncementBar();
+  document.addEventListener('DOMContentLoaded', fixAnnouncementBar);
+  window.addEventListener('load', fixAnnouncementBar);
+  // Also run on a short interval to catch any late re-injection
+  var runs = 0;
+  var t = setInterval(function(){
+    fixAnnouncementBar();
+    runs++;
+    if(runs > 20) clearInterval(t);
+  }, 500);
+})();
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:02442ec81541 */
+
 
 /* ZAPPY_PUBLISHED_LIGHTBOX_RUNTIME */
 (function(){
