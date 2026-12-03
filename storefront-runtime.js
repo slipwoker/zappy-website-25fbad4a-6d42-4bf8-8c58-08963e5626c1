@@ -16246,6 +16246,80 @@ async function loadRelatedProducts(currentProduct, t) {
 })();
 /* ZAPPY_CUSTOM_JS_END:02442ec81541 */
 
+/* ZAPPY_CUSTOM_JS_START:7742e04a027c */
+(function () {
+  function __zappyCustomInit() {
+    try {
+(function(){
+  // Promo note visibility: show ONLY when cart has 3+ "חליפה" items.
+  function isSuit(name){ name=(name||'').toLowerCase(); return name.indexOf('חליפ')!==-1 || name.indexOf('חליפה')!==-1; }
+  function countSuits(){
+    var c=0;
+    // 1) localStorage cart data
+    try {
+      var keys=['zappy_cart','zappyCart','cart','zappy_cart_items','zappy-cart','zappyCartItems'];
+      for(var k=0;k<keys.length;k++){
+        var raw=localStorage.getItem(keys[k]);
+        if(!raw) continue;
+        var d=JSON.parse(raw);
+        var arr=Array.isArray(d)?d:(d&&d.items);
+        if(!Array.isArray(arr)) continue;
+        for(var i=0;i<arr.length;i++){
+          var it=arr[i]; if(!it) continue;
+          var nm=it.name||it.title||it.productName||'';
+          var qty=parseInt(it.quantity||it.qty||1,10)||1;
+          if(isSuit(nm)) c+=qty;
+        }
+        return c;
+      }
+    }catch(e){}
+    // 2) rendered DOM
+    var nodes=document.querySelectorAll('.cart-item, [data-cart-item]');
+    nodes.forEach(function(n){ if(isSuit(n.textContent||'')) c++; });
+    // 3) also inspect product titles in drawer/page rows
+    document.querySelectorAll('#cart-items *[class*=title], #cart-drawer-items *[class*=title], .cart-item-title, .cart-item-name').forEach(function(n){
+      if(isSuit(n.textContent||'')) c++;
+    });
+    return c;
+  }
+  function update(){
+    var show = countSuits() >= 3;
+    var notes = document.querySelectorAll('.cart-section .cart-promo-note, .cart-drawer .cart-promo-note');
+    notes.forEach(function(el){
+      el.style.setProperty('display', show ? 'block' : 'none', 'important');
+    });
+  }
+  function init(){
+    update();
+    // hide immediately on parse (before async cart load)
+    var notes=document.querySelectorAll('.cart-promo-note');
+    notes.forEach(function(el){ el.style.setProperty('display','none','important'); });
+    update();
+    var targets=[document.getElementById('cart-items'), document.getElementById('cart-drawer-items')];
+    if(window.MutationObserver){
+      var mo=new MutationObserver(function(){ update(); });
+      targets.forEach(function(t){ if(t) mo.observe(t,{childList:true,subtree:true}); });
+    }
+    // observe the promo notes themselves and cart-count
+    var countEl=document.querySelector('.cart-count');
+    if(countEl && window.MutationObserver){ new MutationObserver(function(){ update(); }).observe(countEl,{childList:true,subtree:true,characterData:true}); }
+    setInterval(update, 600);
+    setTimeout(update,200); setTimeout(update,800); setTimeout(update,2000);
+  }
+  if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded', init); } else { init(); }
+})();
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:7742e04a027c */
+
 
 /* ZAPPY_PUBLISHED_LIGHTBOX_RUNTIME */
 (function(){

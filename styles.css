@@ -27047,6 +27047,10 @@ html body .zappy-category-showcase .cat-product-strip--8 { -webkit-overflow-scro
   opacity: 1 !important;
 }
 }
+
+body .cart-promo-note {
+
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
