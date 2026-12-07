@@ -1,10 +1,58 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-07T15:59:49.467Z",
+  "generated_at": "2026-12-07T16:30:58.625Z",
   "base_url": "https://parktoys.co.il",
   "currency": "ILS",
-  "count": 568,
+  "count": 570,
   "products": [
+    {
+      "id": "ff74bf31-f6e6-4d2d-9653-4c85ca3becb3",
+      "slug": "chlypt-pvtr-pvrtvgl-34gsmm",
+      "name": "חליפת פוטר פורטוגל ",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 100,
+      "base_price": 179,
+      "sale_price": 100,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-enhanced-1796660933179-ryljxi.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/chlypt-pvtr-pvrtvgl-34gsmm",
+      "categories": [
+        "חליפות כדורגל ארוכות לילדים"
+      ],
+      "updated_at": "2026-12-07T16:30:30.251Z"
+    },
+    {
+      "id": "0df48f93-695e-4b99-831c-1b4498798318",
+      "slug": "gyp-mmvna-bmvv-bmw-kvph-x6-j3fu6m",
+      "name": "ג'יפ ממונע במוו BMW קופה X6",
+      "name_translations": {},
+      "description": "",
+      "short_description": "ג'יפ קופה BMW ממונע דגם X6  וולט 12/ 7AH,ג'יפ 4X4 מעוצב חדיש ובצבעי פיינטינג מיוחדים!! בצבעים אפור, שחור וורוד\n\nמושב מרופד מעור, שתי דלתות נפתחות ובנוסף שלט שליטה להורים\nמתאים לגיל: 2-7\nמנוע: 12Vגלגלים: גלגלי אוויר\nמהירות: מ-5 ועד 9 קמ\"ש , זמן הטענה מומלץ 8-10 שעות (לנסיעה רצופה של עד שעתיים שלוש )\nהרכבה: פחות מ-5 דקות",
+      "sku": null,
+      "brand": null,
+      "price": 1199,
+      "base_price": 1199,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-enhanced-1796659933034-7r1318.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/gyp-mmvna-bmvv-bmw-kvph-x6-j3fu6m",
+      "categories": [
+        "גלגלים"
+      ],
+      "updated_at": "2026-12-07T16:20:15.506Z"
+    },
     {
       "id": "765b4462-4a42-451c-86a8-89b838ae57be",
       "slug": "chlypt-chvrp-pvrtvgl-rshmy-njghjh",

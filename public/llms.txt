@@ -76,7 +76,22 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 568** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+**Total active products: 570** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+
+### חליפת פוטר פורטוגל 
+https://parktoys.co.il/product/chlypt-pvtr-pvrtvgl-34gsmm
+- Price: 100.00 ILS (sale, was 179.00 ILS)
+- Availability: In stock
+- Category: חליפות כדורגל ארוכות לילדים
+- Image: https://parktoys.co.il/assets/product-enhanced-1796660933179-ryljxi.webp
+
+### ג'יפ ממונע במוו BMW קופה X6
+https://parktoys.co.il/product/gyp-mmvna-bmvv-bmw-kvph-x6-j3fu6m
+- Price: 1199.00 ILS
+- Availability: In stock
+- Category: גלגלים
+- Description: ג'יפ קופה BMW ממונע דגם X6 וולט 12/ 7AH,ג'יפ 4X4 מעוצב חדיש ובצבעי פיינטינג מיוחדים!! בצבעים אפור, שחור וורוד מושב מרופד מעור, שתי דלתות נפתחות ובנוסף שלט שליטה להורים מתאים לגיל: 2-7 מנוע: 12Vגלגלים: גלגלי אוויר מהירות: מ-5 ועד 9 קמ"ש , זמן הטענה מומלץ 8-10 שעות (לנסיעה רצופה של עד שעתיים שלוש ) הרכבה: פחות מ-5 דקות
+- Image: https://parktoys.co.il/assets/product-enhanced-1796659933034-7r1318.webp
 
 ### חליפת חורף פורטוגל רשמי 
 https://parktoys.co.il/product/chlypt-chvrp-pvrtvgl-rshmy-njghjh
@@ -1608,22 +1623,6 @@ https://parktoys.co.il/product/hgh-hhptavt-3n4f7l
 - Category: מוצרי תינוקות/מוצרי כוכבי ילדים/כלי נגינה
 - Description: הגה ההפתעות הגה אינטראקטיבי דובר עברית!! תכנים והפעלות הגה מעוצב ואיכותי, עשיר בתכנים ובהפעלות! מגוון משפטים משעשעים וצלילים של מכונית! משחקים, מתפתחים ולומדים להכיר בעלי חיים, צורות, צבעים, פירות וכלי תחבורה. שירים ונושאים 5 שירים קלאסיים 6 נושאי לימוד 2 עוצמות קול 5 שירים בעברית אורות וצלילים
 - Image: https://parktoys.co.il/assets/product-enhanced-1785861397170-v635db.webp
-
-### מסיבת קריוקי מיקי
-https://parktoys.co.il/product/msybt-kryvky-myky-qfffb9
-- Price: 140.00 ILS
-- Availability: In stock
-- Category: מוצרי תינוקות/מוצרי כוכבי ילדים/כלי נגינה
-- Description: ערכת קריוקי מדהימה של מיקי כוכבת הילדים ! כוללת 9 להיטים ומגוון משפטים של מיקי . כולל הקלטה עם שינוי קולות וכדור אורות מרהיב הקליטו את עצמכם והשמיעו עם אפשריות לאפקטים מצחיקים של שינוי קול . אז בואו נתחיל במסיבה של מיקי !
-- Image: https://parktoys.co.il/assets/product-enhanced-1785861067291-vz425m.webp
-
-### סופר חץ וקשת של ספיידרמן 
-https://parktoys.co.il/product/svpr-chts-vksht-shl-spyydrmn-ht81ha
-- Price: 70.00 ILS
-- Availability: In stock
-- Category: צעוצעים לבנים /דמויות/מותגים
-- Description: חץ וקשת ממותגת ספיידר מן
-- Image: https://parktoys.co.il/assets/product-enhanced-1785859743433-r6jtqi.webp
 
 ---
 
