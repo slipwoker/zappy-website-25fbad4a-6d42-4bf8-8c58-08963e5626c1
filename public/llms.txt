@@ -76,12 +76,40 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 564** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+**Total active products: 568** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+
+### חליפת חורף פורטוגל רשמי 
+https://parktoys.co.il/product/chlypt-chvrp-pvrtvgl-rshmy-njghjh
+- Price: 120.00 ILS (sale, was 179.00 ILS)
+- Availability: In stock
+- Category: חליפות כדורגל ארוכות לילדים
+- Image: https://parktoys.co.il/assets/product-enhanced-1796658665177-0dojcl.webp
+
+### חליפת חורף ברצלונה רשמי 
+https://parktoys.co.il/product/chlypt-chvrp-brtslvnh-rshmy-rr5oig
+- Price: 120.00 ILS (sale, was 179.00 ILS)
+- Availability: In stock
+- Category: חליפות כדורגל ארוכות לילדים
+- Image: https://parktoys.co.il/assets/product-enhanced-1796658326986-yd8avh.webp
+
+### חליפת פוטר ברצלונה קוביות רשמי 
+https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-kvbyvt-rshmy-nyvm1i
+- Price: 100.00 ILS (sale, was 179.00 ILS)
+- Availability: In stock
+- Category: חליפות כדורגל ארוכות לילדים
+- Image: https://parktoys.co.il/assets/product-enhanced-1796658116413-9slvfe.webp
+
+### חליפת פוטר ברצלונה רשמי 
+https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-rshmy-bjyrje
+- Price: 100.00 ILS (sale, was 179.00 ILS)
+- Availability: In stock
+- Category: חליפות כדורגל ארוכות לילדים
+- Image: https://parktoys.co.il/assets/product-enhanced-1796657894629-f1lm24.webp
 
 ### סליים מארט עגלת קניות
-https://parktoys.co.il/product/slyym-mart-aglt-knyvt-10i2vk
+https://parktoys.co.il/product/slyym-mart-aglt-knyvt-x76vk7
 - Price: 200.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: הטרנדים הכי חזקים בישראל 
 - Description: סליים מרט גרנדה עגלת קניות Slime Mart Shopping Cart S1 Playset מבית ZURU היא ערכת סליים גדולה, צבעונית ומלאת דמיון, שהופכת את זמן הסליים להרפתקת קניות מתוקה ומצחיקה 🛒✨. העגלה הצהובה המתגלגלת מלאה בסליים, תוספות, תבניות ואביזרי קינוחים, ומאפשרת לילדים ליצור מנות דמיוניות במראה מציאותי, לקשט, להגיש, למעוך וליצור מחדש. לא למאכל!!
 - Image: https://parktoys.co.il/assets/product-enhanced-1795522393396-mdu0bl.webp
@@ -144,9 +172,9 @@ https://parktoys.co.il/product/kpvtsvn-brtslvnh-m87ovk
 - Image: https://parktoys.co.il/assets/product-enhanced-1795012130553-cw0uj.webp
 
 ### חליפת פוטר מסי מיאמי
-https://parktoys.co.il/product/chlypt-pvtr-msy-myamy-mz681n
+https://parktoys.co.il/product/chlypt-pvtr-msy-myamy-679rpe
 - Price: 120.00 ILS (sale, was 150.00 ILS)
-- Availability: In stock
+- Availability: Out of stock
 - Category: חליפות כדורגל ארוכות לילדים
 - Image: https://parktoys.co.il/assets/product-enhanced-1795010829811-n8ygp.webp
 
@@ -391,7 +419,7 @@ https://parktoys.co.il/product/chlypt-kdvrgl-argtynh-arvkh-msy-b6mqb1
 ### בובת פיקאצ'ו אינטראקטיבית
 https://parktoys.co.il/product/bvbt-pykatsv-ayntraktybyt-vrmtl0
 - Price: 499.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: הטרנדים הכי חזקים בישראל 
 - Description: טכנולוגיה ותיאור הבובה משתמשת בטכנולוגיית Puppetronic המשלבת בובנאות מסורתית עם טכנולוגיה מתקדמת כדי ליצור תנועות ריאליסטיות. תכונות כוללת מעל 120 צלילים ופעולות שונות לחיים מאירות פה זז אוזניים נעות אריזה ומעמד הבובה מגיעה באריזת תצוגה מיוחדת עם עיטורי כסף וזהב, ובסיס שמשמש גם כמעמד לתצוגה. ממדים גובהה של הבובה הוא כ-40 סנטימטרים ברקוד מוצר: 75368467842
 - Image: https://parktoys.co.il/assets/product-enhanced-1792479674464-jcfb5g.webp
@@ -473,7 +501,7 @@ https://parktoys.co.il/product/rvblvks-pat-mvgv-styl-ah-bryynrvt-kvlktvr-bandl-k
 ### רובלוקס פאט מוג'ו בלוקב פרוט קולקטור בנדל גאס Blox Fruits - Gas Fruit Storage Case Bundle (סדרה 3)
 https://parktoys.co.il/product/rvblvks-pat-mvgv-blvkb-prvt-kvlktvr-bndl-gas-blox-fruits-gas-fruit-storage-case-bundle-sdrh-3-xvi90u
 - Price: 269.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: צעוצעים לבנים /דמויות/מותגים
 - SKU: 810189760295
 - Description: הכניסו את עולם ה-Roblox אל המציאות! מעריצים מושבעים של משחק הלהיט Blox Fruits? המארז הרשמי של חברת PhatMojo (סדרה 3) הוא פריט החובה הבא שלכם. המארז מגיע בעיצוב אייקוני של ה-&quot;Gas Fruit&quot; וגדוש בהפתעות בלעדיות שישדרגו לכם גם את החדר וגם את חוויית המשחק הדיגיטלית. 🌟 מה מחכה לכם בתוך המארז? קופסת אחסון מעוצבת ורב-שימושית: קופסה קשיחה ואיכותית בצורת פרי הגז האייקוני, המשמשת גם כפריט תצוגה מרהיב וגם כקופת חיסכון מדליקה למטבעות. 2 בובות פרווה (Plush) רכות: בובות אספנים איכותיות ונעימות למגע ב…
@@ -489,18 +517,18 @@ https://parktoys.co.il/product/rvblvks-pat-mvgv-marz-aspnym-mpvar-blvks-prvts-yh
 - Image: https://parktoys.co.il/assets/product-1792143453058-8aluql.webp
 
 ### בובת פרווה 10 ס''מ Fruits Action מבית PhatMojo
-https://parktoys.co.il/product/bvbt-prvvh-10-sm-fruits-action-mbyt-phatmojo-ocj6gy
+https://parktoys.co.il/product/bvbt-prvvh-10-sm-fruits-action-mbyt-phatmojo-10xb1m
 - Price: 128.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: צעוצעים לבנים /דמויות/מותגים
 - SKU: 810189760288
 - Description: בובת פרווה 10 ס''מ Fruits Action מבית PhatMojo הכירו את Blox Fruits Series 3 Yeti Mystery Mini Bundle, מארז הפתעה רשמי שמכניס את מעריצי Blox Fruits לעולם מלא איסוף, צבע והרפתקה. כל קופסת הפתעה מגיעה עם שלל פריטי אספנות, כולל דמות מיני אחת מתוך 8 דמויות לאיסוף, בובת פרי רכה בגודל 4 אינץ', 3 מדבקות וקוד DLC מסוג Uncommon או Premium לפתיחת תגמולים בלעדיים בתוך המשחק. המארז משלב בין פריטי אספנות פיזיים לבין בונוסים דיגיטליים מעולם Roblox, כך שכל פתיחה מרגישה כמו גילוי חדש ומרגש. זהו מארז נהדר לשחקני
 - Image: https://parktoys.co.il/assets/product-1792142421420-5qt2h8.webp
 
 ### רובלוקס פאט מוג'ו בלוק פרוט עונה 4 בובה בהפתעה Blox Fruits Mystery Plush 4 (סדרה 4)
-https://parktoys.co.il/product/rvblvks-pat-mvgv-blvk-prvt-avnh-4-bvbh-bhptah-blox-fruits-mystery-plush-4-sdrh-4-m0b67t
+https://parktoys.co.il/product/rvblvks-pat-mvgv-blvk-prvt-avnh-4-bvbh-bhptah-blox-fruits-mystery-plush-4-sdrh-4-97vgzs
 - Price: 89.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: צעוצעים לבנים /דמויות/מותגים
 - SKU: 810189761940
 - Description: הכניסו את עולם רובלוקס לחיים האמיתיים! מעריצי הלהיט המטורף Blox Fruits ב-Roblox? זה המוצר המושלם עבורכם. קופסת ההפתעה הרשמית מבית PhatMojo (סדרה 4 החדשה!) מביאה אליכם את פירות הכוח האהובים מהמשחק כבובות פרווה איכותיות, רכות ומעוצבות להפליא בגודל של 4 אינץ' (כ-10 ס"מ). כל קופסה היא תעלומה מוחלטת – איזה פרי תגרילו הפעם? אספו את כל הדמויות, החליפו עם חברים והשלימו את האוסף הרשמי שלכם! הבונוס הגדול: קוד דיגיטלי למשחק (DLC)! כל בובה מגיעה עם קוד גירוד דיגיטלי ייחודי לשימוש בתוך המשחק Blox Fruits
@@ -630,32 +658,32 @@ https://parktoys.co.il/product/shvlchn-kdvrgl-mkby-chyph-47o2vo
 - Image: https://parktoys.co.il/assets/product-enhanced-1790763587198-tdyxib.webp
 
 ### זוג שערים כדורגל מתקפלים אורך 91 סמ לילדים Viper
-https://parktoys.co.il/product/zvg-sharym-kdvrgl-mtkplym-avrk-91-sm-lyldym-viper-jsyi8h
+https://parktoys.co.il/product/zvg-sharym-kdvrgl-mtkplym-avrk-91-sm-lyldym-viper-vunp2o
 - Price: 200.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Description: זוג שערי כדורגל מתקפלים כולל מגוון אביזרים: משאבה כדור יתדות לדשא מידות: 61*61*91 ס"מ.
 - Image: https://parktoys.co.il/assets/product-enhanced-1790755060021-0vubt.webp
 
 ### זוג שערי כדורגל עם יתדות מבית Viper
-https://parktoys.co.il/product/zvg-shary-kdvrgl-am-ytdvt-mbyt-viper-lrzzqj
+https://parktoys.co.il/product/zvg-shary-kdvrgl-am-ytdvt-mbyt-viper-f4te9z
 - Price: 160.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מוצרי ספורט
 - Description: הפכו כל חצר, גינה או פארק למגרש כדורגל אמיתי עם שער כדורגל נייד של VIPER - הסט המושלם לפעילות ספורטיבית מהנה ובריאה לכל המשפחה! גודל כל שער 50X44X44 ס"מ
 - Image: https://parktoys.co.il/assets/product-enhanced-1790614039340-x4vy4.webp
 
 ### סט כדורגל לגינה מבית VIPER
-https://parktoys.co.il/product/st-kdvrgl-lgynh-mbyt-viper-uvpl87
+https://parktoys.co.il/product/st-kdvrgl-lgynh-mbyt-viper-e4xm8w
 - Price: 200.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מוצרי ספורט
 - Description: שער כדורגל מבית VIPER הפכו כל חצר, גינה או פארק למגרש כדורגל אמיתי עם שער כדורגל נייד של VIPER - הסט המושלם לפעילות ספורטיבית מהנה ובריאה לכל המשפחה! השער קל להרכבה ולפירוק ומתאים לכל מקום - בין אם זה בבית, בחצר, בגינה או בפארק. הוא עשוי חומרים עמידים במיוחד, עם מסגרת חזקה ורשת איכותית שמבטיחה שימוש לאורך זמן. בזכות העיצוב הקומפקטי, אפשר לאחסן ולשאת אותו בקלות ממקום למקום. המשחק עם שער VIPER מעניק פעילות ספורטיבית, מפתחת וכיפית לילדים ולמבוגרים. גודל השער: 61X11X182 ס"מ
 - Image: https://parktoys.co.il/assets/product-1790596659143-acv98g.webp
 
 ### ריבאונדר
-https://parktoys.co.il/product/rybavndr-jwv6oj
+https://parktoys.co.il/product/rybavndr-4ehvtu
 - Price: 200.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מוצרי ספורט
 - Description: הריבאונדר משמש ככלי אימון חיוני עבור שחקני כדורגל מקצועיים וחובבנים כאחד. בעזרת הריבאונדר תוכלו לשפר את הטכניקה, הקואורדינציה והזריזות שלכם, ולפתח שליטה טובה יותר בכדור.
 - Image: https://parktoys.co.il/assets/product-enhanced-1790595021898-4ceuch.webp
@@ -741,9 +769,9 @@ https://parktoys.co.il/product/shrshrt-mkby-chyph-y9hyhk
 - Image: https://parktoys.co.il/assets/product-enhanced-1790511837305-cof29.webp
 
 ### דובי פרווה עם שמיכה – מכבי תל אביב
-https://parktoys.co.il/product/dvby-prvvh-am-shmykh-mkby-tl-abyb-vbla5x
+https://parktoys.co.il/product/dvby-prvvh-am-shmykh-mkby-tl-abyb-t5vph6
 - Price: 69.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מוצרי ספורט
 - Description: דובי פרווה עם שמיכה של המותג מכבי תל אביב. הדובי בצבעים כחול וצהוב עם הדפס סמל הקבוצה ושמיכה צהובה. פריט מושלם לחדרי ילדים, בני נוער, משרדים או פינת אוהדים.
 - Image: https://parktoys.co.il/assets/product-1790506924456-oc6h3.webp
@@ -844,33 +872,33 @@ https://parktoys.co.il/product/slyym-byvty-gui-gui-pn2k4j
 - Image: https://parktoys.co.il/assets/product-1788428135626-cd4uye.webp
 
 ### ביוטי סליים מבית Gui Gui - רומי
-https://parktoys.co.il/product/byvty-slyym-mbyt-gui-gui-rvmy-x2uuda
+https://parktoys.co.il/product/byvty-slyym-mbyt-gui-gui-rvmy-yd81zi
 - Price: 79.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: הטרנדים הכי חזקים בישראל 
 - Description: ביוטי סליים מבית Gui Gui שיתוף הפעולה בין KPop Demon Hunters ל־Gui Gui משלב את הדמויות האהובות עם חוויית יצירה ועיצוב של סליים. כל ערכה כוללת סליים בעל גוון ומרקם בהשראת אחת הדמויות, לצד תוספות המאפשרות לעבור את שגרת העיצוב הייחודית של Gui Gui בחמישה שלבים: 1. חושפים את הסליים. 2. מערבבים לתוכו את הבוסטר להוספת מרקם, נפח ותנועה. 3. מקשטים אותו בקישוטים בהשראת הדמות. 4. חושפים את המדליון ומשלבים אותו בעיצוב. 5. מוסיפים נצנצים להשלמת המראה. בסדרה ארבעה סליימים שונים לאיסוף, וביניהם מסתתרים 1,000 ס…
 - Image: https://parktoys.co.il/assets/product-1788257038131-0ap83q.webp
 
 ### מפרץ ההרפתקאות – סרט דינו – סט משחק הרמה ומירוץ Out
-https://parktoys.co.il/product/mprts-hhrptkavt-srt-dynv-st-mshchk-hrmh-vmyrvts-out-cg3qrs
+https://parktoys.co.il/product/mprts-hhrptkavt-srt-dynv-st-mshchk-hrmh-vmyrvts-out-3vggz9
 - Price: 179.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: צעוצעים לבנים /דמויות/מותגים
 - Description: צאו להרפתקה פרהיסטורית קצבית ומסעירה עם יחידת החילוץ האהובה! הכירו את ערכת המשחק הרשמית של מפרץ ההרפתקאות מסדרת הדינוזאורים האהובה. הערכה מביאה את כל האקשן של הסרט והסדרה ישירות לחדר הילדים. במרכז הערכה ניצב דינוזאור ברכיוזאורוס ענקי ואינטראקטיבי בגובה של כ-25 ס&quot;מ, המצויד במנגנון הרמה ייחודי. איך משחקים? מציבים את רכב המיני של מרשל על גב הדינוזאור, מריצים אותו למעלה בעזרת צוואר הדינוזאור הזז אל פלטפורמת השיגור, ומשחררים אותו למרוץ מטורף מטה בתוך שניות! למה הילדים (וההורים) יעפו על זה? מנגנו…
 - Image: https://parktoys.co.il/assets/product-1788105319885-8inimn.webp
 
 ### כבאית חילוץ דינו מפרץ ההרפתקאות: אי הדינוזאורים באורך מעל 25.4 ס״מ עם מרשל, סולם נפתח ומשגר 3 קליעים – PAW Patrol
-https://parktoys.co.il/product/kbayt-chylvts-dynv-mprts-hhrptkavt-ay-hdynvzavrym-bavrk-mal-254-sm-am-mrshl-svlm-nptch-vmshgr-3-klyaym-paw-patrol-whi4kl
+https://parktoys.co.il/product/kbayt-chylvts-dynv-mprts-hhrptkavt-ay-hdynvzavrym-bavrk-mal-254-sm-am-mrshl-svlm-nptch-vmshgr-3-klyaym-paw-patrol-nedzvz
 - Price: 179.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: צעוצעים לבנים /דמויות/מותגים
 - Description: מאפיינים בולטים: 🚒 כבאית חילוץ דינו מהסרט מפרץ ההרפתקאות: אי הדינוזאורים 🐾 כוללת דמות פעולה של Marshall למשימות כבאות והצלה 🦖 עיצוב בהשראת עולם הדינוזאורים של הסרט החדש 📏 רכב גדול באורך מעל 25.4 ס״מ 🎯 כולל 3 קליעי מים למשחקי חילוץ ואקשן 🚿 משגר קליעים נסתר נפתח מתחת לתא הנהג 🔄 מנגנון סיבוב לכיוון המשגר לפני הירי 🪜 סולם חילוץ נפתח להגעה למקומות גבוהים במשחק ✨ גימור מטאלי ייחודי למראה מרשים וחוויית מגע מעניינת 🤲 פעולות טעינה, כיוון ושיגור מחזקות מוטוריקה עדינה 👀 מסייע בפיתוח תיאום עין־יד
 - Image: https://parktoys.co.il/assets/product-1788105064097-sbs6rf.webp
 
 ### מפרץ ההרפתקאות אי הדינוזאורים - רכב גרירה על שלט
-https://parktoys.co.il/product/mprts-hhrptkavt-ay-hdynvzavrym-rkb-gryrh-al-shlt-sx24gt
+https://parktoys.co.il/product/mprts-hhrptkavt-ay-hdynvzavrym-rkb-gryrh-al-shlt-c3ufcc
 - Price: 235.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: צעוצעים לבנים /דמויות/מותגים
 - Description: • מסייע לילדים לפתח תיאום עין יד בזמן שליטה ברכב • מאפשר נסיעה קדימה, אחורה ולצדדים בעזרת שלט פשוט ונוח • מעודד משחק דמיוני דרך משימות חילוץ • מאפשר להכניס את דמות Chase למושב הנהג וליצור תחושת משחק אמיתית יותר • עוזר לילדים לשחזר רגעים מהסרט או להמציא סיפורים חדשים • המבנה העמיד מתאים למשימות משחק חוזרות • מתאים לילדים שאוהבים רכבי שלט, דינוזאורים והרפתקאות PAW Patrol
 - Image: https://parktoys.co.il/assets/product-1788104702419-at28ke.webp
@@ -914,7 +942,7 @@ https://parktoys.co.il/product/mprts-hhrptkavt-srt-dynv-rkb-bsysy-rabl-54cklk
 ### זומא מפרץ ההרפתקאות סרט דינו - רכב בסיסי
 https://parktoys.co.il/product/zvma-mprts-hhrptkavt-srt-dynv-rkb-bsysy-30qm0y
 - Price: 89.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: צעוצעים לבנים /דמויות/מותגים
 - Image: https://parktoys.co.il/assets/product-1788099313342-fydsbl.webp
 
@@ -937,7 +965,7 @@ https://parktoys.co.il/product/ryynbvkvrn-mgykvrn-ktn-r78ew4
 ### ריינבוקורן - מגיקורן גדול
 https://parktoys.co.il/product/ryynbvkvrn-mgykvrn-gdvl-trru7t
 - Price: 150.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: בובות/ברבי
 - Description: בובת פרווה ומארז הפתעות ענק ZURU Rainbocorns Magic Potion Surprise הכירו את הלהיט המכשף של חברת ZURU! מארז ענק בצורת כלי שיקויים מסתורי, המשלב חוויית פתיחה אינטראקטיבית עם מעל 35 הפתעות מדליקות. ערבבו את אבקת הקסם, צרו אפקט בועות וחשפו בובת חד-קרן פרוותית, ענקית ורכה במיוחד לחיבוק. הערכה כוללת חומרי יצירה לצמידים, אביזרים מנצנצים ובובת הפתעה קטנה. שימו לב: המארז הנו מארז הפתעה עיוור (Blind Pack) – הדמויות נשלחות באופן אקראי ולא ניתן לדעת איזו בובה תתקבל עד לפתיחה! מגיל 3 ומעלה.
 - Image: https://parktoys.co.il/assets/product-enhanced-1788089443450-v20yrd.webp
@@ -1596,38 +1624,6 @@ https://parktoys.co.il/product/svpr-chts-vksht-shl-spyydrmn-ht81ha
 - Category: צעוצעים לבנים /דמויות/מותגים
 - Description: חץ וקשת ממותגת ספיידר מן
 - Image: https://parktoys.co.il/assets/product-enhanced-1785859743433-r6jtqi.webp
-
-### חץ וקשת איירון מן
-https://parktoys.co.il/product/chts-vksht-ayyrvn-mn-6dhvmc
-- Price: 70.00 ILS
-- Availability: In stock
-- Category: צעוצעים לבנים /דמויות/מותגים
-- Description: חץ וקשת איירון מן
-- Image: https://parktoys.co.il/assets/product-enhanced-1785859221413-ssl3yl.webp
-
-### הטלפון החכם שלי
-https://parktoys.co.il/product/htlpvn-hchkm-shly-4xmo2s
-- Price: 80.00 ILS
-- Availability: In stock
-- Category: צעצועי שלט/מסלולי מכוניות/מכוניות 
-- Description: הטלפון החכם שלי- דו לשוני! מעלל 200 משפטים ושירים. מאחורי כל לחצן מסתתר עולם שלם של מילים ומשפטים בעברית ובאנגלית, אפקים קוליים, שירים ומנגינות עליזות. מקישים, מקשיבים ולומדים מגוון נושאים: *צבעים, *כלי תחבורה, *בעלי חיים, *מספרים, *צורות ועוד.
-- Image: https://parktoys.co.il/assets/product-enhanced-1785853460281-a4z6wd.webp
-
-### לומדים אנגלית
-https://parktoys.co.il/product/lvmdym-anglyt-vppp25
-- Price: 70.00 ILS
-- Availability: In stock
-- Category: מוצרי תינוקות/מוצרי כוכבי ילדים/כלי נגינה
-- Description: משחק לימודי להרחבת אוצר מילים באנגלית! 224 מילים באנגלית ובעברית, 112 כרטיסיות דו-צדדיות ו-12 נושאים מגוונים. כולל שליטה בעוצמת הקול
-- Image: https://parktoys.co.il/assets/product-enhanced-1785852733090-jsz5o.webp
-
-### 108 מילים ושירים
-https://parktoys.co.il/product/108-mylym-vshyrym-1yxaj3
-- Price: 130.00 ILS
-- Availability: In stock
-- Category: מוצרי תינוקות/מוצרי כוכבי ילדים/כלי נגינה
-- Description: ספר אינטראקטיבי 108 מילים ושירים דובר עברית מבית ספארק טויס. בואו ליהנות מספר חוויתי מדבר, מנגן ושר במגוון נושאים שקטנטנים אוהבים לגלות. בעליי חיים, כלי נגינה, כלי תחבורה, פרות וירקות, משחקים, צבעים, צורות, מספרים, עונות ובית. ספר אינטראקטיבי עשיר בתכנים הכולל 108 מילים ושירים לימודיים שונים ב-12 נושאי לימוד. כ- 500 קטעי קול. מגילאי 6 חודשים ומעלה.
-- Image: https://parktoys.co.il/assets/product-enhanced-1785851194494-uzdbst.webp
 
 ---
 

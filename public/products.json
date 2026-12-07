@@ -1,13 +1,109 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-03T12:57:52.779Z",
+  "generated_at": "2026-12-07T15:53:27.513Z",
   "base_url": "https://parktoys.co.il",
   "currency": "ILS",
-  "count": 564,
+  "count": 568,
   "products": [
     {
+      "id": "765b4462-4a42-451c-86a8-89b838ae57be",
+      "slug": "chlypt-chvrp-pvrtvgl-rshmy-njghjh",
+      "name": "חליפת חורף פורטוגל רשמי ",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 120,
+      "base_price": 179,
+      "sale_price": 120,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-enhanced-1796658665177-0dojcl.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/chlypt-chvrp-pvrtvgl-rshmy-njghjh",
+      "categories": [
+        "חליפות כדורגל ארוכות לילדים"
+      ],
+      "updated_at": "2026-12-07T15:52:42.136Z"
+    },
+    {
+      "id": "0ff74261-3976-407f-ab57-73743ce18069",
+      "slug": "chlypt-chvrp-brtslvnh-rshmy-rr5oig",
+      "name": "חליפת חורף ברצלונה רשמי ",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 120,
+      "base_price": 179,
+      "sale_price": 120,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-enhanced-1796658326986-yd8avh.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/chlypt-chvrp-brtslvnh-rshmy-rr5oig",
+      "categories": [
+        "חליפות כדורגל ארוכות לילדים"
+      ],
+      "updated_at": "2026-12-07T15:47:23.040Z"
+    },
+    {
+      "id": "70b5c4d0-73b6-48ee-a443-a8556b496c81",
+      "slug": "chlypt-pvtr-brtslvnh-kvbyvt-rshmy-nyvm1i",
+      "name": "חליפת פוטר ברצלונה קוביות רשמי ",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 100,
+      "base_price": 179,
+      "sale_price": 100,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-enhanced-1796658116413-9slvfe.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-kvbyvt-rshmy-nyvm1i",
+      "categories": [
+        "חליפות כדורגל ארוכות לילדים"
+      ],
+      "updated_at": "2026-12-07T15:43:29.256Z"
+    },
+    {
+      "id": "d5877fd1-c84b-42b0-af28-f73cefb842d1",
+      "slug": "chlypt-pvtr-brtslvnh-rshmy-bjyrje",
+      "name": "חליפת פוטר ברצלונה רשמי ",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 100,
+      "base_price": 179,
+      "sale_price": 100,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-enhanced-1796657894629-f1lm24.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-rshmy-bjyrje",
+      "categories": [
+        "חליפות כדורגל ארוכות לילדים"
+      ],
+      "updated_at": "2026-12-07T15:39:54.037Z"
+    },
+    {
       "id": "5b3b780a-b1eb-40ca-83ce-f4ef8fb932b2",
-      "slug": "slyym-mart-aglt-knyvt-10i2vk",
+      "slug": "slyym-mart-aglt-knyvt-x76vk7",
       "name": "סליים מארט עגלת קניות",
       "name_translations": {},
       "description": "",
@@ -21,14 +117,14 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1795522393396-mdu0bl.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/slyym-mart-aglt-knyvt-10i2vk",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/slyym-mart-aglt-knyvt-x76vk7",
       "categories": [
         "הטרנדים הכי חזקים בישראל ",
         "מתנות עד 199ש\"ח"
       ],
-      "updated_at": "2026-11-24T12:13:42.377Z"
+      "updated_at": "2026-12-06T12:38:04.901Z"
     },
     {
       "id": "7280d08a-476b-43d6-9337-4d458d38a05f",
@@ -196,7 +292,7 @@
       "categories": [
         "חליפות כדורגל ארוכות לילדים"
       ],
-      "updated_at": "2026-11-18T14:34:19.644Z"
+      "updated_at": "2026-12-03T14:06:56.266Z"
     },
     {
       "id": "2ce38a1a-c692-415c-ad39-75fe7afb3d4b",
@@ -224,7 +320,7 @@
     },
     {
       "id": "49136f89-038c-43d7-b88a-88f6f6067396",
-      "slug": "chlypt-pvtr-msy-myamy-mz681n",
+      "slug": "chlypt-pvtr-msy-myamy-679rpe",
       "name": "חליפת פוטר מסי מיאמי",
       "name_translations": {},
       "description": "",
@@ -238,13 +334,13 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1795010829811-n8ygp.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-pvtr-msy-myamy-mz681n",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/chlypt-pvtr-msy-myamy-679rpe",
       "categories": [
         "חליפות כדורגל ארוכות לילדים"
       ],
-      "updated_at": "2026-11-18T14:07:51.860Z"
+      "updated_at": "2026-12-06T17:29:15.431Z"
     },
     {
       "id": "8f6513b8-ac03-47ae-97f9-df58225f7814",
@@ -534,7 +630,7 @@
       "categories": [
         "חליפות כדורגל ארוכות לילדים"
       ],
-      "updated_at": "2026-11-18T14:42:01.377Z"
+      "updated_at": "2026-12-03T16:25:16.594Z"
     },
     {
       "id": "47c3eb57-f9ae-4c86-b582-97864afa8ae6",
@@ -1017,13 +1113,13 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1792479674464-jcfb5g.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/bvbt-pykatsv-ayntraktybyt-vrmtl0",
       "categories": [
         "הטרנדים הכי חזקים בישראל "
       ],
-      "updated_at": "2026-10-20T07:01:39.798Z"
+      "updated_at": "2026-12-06T12:23:08.371Z"
     },
     {
       "id": "5518f4f4-9ee4-4ad4-9c67-b3f9081976ae",
@@ -1262,14 +1358,14 @@
       "images": [
         "https://parktoys.co.il/assets/product-1792143705662-pwya1n.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/rvblvks-pat-mvgv-blvkb-prvt-kvlktvr-bndl-gas-blox-fruits-gas-fruit-storage-case-bundle-sdrh-3-xvi90u",
       "categories": [
         "צעוצעים לבנים /דמויות/מותגים",
         "רובלוקס"
       ],
-      "updated_at": "2026-10-18T10:59:33.960Z"
+      "updated_at": "2026-12-06T12:23:50.996Z"
     },
     {
       "id": "fb9cd5c4-6898-4337-8b1d-ca464f2557c0",
@@ -1298,10 +1394,10 @@
     },
     {
       "id": "557ee880-2ff0-42e0-a21a-861b09c09a77",
-      "slug": "bvbt-prvvh-10-sm-fruits-action-mbyt-phatmojo-ocj6gy",
+      "slug": "bvbt-prvvh-10-sm-fruits-action-mbyt-phatmojo-10xb1m",
       "name": "בובת פרווה 10 ס''מ Fruits Action מבית PhatMojo",
       "name_translations": {},
-      "description": "<p class=\"ql-align-right\">✓ מארז Blox Fruits Series 3 Yeti Mystery Mini Bundle מבוסס על משחק Roblox האהוב.</p><p class=\"ql-align-right\">✓ כל קופסת הפתעה מעניקה חוויית פתיחה מסקרנת ומלאת הפתעות.</p><p class=\"ql-align-right\">✓ דמות מיני אחת מתוך 8 דמויות לאיסוף מחכה בכל מארז.</p><p class=\"ql-align-right\">✓ בובת הפרי הרכה בגודל 4 אינץ&#39; מוסיפה למארז פריט חמוד לתצוגה או משחק.</p><p class=\"ql-align-right\">✓ שלוש המדבקות המצורפות מאפשרות לקשט מחברות, מחשבים, קופסאות או פינת גיימינג.</p><p class=\"ql-align-right\">✓ קוד DLC מסוג Uncommon או Premium מעניק אפשרות לפתיחת תגמולים בתוך המשחק.</p><p class=\"ql-align-right\">✓ השילוב בין פריטים פיזיים לבונוס דיגיטלי יוצר חוויית אספנות עשירה יותר.</p><p class=\"ql-align-right\">✓ המארז מתאים למעריצי Blox Fruits, לשחקני Roblox ולאספני פריטי גיימינג.</p><p class=\"ql-align-right\">מידות</p><p class=\"ql-align-right\">10 ס&#39;&#39;מ</p><p></p>",
+      "description": "<p class=\"ql-align-right\">✓ מארז Blox Fruits Series 3 Yeti Mystery Mini Bundle מבוסס על משחק Roblox האהוב.</p><p class=\"ql-align-right\">✓ כל קופסת הפתעה מעניקה חוויית פתיחה מסקרנת ומלאת הפתעות.</p><p class=\"ql-align-right\">✓ דמות מיני אחת מתוך 8 דמויות לאיסוף מחכה בכל מארז.</p><p class=\"ql-align-right\">✓ בובת הפרי הרכה בגודל 4 אינץ&#39; מוסיפה למארז פריט חמוד לתצוגה או משחק.</p><p class=\"ql-align-right\">✓ שלוש המדבקות המצורפות מאפשרות לקשט מחברות, מחשבים, קופסאות או פינת גיימינג.</p><p class=\"ql-align-right\">✓ קוד DLC מסוג Uncommon או Premium מעניק אפשרות לפתיחת תגמולים בתוך המשחק.</p><p class=\"ql-align-right\">✓ השילוב בין פריטים פיזיים לבונוס דיגיטלי יוצר חוויית אספנות עשירה יותר.</p><p class=\"ql-align-right\">✓ המארז מתאים למעריצי Blox Fruits, לשחקני Roblox ולאספני פריטי גיימינג.</p><p class=\"ql-align-right\">מידות</p><p class=\"ql-align-right\">10 ס&#39;&#39;מ</p>",
       "short_description": "בובת פרווה 10 ס''מ Fruits Action מבית PhatMojo\nהכירו את Blox Fruits Series 3 Yeti Mystery Mini Bundle, מארז הפתעה רשמי שמכניס את מעריצי Blox Fruits לעולם מלא איסוף, צבע והרפתקה. כל קופסת הפתעה מגיעה עם שלל פריטי אספנות, כולל דמות מיני אחת מתוך 8 דמויות לאיסוף, בובת פרי רכה בגודל 4 אינץ', 3 מדבקות וקוד DLC מסוג Uncommon או Premium לפתיחת תגמולים בלעדיים בתוך המשחק. המארז משלב בין פריטי אספנות פיזיים לבין בונוסים דיגיטליים מעולם Roblox, כך שכל פתיחה מרגישה כמו גילוי חדש ומרגש. זהו מארז נהדר לשחקני",
       "sku": "810189760288",
       "brand": null,
@@ -1312,17 +1408,17 @@
       "images": [
         "https://parktoys.co.il/assets/product-1792142421420-5qt2h8.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/bvbt-prvvh-10-sm-fruits-action-mbyt-phatmojo-ocj6gy",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/bvbt-prvvh-10-sm-fruits-action-mbyt-phatmojo-10xb1m",
       "categories": [
         "צעוצעים לבנים /דמויות/מותגים"
       ],
-      "updated_at": "2026-10-16T09:23:52.796Z"
+      "updated_at": "2026-12-06T12:15:31.002Z"
     },
     {
       "id": "81ef73be-5c1f-45a7-b8cd-0739e90193db",
-      "slug": "rvblvks-pat-mvgv-blvk-prvt-avnh-4-bvbh-bhptah-blox-fruits-mystery-plush-4-sdrh-4-m0b67t",
+      "slug": "rvblvks-pat-mvgv-blvk-prvt-avnh-4-bvbh-bhptah-blox-fruits-mystery-plush-4-sdrh-4-97vgzs",
       "name": "רובלוקס פאט מוג'ו בלוק פרוט עונה 4 בובה בהפתעה Blox Fruits Mystery Plush 4 (סדרה 4)",
       "name_translations": {},
       "description": "",
@@ -1336,14 +1432,14 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1792141302384-27vbkb.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/rvblvks-pat-mvgv-blvk-prvt-avnh-4-bvbh-bhptah-blox-fruits-mystery-plush-4-sdrh-4-m0b67t",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/rvblvks-pat-mvgv-blvk-prvt-avnh-4-bvbh-bhptah-blox-fruits-mystery-plush-4-sdrh-4-97vgzs",
       "categories": [
         "צעוצעים לבנים /דמויות/מותגים",
         "רובלוקס"
       ],
-      "updated_at": "2026-10-18T10:59:34.790Z"
+      "updated_at": "2026-12-06T12:16:13.378Z"
     },
     {
       "id": "bc81536c-480d-4d6e-aa0c-8daf62155d85",
@@ -1741,7 +1837,7 @@
     },
     {
       "id": "46f0d3e4-7166-416b-a439-647522bdbcae",
-      "slug": "zvg-sharym-kdvrgl-mtkplym-avrk-91-sm-lyldym-viper-jsyi8h",
+      "slug": "zvg-sharym-kdvrgl-mtkplym-avrk-91-sm-lyldym-viper-vunp2o",
       "name": "זוג שערים כדורגל מתקפלים אורך 91 סמ לילדים Viper",
       "name_translations": {},
       "description": "",
@@ -1755,15 +1851,15 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1790755060021-0vubt.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/zvg-sharym-kdvrgl-mtkplym-avrk-91-sm-lyldym-viper-jsyi8h",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/zvg-sharym-kdvrgl-mtkplym-avrk-91-sm-lyldym-viper-vunp2o",
       "categories": [],
-      "updated_at": "2026-09-30T07:58:25.819Z"
+      "updated_at": "2026-12-06T12:17:35.706Z"
     },
     {
       "id": "73f02b2e-31b5-4b58-911b-ac8832a16a9b",
-      "slug": "zvg-shary-kdvrgl-am-ytdvt-mbyt-viper-lrzzqj",
+      "slug": "zvg-shary-kdvrgl-am-ytdvt-mbyt-viper-f4te9z",
       "name": "זוג שערי כדורגל עם יתדות מבית Viper",
       "name_translations": {},
       "description": "",
@@ -1777,17 +1873,17 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1790614039340-x4vy4.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/zvg-shary-kdvrgl-am-ytdvt-mbyt-viper-lrzzqj",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/zvg-shary-kdvrgl-am-ytdvt-mbyt-viper-f4te9z",
       "categories": [
         "מוצרי ספורט"
       ],
-      "updated_at": "2026-09-30T07:49:30.678Z"
+      "updated_at": "2026-12-06T12:19:38.973Z"
     },
     {
       "id": "84b87901-0560-47ae-bfed-82354f16202d",
-      "slug": "st-kdvrgl-lgynh-mbyt-viper-uvpl87",
+      "slug": "st-kdvrgl-lgynh-mbyt-viper-e4xm8w",
       "name": "סט כדורגל לגינה מבית VIPER",
       "name_translations": {},
       "description": "",
@@ -1801,17 +1897,17 @@
       "images": [
         "https://parktoys.co.il/assets/product-1790596659143-acv98g.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/st-kdvrgl-lgynh-mbyt-viper-uvpl87",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/st-kdvrgl-lgynh-mbyt-viper-e4xm8w",
       "categories": [
         "מוצרי ספורט"
       ],
-      "updated_at": "2026-09-30T07:51:15.804Z"
+      "updated_at": "2026-12-06T12:19:00.655Z"
     },
     {
       "id": "3c16d74f-f90f-450b-8509-a630e0b00c29",
-      "slug": "rybavndr-jwv6oj",
+      "slug": "rybavndr-4ehvtu",
       "name": "ריבאונדר",
       "name_translations": {},
       "description": "",
@@ -1825,13 +1921,13 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1790595021898-4ceuch.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/rybavndr-jwv6oj",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/rybavndr-4ehvtu",
       "categories": [
         "מוצרי ספורט"
       ],
-      "updated_at": "2026-09-28T11:30:35.677Z"
+      "updated_at": "2026-12-06T12:18:17.297Z"
     },
     {
       "id": "a4fbf8d1-9c87-42e2-a586-335427008765",
@@ -2099,7 +2195,7 @@
     },
     {
       "id": "defc79a9-529e-446e-aa92-00e72a0d11c5",
-      "slug": "dvby-prvvh-am-shmykh-mkby-tl-abyb-vbla5x",
+      "slug": "dvby-prvvh-am-shmykh-mkby-tl-abyb-t5vph6",
       "name": "דובי פרווה עם שמיכה – מכבי תל אביב",
       "name_translations": {},
       "description": "",
@@ -2113,13 +2209,13 @@
       "images": [
         "https://parktoys.co.il/assets/product-1790506924456-oc6h3.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/dvby-prvvh-am-shmykh-mkby-tl-abyb-vbla5x",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/dvby-prvvh-am-shmykh-mkby-tl-abyb-t5vph6",
       "categories": [
         "מוצרי ספורט"
       ],
-      "updated_at": "2026-09-27T11:02:47.774Z"
+      "updated_at": "2026-12-06T12:20:21.029Z"
     },
     {
       "id": "3fb010ae-7706-4775-b250-ef901f5fedf6",
@@ -2436,10 +2532,10 @@
     },
     {
       "id": "92075432-1686-4178-95fd-5d74d4d5d1ab",
-      "slug": "byvty-slyym-mbyt-gui-gui-rvmy-x2uuda",
+      "slug": "byvty-slyym-mbyt-gui-gui-rvmy-yd81zi",
       "name": "ביוטי סליים מבית Gui Gui - רומי",
       "name_translations": {},
-      "description": "<p>ביוטי סליים מבית Gui Gui</p><p>שיתוף הפעולה בין KPop Demon Hunters ל־Gui Gui משלב את הדמויות האהובות עם חוויית יצירה ועיצוב של סליים. כל ערכה כוללת סליים בעל גוון ומרקם בהשראת אחת הדמויות, לצד תוספות המאפשרות לעבור את שגרת העיצוב הייחודית של Gui Gui בחמישה שלבים:</p><p>1. חושפים את הסליים.</p><p>2. מערבבים לתוכו את הבוסטר להוספת מרקם, נפח ותנועה.</p><p>3. מקשטים אותו בקישוטים בהשראת הדמות.</p><p>4. חושפים את המדליון ומשלבים אותו בעיצוב.</p><p>5. מוסיפים נצנצים להשלמת המראה.</p><p>בסדרה ארבעה סליימים שונים לאיסוף, וביניהם מסתתרים 1,000 סליימים מוזהבים במהדורה מוגבלת.</p><p></p><p>תכונות</p><p>• שיתוף פעולה בין KPop Demon Hunters ל־Gui Gui</p><p>• סליים בעל גוון ומרקם בהשראת אחת הדמויות האיקוניות</p><p>• תהליך היצירה והעיצוב הייחודי של Gui Gui בחמישה שלבים</p><p>• חשיפת הסליים והוספת בוסטר להענקת מרקם ונפח</p><p>• קישוט הסליים באמצעות תוספות דקורטיביות</p><p>• חשיפת מדליון להשלמת העיצוב</p><p>• הוספת נצנצים למראה הסופי</p><p>• ארבעה סליימים שונים לאיסוף בסדרה</p><p>• אפשרות למציאת סליים מוזהב מתוך 1,000 יחידות במהדורה מוגבלת</p><p></p><p></p><p>תכולה</p><p>✔ סליים</p><p>✔ כלי לסליים</p><p>✔ 3 מארזי קישוט: בוסטר, קישוטים ונצנצים</p><p>✔ מדליון עם תמונת הדמות</p><p>✔ חוברת הוראות</p><p></p><p></p><p>על המותג</p><p>המותג GUI GUI נוסד מתוך מטרה להפוך את עולם ה-DIY והמשחק התחושתי לחוויה יצירתית, נקייה ובטוחה עבור ילדים בכל העולם. המותג מתמחה בסליימים וערכות יצירה ייחודיות, המשלבות מרקמים מפתיעים, ריחות משכרים ואפקטים ויזואליים שפשוט אי אפשר להפסיק לגעת בהם. מה שמייחד את מוצרי המותג הוא הנוסחה האיכותית ששומרת על גמישות לאורך זמן ללא דביקות מיותרת, לצד ערכות עיצוב אישיות המאפשרות לכל ילד וילדה להפוך ל&quot;מדעני סליים&quot; צעירים. החזון של GUI GUI הוא לעודד יצירתיות וביטוי עצמי דרך משחק מהנה שמוציא את הילדים מהמסכים ומפעיל את כל החושים.</p><p>GUI GUI – פשוט למעוך, למתוח ולהתאהב ביצירה שלכם!</p><p></p><p></p><p>תיוגים</p><p></p><p>עולם : צעצועים</p><p>קטלוג : פעילות יוצרת</p><p>קטלוג משני : ציידות השדים של הקיי פופ / KPop Demon Hunters,פעילות יוצרת וקסמים</p><p>סוג : סליים</p><p>מין : צעצועים לבנים,צעצועים לבנות</p><p>גילים : 6 פלוס</p><p>מיתוג : ציידות השדים של הקיי פופ / KPop Demon Hunters</p><p>יבואן : יבואן רשמי</p><p></p><p></p>",
+      "description": "<p>ביוטי סליים מבית Gui Gui</p><p>שיתוף הפעולה בין KPop Demon Hunters ל־Gui Gui משלב את הדמויות האהובות עם חוויית יצירה ועיצוב של סליים. כל ערכה כוללת סליים בעל גוון ומרקם בהשראת אחת הדמויות, לצד תוספות המאפשרות לעבור את שגרת העיצוב הייחודית של Gui Gui בחמישה שלבים:</p><p>1. חושפים את הסליים.</p><p>2. מערבבים לתוכו את הבוסטר להוספת מרקם, נפח ותנועה.</p><p>3. מקשטים אותו בקישוטים בהשראת הדמות.</p><p>4. חושפים את המדליון ומשלבים אותו בעיצוב.</p><p>5. מוסיפים נצנצים להשלמת המראה.</p><p>בסדרה ארבעה סליימים שונים לאיסוף, וביניהם מסתתרים 1,000 סליימים מוזהבים במהדורה מוגבלת.</p><p></p><p>תכונות</p><p>• שיתוף פעולה בין KPop Demon Hunters ל־Gui Gui</p><p>• סליים בעל גוון ומרקם בהשראת אחת הדמויות האיקוניות</p><p>• תהליך היצירה והעיצוב הייחודי של Gui Gui בחמישה שלבים</p><p>• חשיפת הסליים והוספת בוסטר להענקת מרקם ונפח</p><p>• קישוט הסליים באמצעות תוספות דקורטיביות</p><p>• חשיפת מדליון להשלמת העיצוב</p><p>• הוספת נצנצים למראה הסופי</p><p>• ארבעה סליימים שונים לאיסוף בסדרה</p><p>• אפשרות למציאת סליים מוזהב מתוך 1,000 יחידות במהדורה מוגבלת</p><p></p><p></p><p>תכולה</p><p>✔ סליים</p><p>✔ כלי לסליים</p><p>✔ 3 מארזי קישוט: בוסטר, קישוטים ונצנצים</p><p>✔ מדליון עם תמונת הדמות</p><p>✔ חוברת הוראות</p><p></p><p></p><p>על המותג</p><p>המותג GUI GUI נוסד מתוך מטרה להפוך את עולם ה-DIY והמשחק התחושתי לחוויה יצירתית, נקייה ובטוחה עבור ילדים בכל העולם. המותג מתמחה בסליימים וערכות יצירה ייחודיות, המשלבות מרקמים מפתיעים, ריחות משכרים ואפקטים ויזואליים שפשוט אי אפשר להפסיק לגעת בהם. מה שמייחד את מוצרי המותג הוא הנוסחה האיכותית ששומרת על גמישות לאורך זמן ללא דביקות מיותרת, לצד ערכות עיצוב אישיות המאפשרות לכל ילד וילדה להפוך ל&quot;מדעני סליים&quot; צעירים. החזון של GUI GUI הוא לעודד יצירתיות וביטוי עצמי דרך משחק מהנה שמוציא את הילדים מהמסכים ומפעיל את כל החושים.</p><p>GUI GUI – פשוט למעוך, למתוח ולהתאהב ביצירה שלכם!</p><p></p><p></p><p>תיוגים</p><p></p><p>עולם : צעצועים</p><p>קטלוג : פעילות יוצרת</p><p>קטלוג משני : ציידות השדים של הקיי פופ / KPop Demon Hunters,פעילות יוצרת וקסמים</p><p>סוג : סליים</p><p>מין : צעצועים לבנים,צעצועים לבנות</p><p>גילים : 6 פלוס</p><p>מיתוג : ציידות השדים של הקיי פופ / KPop Demon Hunters</p><p>יבואן : יבואן רשמי</p><p></p>",
       "short_description": null,
       "sku": null,
       "brand": null,
@@ -2450,17 +2546,17 @@
       "images": [
         "https://parktoys.co.il/assets/product-1788257038131-0ap83q.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/byvty-slyym-mbyt-gui-gui-rvmy-x2uuda",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/byvty-slyym-mbyt-gui-gui-rvmy-yd81zi",
       "categories": [
         "הטרנדים הכי חזקים בישראל "
       ],
-      "updated_at": "2026-09-01T10:06:02.744Z"
+      "updated_at": "2026-12-06T12:21:02.177Z"
     },
     {
       "id": "5dee8cba-cede-4b42-981d-415cf0fe2e15",
-      "slug": "mprts-hhrptkavt-srt-dynv-st-mshchk-hrmh-vmyrvts-out-cg3qrs",
+      "slug": "mprts-hhrptkavt-srt-dynv-st-mshchk-hrmh-vmyrvts-out-3vggz9",
       "name": "מפרץ ההרפתקאות – סרט דינו – סט משחק הרמה ומירוץ Out",
       "name_translations": {},
       "description": "<p>צאו להרפתקה פרהיסטורית קצבית ומסעירה עם יחידת החילוץ האהובה!</p><p></p><p>הכירו את ערכת המשחק הרשמית של מפרץ ההרפתקאות מסדרת הדינוזאורים האהובה. הערכה מביאה את כל האקשן של הסרט והסדרה ישירות לחדר הילדים. במרכז הערכה ניצב דינוזאור ברכיוזאורוס ענקי ואינטראקטיבי בגובה של כ-25 ס&quot;מ, המצויד במנגנון הרמה ייחודי.</p><p></p><p>איך משחקים? מציבים את רכב המיני של מרשל על גב הדינוזאור, מריצים אותו למעלה בעזרת צוואר הדינוזאור הזז אל פלטפורמת השיגור, ומשחררים אותו למרוץ מטורף מטה בתוך שניות!</p><p></p><p></p><p>למה הילדים (וההורים) יעפו על זה?</p><p></p><p>מנגנון הרמה מכני מדליק: מפעילים את צוואר הדינוזאור כדי להרים את הרכבים לפסגה – ללא צורך בסוללות!</p><p>מסלולי מרוץ כפולים: הרכב יכול לבחור בשני כיווני גלישה שונים, לרבות רמפת קפיצה אקסטרימית בסוף המסלול.</p><p>מוכן למשחק מהקופסה: המארז כולל את רכב המיני הבלעדי של מרשל (Marshall Pup Squad Racer) ודמות דינוזאור קטנה וחמודה (רוברב).</p><p>תאימות מושלמת: המסלול מותאם ועובד בצורה חלקה עם כל רכבי ה-Pup Squad של מפרץ ההרפתקאות (נמכרים בנפרד).</p><p>פיתוח מיומנויות: מעודד דמיון, משחק תפקידים, מוטוריקה עדינה והבנה של קשר סיבה-תוצאה.</p><p></p><p>מפרט טכני:</p><p></p><p>מותג: Spin Master (ספין מאסטר)</p><p>גיל מומלץ: 3 שנים ומעלה (מתאים לגילאי גן)</p><p>מידות הדינוזאור: גובה של כ-25 ס&quot;מ</p><p>תכולת האריזה: מסלול ברכיוזאורוס, רכב מיני מרשל, דמות דינוזאור, דף מדבקות לעיצוב המסלול.</p><p>ברקוד (UPC): 681147113466</p>",
@@ -2475,17 +2571,17 @@
         "https://parktoys.co.il/assets/product-1788105319885-8inimn.webp",
         "https://parktoys.co.il/assets/product-1788105328813-qgucq.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/mprts-hhrptkavt-srt-dynv-st-mshchk-hrmh-vmyrvts-out-cg3qrs",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/mprts-hhrptkavt-srt-dynv-st-mshchk-hrmh-vmyrvts-out-3vggz9",
       "categories": [
         "צעוצעים לבנים /דמויות/מותגים"
       ],
-      "updated_at": "2026-08-30T15:56:01.178Z"
+      "updated_at": "2026-12-06T12:22:00.508Z"
     },
     {
       "id": "1f3e1e5b-b3cc-4bd2-896b-0f7e0063d0f9",
-      "slug": "kbayt-chylvts-dynv-mprts-hhrptkavt-ay-hdynvzavrym-bavrk-mal-254-sm-am-mrshl-svlm-nptch-vmshgr-3-klyaym-paw-patrol-whi4kl",
+      "slug": "kbayt-chylvts-dynv-mprts-hhrptkavt-ay-hdynvzavrym-bavrk-mal-254-sm-am-mrshl-svlm-nptch-vmshgr-3-klyaym-paw-patrol-nedzvz",
       "name": "כבאית חילוץ דינו מפרץ ההרפתקאות: אי הדינוזאורים באורך מעל 25.4 ס״מ עם מרשל, סולם נפתח ומשגר 3 קליעים – PAW Patrol",
       "name_translations": {},
       "description": "",
@@ -2499,17 +2595,17 @@
       "images": [
         "https://parktoys.co.il/assets/product-1788105064097-sbs6rf.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/kbayt-chylvts-dynv-mprts-hhrptkavt-ay-hdynvzavrym-bavrk-mal-254-sm-am-mrshl-svlm-nptch-vmshgr-3-klyaym-paw-patrol-whi4kl",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/kbayt-chylvts-dynv-mprts-hhrptkavt-ay-hdynvzavrym-bavrk-mal-254-sm-am-mrshl-svlm-nptch-vmshgr-3-klyaym-paw-patrol-nedzvz",
       "categories": [
         "צעוצעים לבנים /דמויות/מותגים"
       ],
-      "updated_at": "2026-08-30T15:52:47.755Z"
+      "updated_at": "2026-12-06T12:32:02.124Z"
     },
     {
       "id": "ec317ae3-28a8-4d1e-8828-e16a62e3bac3",
-      "slug": "mprts-hhrptkavt-ay-hdynvzavrym-rkb-gryrh-al-shlt-sx24gt",
+      "slug": "mprts-hhrptkavt-ay-hdynvzavrym-rkb-gryrh-al-shlt-c3ufcc",
       "name": "מפרץ ההרפתקאות אי הדינוזאורים - רכב גרירה על שלט",
       "name_translations": {},
       "description": "",
@@ -2523,13 +2619,13 @@
       "images": [
         "https://parktoys.co.il/assets/product-1788104702419-at28ke.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/mprts-hhrptkavt-ay-hdynvzavrym-rkb-gryrh-al-shlt-sx24gt",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/mprts-hhrptkavt-ay-hdynvzavrym-rkb-gryrh-al-shlt-c3ufcc",
       "categories": [
         "צעוצעים לבנים /דמויות/מותגים"
       ],
-      "updated_at": "2026-08-30T15:46:30.326Z"
+      "updated_at": "2026-12-06T12:34:29.513Z"
     },
     {
       "id": "859711f4-7e01-43fb-8cd6-6a27e016a111",
@@ -2667,13 +2763,13 @@
       "images": [
         "https://parktoys.co.il/assets/product-1788099313342-fydsbl.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/zvma-mprts-hhrptkavt-srt-dynv-rkb-bsysy-30qm0y",
       "categories": [
         "צעוצעים לבנים /דמויות/מותגים"
       ],
-      "updated_at": "2026-08-30T14:16:09.765Z"
+      "updated_at": "2026-12-06T12:22:33.910Z"
     },
     {
       "id": "8d3ca164-4d70-4064-a7d0-38135cdfb303",
@@ -2740,13 +2836,13 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1788089443450-v20yrd.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/ryynbvkvrn-mgykvrn-gdvl-trru7t",
       "categories": [
         "בובות/ברבי"
       ],
-      "updated_at": "2026-08-30T11:46:22.975Z"
+      "updated_at": "2026-12-06T12:33:07.042Z"
     },
     {
       "id": "f75ee723-e1ad-421f-a17f-062ce4da4d69",
@@ -10211,13 +10307,13 @@
         "https://parktoys.co.il/assets/product-1784281300110-5pvxui.webp",
         "https://parktoys.co.il/assets/product-1784281311405-z7h8ud.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/mtvsy-al-gvldn-bvy-shchvr-mshnh-tsvrh-3-b-1-gvdl-12-sm-avnh-10-1ip7d3",
       "categories": [
         "צעוצעים לבנים /דמויות/מותגים"
       ],
-      "updated_at": "2026-07-17T09:42:09.233Z"
+      "updated_at": "2026-12-06T12:54:18.209Z"
     },
     {
       "id": "7270b44d-5178-433c-a5fe-fb7df322a95c",
