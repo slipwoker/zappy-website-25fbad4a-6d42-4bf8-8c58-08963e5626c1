@@ -4392,6 +4392,27 @@ Description: פארק הצעצועים - תודה שפניתם אלינו
 
 ## Product Catalog
 
+### סקוושי דינוזאור ענק מנצנץ
+URL: https://parktoys.co.il/product/skvvshy-dynvzavr-ank-mntsnts-zw84w9
+Price: 40.00 ILS
+Availability: In stock
+
+---
+
+### סקוושי תות ענק במילוי פירות
+URL: https://parktoys.co.il/product/skvvshy-tvt-ank-bmylvy-pyrvt-snnxdx
+Price: 40.00 ILS
+Availability: In stock
+
+---
+
+### סקוושי תפוח ענק
+URL: https://parktoys.co.il/product/skvvshy-tpvch-ank-eek1e8
+Price: 40.00 ILS
+Availability: In stock
+
+---
+
 ### 6 חליפות כדורגל ב200 מידה 12 רק
 URL: https://parktoys.co.il/product/6-chlypvt-kdvrgl-b200-mydh-12-rk-1tsf6u
 Price: 200.00 ILS (sale, was 400.00 ILS)
@@ -4870,8 +4891,8 @@ SKU: 810189761544
 
 ---
 
-### מצלמה מדפיסה סוניר 
-URL: https://parktoys.co.il/product/mtslmh-mdpysh-svnyr-ne6g4i
+### מצלמה מדפיסה סוניק
+URL: https://parktoys.co.il/product/mtslmh-mdpysh-svnyk-9jxz7o
 Price: 139.00 ILS
 Availability: In stock
 
@@ -5308,28 +5329,28 @@ Availability: In stock
 ### לימון נידו עם פרצוף 
 URL: https://parktoys.co.il/product/lymvn-nydv-am-prtsvp-skrrpj
 Price: 15.00 ILS
-Availability: In stock
+Availability: Out of stock
 
 ---
 
 ### רימון נידו 
 URL: https://parktoys.co.il/product/rymvn-nydv-rmw14j
 Price: 20.00 ILS
-Availability: In stock
+Availability: Out of stock
 
 ---
 
 ### מפלצת נידו ענקית 
 URL: https://parktoys.co.il/product/mpltst-nydv-ankyt-ssdw76
 Price: 20.00 ILS
-Availability: In stock
+Availability: Out of stock
 
 ---
 
 ### קוקידו-עוגיה סקווישי מסתורית
 URL: https://parktoys.co.il/product/kvkydv-avgyh-skvvyshy-mstvryt-ahgxmx
 Price: 20.00 ILS
-Availability: In stock
+Availability: Out of stock
 
 ---
 
@@ -5343,21 +5364,21 @@ Availability: In stock
 ### דובי נידו 
 URL: https://parktoys.co.il/product/dvby-nydv-gliin2
 Price: 15.00 ILS
-Availability: In stock
+Availability: Out of stock
 
 ---
 
 ### פטריק נידו
 URL: https://parktoys.co.il/product/ptryk-nydv-3fmldp
 Price: 15.00 ILS
-Availability: In stock
+Availability: Out of stock
 
 ---
 
 ### בובספוג נידו
 URL: https://parktoys.co.il/product/bvbspvg-nydv-g4xafn
 Price: 15.00 ILS
-Availability: In stock
+Availability: Out of stock
 
 ---
 
@@ -8529,7 +8550,7 @@ Availability: Out of stock
 ### סקווישי 4 מיני דונאטס דאמפלינג - Dumpling Squishy
 URL: https://parktoys.co.il/product/skvvyshy-4-myny-dvnats-damplyng-dumpling-squishy-fndnuc
 Price: 15.00 ILS (sale, was 25.00 ILS)
-Availability: In stock
+Availability: Out of stock
 
 ---
 

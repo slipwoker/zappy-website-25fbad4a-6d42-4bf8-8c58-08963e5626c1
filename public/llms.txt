@@ -76,7 +76,31 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 571** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+**Total active products: 574** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+
+### סקוושי דינוזאור ענק מנצנץ
+https://parktoys.co.il/product/skvvshy-dynvzavr-ank-mntsnts-zw84w9
+- Price: 40.00 ILS
+- Availability: In stock
+- Category: הטרנדים הכי חזקים בישראל 
+- Description: צעצוע מעיכה חמוד ומרגיע במיוחד בעיצוב דינוזאור ובגודל ג'מבו! סקוושי רך, גמיש ונעים למגע, בעל מרקם מיוחד (Sugar Filled) ועיצוב שקוף-מנצנץ שכיף למעוך, למתוח ולשחק איתו לאורך זמן. מושלם להפגת מתחים, משחק חושי והעסקת הידיים לילדים ולמבוגרים. גודל: ג'מבו (ענק) תכונות: רך במיוחד, גמיש, נמתח ומנצנץ גיל מומלץ: 3+
+- Image: https://parktoys.co.il/assets/product-1796753095596-fsp1l5.webp
+
+### סקוושי תות ענק במילוי פירות
+https://parktoys.co.il/product/skvvshy-tvt-ank-bmylvy-pyrvt-snnxdx
+- Price: 40.00 ILS
+- Availability: In stock
+- Category: הטרנדים הכי חזקים בישראל 
+- Description: צעצוע מעיכה מפנק ומהנה במיוחד בגודל ג'מבו! סקוושי תות ורוד ורך למגע, בעל מרקם גמיש ונעים (Sugar Filled) המכיל חתיכות פירות צבעוניות מרהיבות שנחשפות בכל לחיצה ומתיחה. מושלם להפגת מתחים, משחק חושי והעסקת הידיים לילדים ולמבוגרים. גודל: ג'מבו (ענק) תכונות: רך במיוחד, גמיש, נמתח ומכיל חתיכות פירות צבעוניות בפנים גיל מומלץ: 3+ לא למאכל!!
+- Image: https://parktoys.co.il/assets/product-enhanced-1796750580817-l3kfcg.webp
+
+### סקוושי תפוח ענק
+https://parktoys.co.il/product/skvvshy-tpvch-ank-eek1e8
+- Price: 40.00 ILS
+- Availability: In stock
+- Category: הטרנדים הכי חזקים בישראל 
+- Description: סקוושי תפוח ירוק ענק במילוי פירות – Jumbo Apple Squishהכירו את צעצוע המעיכה המושלם להפגת מתחים והנאה חושית! סקוושי תפוח ירוק בגודל ג'מבו, רך וגמיש במיוחד למגע, המגיע עם מילוי פנימי נעים (Sugar Filled) וחתיכות פירות צבעוניות מרהיבות הנחשפות בכל לחיצה ומתיחה. מתאים למשחק, הרגעה והעסקת הידיים לילדים ולמבוגרים כאחד. גודל: ג'מבו (ענק)תכונות: רך במיוחד, גמיש, נמתח ומכיל חתיכות פירות צבעוניות בפניםגיל מומלץ: 3+
+- Image: https://parktoys.co.il/assets/product-1796739059679-31l7x9.webp
 
 ### 6 חליפות כדורגל ב200 מידה 12 רק
 https://parktoys.co.il/product/6-chlypvt-kdvrgl-b200-mydh-12-rk-1tsf6u
@@ -575,8 +599,8 @@ https://parktoys.co.il/product/rvblvks-pat-mvgv-99-lylvt-bvbt-prvvh-bhptah-4jwys
 - Description: בובת פרווה מופתעת רובלוקס 99 לילות ביער (Roblox 99 Nights In The Forest Mystery Plush)! קופסת הפתעה מרגשת המסתירה בתוכה בובת פלאש איכותית ורכה של אחת מתוך 6 דמויות האספנות המוכרות מתוך משחק הרשת המצליח 99 לילות ביער. הבובה עשויה מבדים נעימים למגע ולחיבוק, וכוללת קוד דיגיטלי בלעדי לקבלת פריט וירטואלי ייחודי בתוך המשחק. פתרון נהדר למתנה מושלמת ומפתיעה עבור ילדים ומעריצי רובלוקס, המעודד משחק דמיון יצירתי, הפחתת מתחים וחוויית איסוף סוחפת. מיועד לילדים בגילאי 4 ומעלה.
 - Image: https://parktoys.co.il/assets/product-1792140383456-fydodc.webp
 
-### מצלמה מדפיסה סוניר 
-https://parktoys.co.il/product/mtslmh-mdpysh-svnyr-ne6g4i
+### מצלמה מדפיסה סוניק
+https://parktoys.co.il/product/mtslmh-mdpysh-svnyk-9jxz7o
 - Price: 139.00 ILS
 - Availability: In stock
 - Category: הטרנדים הכי חזקים בישראל 
@@ -1019,14 +1043,14 @@ https://parktoys.co.il/product/pts-alyyb-pvly-htsypvr-hksvmh-554uaz
 ### לימון נידו עם פרצוף 
 https://parktoys.co.il/product/lymvn-nydv-am-prtsvp-skrrpj
 - Price: 15.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: הטרנדים הכי חזקים בישראל 
 - Image: https://parktoys.co.il/assets/product-enhanced-1787147575460-tw5f3gl.webp
 
 ### רימון נידו 
 https://parktoys.co.il/product/rymvn-nydv-rmw14j
 - Price: 20.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: הטרנדים הכי חזקים בישראל 
 - Description: נעים בטירוףף
 - Image: https://parktoys.co.il/assets/product-enhanced-1787147300406-jrud3.webp
@@ -1034,14 +1058,14 @@ https://parktoys.co.il/product/rymvn-nydv-rmw14j
 ### מפלצת נידו ענקית 
 https://parktoys.co.il/product/mpltst-nydv-ankyt-ssdw76
 - Price: 20.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: הטרנדים הכי חזקים בישראל 
 - Image: https://parktoys.co.il/assets/product-enhanced-1787147079514-lap582.webp
 
 ### קוקידו-עוגיה סקווישי מסתורית
 https://parktoys.co.il/product/kvkydv-avgyh-skvvyshy-mstvryt-ahgxmx
 - Price: 20.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: הטרנדים הכי חזקים בישראל 
 - Description: עוגיית נידו מסתורית נמתחת ודביקה
 - Image: https://parktoys.co.il/assets/product-1787146157328-5hzxjw.webp
@@ -1057,21 +1081,21 @@ https://parktoys.co.il/product/damplyng-ank-sykrt-bhptah-8f73m6
 ### דובי נידו 
 https://parktoys.co.il/product/dvby-nydv-gliin2
 - Price: 15.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: הטרנדים הכי חזקים בישראל 
 - Image: https://parktoys.co.il/assets/product-enhanced-1787049763787-1sc484.webp
 
 ### פטריק נידו
 https://parktoys.co.il/product/ptryk-nydv-3fmldp
 - Price: 15.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: הטרנדים הכי חזקים בישראל 
 - Image: https://parktoys.co.il/assets/product-enhanced-1787049476726-jbsu3.webp
 
 ### בובספוג נידו
 https://parktoys.co.il/product/bvbspvg-nydv-g4xafn
 - Price: 15.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: הטרנדים הכי חזקים בישראל 
 - Image: https://parktoys.co.il/assets/product-enhanced-1787049400432-xc5h0i.webp
 
@@ -1599,30 +1623,6 @@ https://parktoys.co.il/product/bvbt-lvly-lylh-tvb-lvly-5yt5hp
 - Category: מוצרי תינוקות/מוצרי כוכבי ילדים/כלי נגינה
 - Description: בובת לולי - לילה טוב לולי Spark Toys בובת לולי ששרה שירי לילה ומנגינות עם תצוגת לד 4 צבעים מה שמאפשר חוויה מרגיעה של אורות וצלילים. בנוסף, לבובה מחובר מתלה לחיבור מהיר.
 - Image: https://parktoys.co.il/assets/product-enhanced-1785862572750-0xsop8.webp
-
-### אלופי הזיכרון והזריזות
-https://parktoys.co.il/product/alvpy-hzykrvn-vhzryzvt-zwlk16
-- Price: 80.00 ILS
-- Availability: In stock
-- Category: מוצרי תינוקות/מוצרי כוכבי ילדים/כלי נגינה
-- Description: משחקים ומשפרים את הזיכרון והזריזות גרסה חדשה ומשודרגת! לשיפור הזריזות וקואורדינציה שיפר היכולות הקוגניטיביות מעל 30 שלבי משחק אלופי הזיכרון: מסתכלים, זוכרים וחוזרים על המהלכים לפי הסדר! בכל שלב יתווסף לרצף מהלך נוסף, זכרו את רצף המהלכים וחזרו אחריהם. אלופי הזריזות: יש ללחוץ במהירות על הלחצנים הנדלקים. כולל תצוגה דיגיטלית של השלב במשחק. מופעל באמצעות סוללות 2*AA מגיל 3+
-- Image: https://parktoys.co.il/assets/product-enhanced-1785862167813-er0198.webp
-
-### מיקרופון מיני מאוס
-https://parktoys.co.il/product/mykrvpvn-myny-mavs-axotpp
-- Price: 59.99 ILS
-- Availability: In stock
-- Category: מוצרי תינוקות/מוצרי כוכבי ילדים/כלי נגינה
-- Description: מיקרופון קריוקי עם 10 צלילים מובנים חגיגה של אורות וצלילים מתחברים לטלפון ומתחילים לשיר!
-- Image: https://parktoys.co.il/assets/product-enhanced-1785862037669-zogiz.webp
-
-### ערכת קריוקי ברבי
-https://parktoys.co.il/product/arkt-kryvky-brby-kd6i3u
-- Price: 130.00 ILS
-- Availability: In stock
-- Category: מוצרי תינוקות/מוצרי כוכבי ילדים/כלי נגינה
-- Description: רבי קריוקי לשירה בציבור הסט כולל מיקרופון פעיל, מוזיקה מובנית ואורות מהבהבים המסונכרנים עם קצב השירים. קישוריות ניתן לחבר את המכשיר לנגני MP3 חיצוניים או מכשירים אחרים באמצעות AUX או Bluetooth כדי להאזין לשירים שלכם. עיצוב ואריזה האריזה כוללת עיצוב ורוד חמוד עם דמויות ברבי ומתאימה לילדים מגיל 3 ומעלה.
-- Image: https://parktoys.co.il/assets/product-enhanced-1785861694625-wn9jyp.webp
 
 ---
 

@@ -1,10 +1,82 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-08T12:10:17.095Z",
+  "generated_at": "2026-12-08T18:31:15.243Z",
   "base_url": "https://parktoys.co.il",
   "currency": "ILS",
-  "count": 571,
+  "count": 574,
   "products": [
+    {
+      "id": "80681761-4cca-4abf-b0cf-2f7fdb305b94",
+      "slug": "skvvshy-dynvzavr-ank-mntsnts-zw84w9",
+      "name": "סקוושי דינוזאור ענק מנצנץ",
+      "name_translations": {},
+      "description": "",
+      "short_description": "צעצוע מעיכה חמוד ומרגיע במיוחד בעיצוב דינוזאור ובגודל ג'מבו! סקוושי רך, גמיש ונעים למגע, בעל מרקם מיוחד (Sugar Filled) ועיצוב שקוף-מנצנץ שכיף למעוך, למתוח ולשחק איתו לאורך זמן.   מושלם להפגת מתחים, משחק חושי והעסקת הידיים לילדים ולמבוגרים.\n  גודל: ג'מבו (ענק)\nתכונות: רך במיוחד, גמיש, נמתח ומנצנץ\nגיל מומלץ: 3+ ",
+      "sku": null,
+      "brand": null,
+      "price": 40,
+      "base_price": 40,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-1796753095596-fsp1l5.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/skvvshy-dynvzavr-ank-mntsnts-zw84w9",
+      "categories": [
+        "הטרנדים הכי חזקים בישראל "
+      ],
+      "updated_at": "2026-12-08T18:05:08.661Z"
+    },
+    {
+      "id": "bbee1fa5-091b-4adc-983d-2fba6b7ccd4c",
+      "slug": "skvvshy-tvt-ank-bmylvy-pyrvt-snnxdx",
+      "name": "סקוושי תות ענק במילוי פירות",
+      "name_translations": {},
+      "description": "",
+      "short_description": "צעצוע מעיכה מפנק ומהנה במיוחד בגודל ג'מבו! סקוושי תות ורוד ורך למגע, בעל מרקם גמיש ונעים (Sugar Filled) המכיל חתיכות פירות צבעוניות מרהיבות שנחשפות בכל לחיצה ומתיחה.   מושלם להפגת מתחים, משחק חושי והעסקת הידיים לילדים ולמבוגרים.  \n גודל: ג'מבו (ענק)\nתכונות: רך במיוחד, גמיש, נמתח ומכיל חתיכות פירות צבעוניות בפנים\nגיל מומלץ: 3+\nלא למאכל!!",
+      "sku": null,
+      "brand": null,
+      "price": 40,
+      "base_price": 40,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-enhanced-1796750580817-l3kfcg.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/skvvshy-tvt-ank-bmylvy-pyrvt-snnxdx",
+      "categories": [
+        "הטרנדים הכי חזקים בישראל "
+      ],
+      "updated_at": "2026-12-08T17:23:19.054Z"
+    },
+    {
+      "id": "5e60ef84-3ee8-4cf9-a9e3-ac2ef9857010",
+      "slug": "skvvshy-tpvch-ank-eek1e8",
+      "name": "סקוושי תפוח ענק",
+      "name_translations": {},
+      "description": "",
+      "short_description": "\nסקוושי תפוח ירוק ענק במילוי פירות – Jumbo Apple Squishהכירו את צעצוע המעיכה המושלם להפגת מתחים והנאה חושית! סקוושי תפוח ירוק בגודל ג'מבו, רך וגמיש במיוחד למגע, המגיע עם מילוי פנימי נעים (Sugar Filled) וחתיכות פירות צבעוניות מרהיבות הנחשפות בכל לחיצה ומתיחה.   מתאים למשחק, הרגעה והעסקת הידיים לילדים ולמבוגרים כאחד.   גודל: ג'מבו (ענק)תכונות: רך במיוחד, גמיש, נמתח ומכיל חתיכות פירות צבעוניות בפניםגיל מומלץ: 3+",
+      "sku": null,
+      "brand": null,
+      "price": 40,
+      "base_price": 40,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-1796739059679-31l7x9.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/skvvshy-tpvch-ank-eek1e8",
+      "categories": [
+        "הטרנדים הכי חזקים בישראל "
+      ],
+      "updated_at": "2026-12-08T14:11:52.794Z"
+    },
     {
       "id": "bbb2fae4-c1a2-440d-99f3-134f019b7b1c",
       "slug": "6-chlypvt-kdvrgl-b200-mydh-12-rk-1tsf6u",
@@ -1572,10 +1644,10 @@
     },
     {
       "id": "f56a2b34-2c69-48cd-b73a-102c64ff18d9",
-      "slug": "mtslmh-mdpysh-svnyr-ne6g4i",
-      "name": "מצלמה מדפיסה סוניר ",
+      "slug": "mtslmh-mdpysh-svnyk-9jxz7o",
+      "name": "מצלמה מדפיסה סוניק",
       "name_translations": {},
-      "description": "<p class=\"ql-align-right\"> מצלמה דיגיטלית לצילום תמונות ולתיעוד רגעים מהיום־יום</p><p class=\"ql-align-right\">• רזולוציית צילום של 48 מגה־פיקסל</p><p class=\"ql-align-right\">• אפשרות להקלטת וידאו לצילום סרטונים לצד תמונות</p><p class=\"ql-align-right\">• הדפסה מיידית בשחור־לבן ישירות מהמצלמה, ללא צורך במחשב</p><p class=\"ql-align-right\">• כרטיס זיכרון בנפח 8GB כלול לשמירת תמונות וסרטונים</p><p class=\"ql-align-right\">• 4 גלילי נייר להדפסה כלולים בערכה</p><p class=\"ql-align-right\">• 6 טושים צבעוניים לצביעה ולקישוט התמונות המודפסות</p><p class=\"ql-align-right\">• רצועת נשיאה לנשיאת המצלמה בנוחות</p><p class=\"ql-align-right\">• משלבת צילום ויצירה ומעודדת התבוננות בסביבה וביטוי אישי</p><p class=\"ql-align-right\">תכולה</p><p class=\"ql-align-right\">✔ מצלמה דיגיטלית מדפיסה</p><p class=\"ql-align-right\">✔ 4 גלילי נייר להדפסה</p><p class=\"ql-align-right\">✔ 6 טושים צבעוניים</p><p class=\"ql-align-right\">✔ כרטיס זיכרון בנפח 8GB</p><p class=\"ql-align-right\">✔ רצועת נשיאה</p><p class=\"ql-align-right\">✔ כבל USB</p><p class=\"ql-align-right\">✔ הוראות הפעלה</p><p></p>",
+      "description": "<p class=\"ql-align-right\"> מצלמה דיגיטלית לצילום תמונות ולתיעוד רגעים מהיום־יום</p><p class=\"ql-align-right\">• רזולוציית צילום של 48 מגה־פיקסל</p><p class=\"ql-align-right\">• אפשרות להקלטת וידאו לצילום סרטונים לצד תמונות</p><p class=\"ql-align-right\">• הדפסה מיידית בשחור־לבן ישירות מהמצלמה, ללא צורך במחשב</p><p class=\"ql-align-right\">• כרטיס זיכרון בנפח 8GB כלול לשמירת תמונות וסרטונים</p><p class=\"ql-align-right\">• 4 גלילי נייר להדפסה כלולים בערכה</p><p class=\"ql-align-right\">• 6 טושים צבעוניים לצביעה ולקישוט התמונות המודפסות</p><p class=\"ql-align-right\">• רצועת נשיאה לנשיאת המצלמה בנוחות</p><p class=\"ql-align-right\">• משלבת צילום ויצירה ומעודדת התבוננות בסביבה וביטוי אישי</p><p class=\"ql-align-right\">תכולה</p><p class=\"ql-align-right\">✔ מצלמה דיגיטלית מדפיסה</p><p class=\"ql-align-right\">✔ 4 גלילי נייר להדפסה</p><p class=\"ql-align-right\">✔ 6 טושים צבעוניים</p><p class=\"ql-align-right\">✔ כרטיס זיכרון בנפח 8GB</p><p class=\"ql-align-right\">✔ רצועת נשיאה</p><p class=\"ql-align-right\">✔ כבל USB</p><p class=\"ql-align-right\">✔ הוראות הפעלה</p>",
       "short_description": "מצלמה דיגיטלית המשלבת צילום ויצירה בחוויה אחת, ומאפשרת לתעד רגעים מהיום־יום בתמונות ובסרטונים. ההדפסה המיידית בשחור־לבן מאפשרת להפוך את הצילומים למזכרות מוחשיות ישירות מהמצלמה, ללא צורך במחשב.\nהתמונות המודפסות הופכות לבסיס ליצירה אישית: ניתן לצבוע אותן, להוסיף ציורים וקישוטים ולתת לכל תמונה מראה ייחודי בעזרת הטושים המצורפים.\nכרטיס הזיכרון מאפשר לשמור תמונות וסרטונים, וגלילי הנייר המצורפים משלימים את חוויית ההדפסה והיצירה. השילוב בין בחירת נושאי הצילום לקישוט התמונות מעודד התבוננות בסביבה וביטוי ",
       "sku": null,
       "brand": null,
@@ -1588,12 +1660,12 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/mtslmh-mdpysh-svnyr-ne6g4i",
+      "url": "https://parktoys.co.il/product/mtslmh-mdpysh-svnyk-9jxz7o",
       "categories": [
         "הטרנדים הכי חזקים בישראל ",
         "מולטימדיה"
       ],
-      "updated_at": "2026-10-15T09:35:31.107Z"
+      "updated_at": "2026-12-08T12:31:20.613Z"
     },
     {
       "id": "19ad4b0b-8487-4531-9466-61adaaa8ab27",
@@ -3013,14 +3085,14 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1787147575460-tw5f3gl.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/lymvn-nydv-am-prtsvp-skrrpj",
       "categories": [
         "הטרנדים הכי חזקים בישראל ",
         "מתנות עד 99ש\"ח"
       ],
-      "updated_at": "2026-08-20T13:25:36.070Z"
+      "updated_at": "2026-12-08T12:32:54.987Z"
     },
     {
       "id": "cd9e4feb-a072-4b96-9723-3cffc489c09b",
@@ -3038,14 +3110,14 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1787147300406-jrud3.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/rymvn-nydv-rmw14j",
       "categories": [
         "הטרנדים הכי חזקים בישראל ",
         "מתנות עד 99ש\"ח"
       ],
-      "updated_at": "2026-08-20T13:25:51.535Z"
+      "updated_at": "2026-12-08T12:33:13.232Z"
     },
     {
       "id": "d3d5fa37-90ee-4f5f-83f3-b317166f5642",
@@ -3063,14 +3135,14 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1787147079514-lap582.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/mpltst-nydv-ankyt-ssdw76",
       "categories": [
         "הטרנדים הכי חזקים בישראל ",
         "מתנות עד 99ש\"ח"
       ],
-      "updated_at": "2026-08-20T13:26:04.923Z"
+      "updated_at": "2026-12-08T12:35:45.663Z"
     },
     {
       "id": "57a5e69e-9a80-49eb-8a19-0dd182ada532",
@@ -3088,14 +3160,14 @@
       "images": [
         "https://parktoys.co.il/assets/product-1787146157328-5hzxjw.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/kvkydv-avgyh-skvvyshy-mstvryt-ahgxmx",
       "categories": [
         "הטרנדים הכי חזקים בישראל ",
         "מתנות עד 99ש\"ח"
       ],
-      "updated_at": "2026-08-20T13:27:31.476Z"
+      "updated_at": "2026-12-08T12:35:06.435Z"
     },
     {
       "id": "ac2623e2-17a2-443f-b7b5-4f4719a26a0f",
@@ -3138,14 +3210,14 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1787049763787-1sc484.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/dvby-nydv-gliin2",
       "categories": [
         "הטרנדים הכי חזקים בישראל ",
         "מתנות עד 99ש\"ח"
       ],
-      "updated_at": "2026-08-20T13:28:28.954Z"
+      "updated_at": "2026-12-08T12:36:14.379Z"
     },
     {
       "id": "7fe23504-d624-4282-bbe4-86a2d36c2b90",
@@ -3163,14 +3235,14 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1787049476726-jbsu3.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/ptryk-nydv-3fmldp",
       "categories": [
         "הטרנדים הכי חזקים בישראל ",
         "מתנות עד 99ש\"ח"
       ],
-      "updated_at": "2026-08-20T13:28:42.105Z"
+      "updated_at": "2026-12-08T12:36:14.379Z"
     },
     {
       "id": "1a6897e9-8baa-42b4-8d25-b6895b99328d",
@@ -3188,14 +3260,14 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1787049400432-xc5h0i.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/bvbspvg-nydv-g4xafn",
       "categories": [
         "הטרנדים הכי חזקים בישראל ",
         "מתנות עד 99ש\"ח"
       ],
-      "updated_at": "2026-08-20T13:29:07.904Z"
+      "updated_at": "2026-12-08T12:36:14.379Z"
     },
     {
       "id": "ecf91535-03f9-41ed-82a3-51ab504c4296",
@@ -13667,13 +13739,13 @@
       "images": [
         "https://parktoys.co.il/assets/product-1782375300844-v7y15y.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/skvvyshy-4-myny-dvnats-damplyng-dumpling-squishy-fndnuc",
       "categories": [
         "הטרנדים הכי חזקים בישראל "
       ],
-      "updated_at": "2026-06-25T08:18:13.949Z"
+      "updated_at": "2026-12-08T12:35:31.817Z"
     },
     {
       "id": "2e285199-67be-4a63-91a6-bc6d2e45c5f3",
