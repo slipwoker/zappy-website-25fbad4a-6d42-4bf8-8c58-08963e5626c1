@@ -1,10 +1,40 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-07T16:30:58.625Z",
+  "generated_at": "2026-12-08T12:00:36.125Z",
   "base_url": "https://parktoys.co.il",
   "currency": "ILS",
-  "count": 570,
+  "count": 571,
   "products": [
+    {
+      "id": "bbb2fae4-c1a2-440d-99f3-134f019b7b1c",
+      "slug": "chlypvt-kdvrgl-arvkvt-mydh-12-6-b200-myks-chlypvt-g3qfvd",
+      "name": "חליפות כדורגל ארוכות מידה 12 6 ב200 מיקס חליפות ",
+      "name_translations": {},
+      "description": "",
+      "short_description": "מבצע חיסול מידות 12 \n6 חליפות ארוכות מידה 12 רק ב200 שח חיסול",
+      "sku": null,
+      "brand": null,
+      "price": 200,
+      "base_price": 400,
+      "sale_price": 200,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-enhanced-1796727465279-n0k4pm.webp",
+        "https://parktoys.co.il/assets/product-1796727439723-5b14g6.webp",
+        "https://parktoys.co.il/assets/product-enhanced-1796727492261-d3xb3t.webp",
+        "https://parktoys.co.il/assets/product-enhanced-1796727540868-vy6il.webp",
+        "https://parktoys.co.il/assets/product-1796727594477-te8sacf.webp",
+        "https://parktoys.co.il/assets/product-1796727617195-jfjco.webp",
+        "https://parktoys.co.il/assets/product-enhanced-1796727681071-w0rz7.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/chlypvt-kdvrgl-arvkvt-mydh-12-6-b200-myks-chlypvt-g3qfvd",
+      "categories": [
+        "חליפות כדורגל ארוכות לילדים"
+      ],
+      "updated_at": "2026-12-08T11:04:18.497Z"
+    },
     {
       "id": "ff74bf31-f6e6-4d2d-9653-4c85ca3becb3",
       "slug": "chlypt-pvtr-pvrtvgl-34gsmm",
