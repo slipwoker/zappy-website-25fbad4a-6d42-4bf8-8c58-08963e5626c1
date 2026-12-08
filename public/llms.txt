@@ -78,13 +78,13 @@ Information about WCAG compliance and accessibility features.
 
 **Total active products: 571** (showing first 200; full catalog at https://parktoys.co.il/products.json)
 
-### חליפות כדורגל ארוכות מידה 12 6 ב200 מיקס חליפות 
-https://parktoys.co.il/product/chlypvt-kdvrgl-arvkvt-mydh-12-6-b200-myks-chlypvt-g3qfvd
+### 6 חליפות כדורגל ב200 מידה 12 רק
+https://parktoys.co.il/product/6-chlypvt-kdvrgl-b200-mydh-12-rk-1tsf6u
 - Price: 200.00 ILS (sale, was 400.00 ILS)
 - Availability: In stock
 - Category: חליפות כדורגל ארוכות לילדים
 - Description: מבצע חיסול מידות 12 6 חליפות ארוכות מידה 12 רק ב200 שח חיסול
-- Image: https://parktoys.co.il/assets/product-enhanced-1796727465279-n0k4pm.webp
+- Image: https://parktoys.co.il/assets/product-1796731706985-zw8sa.webp
 
 ### חליפת פוטר פורטוגל 
 https://parktoys.co.il/product/chlypt-pvtr-pvrtvgl-34gsmm
