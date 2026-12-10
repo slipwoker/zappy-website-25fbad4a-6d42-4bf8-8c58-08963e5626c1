@@ -1,10 +1,34 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-10T20:48:00.280Z",
+  "generated_at": "2026-12-10T21:30:08.577Z",
   "base_url": "https://parktoys.co.il",
   "currency": "ILS",
-  "count": 577,
+  "count": 578,
   "products": [
+    {
+      "id": "d1a38a39-eb42-4330-8305-d83ae7a697eb",
+      "slug": "klpy-aspnvt-pvkymvn-pokemon-tcg-30th-collection-japanese-booster-box-marz-20-chpysvt-lxhixh",
+      "name": "קלפי אספנות פוקימון Pokemon TCG: 30th Collection (Japanese) Booster Box - מארז 20 חפיסות",
+      "name_translations": {},
+      "description": "",
+      "short_description": "חוגגים 30 שנים מופלאות של Pokémon עם מארז אספנות מיוחד שמביא אל האוסף דמות מוכרת ואהובה במיוחד. במארז תמצאו את Lucario כקלף פרומו מבריק מסוג Foil, לצד גיליון מדבקות טכנולוגיה מעוצב featuring Lucario, Pikachu ו-Mewtwo. החוויה ממשיכה עם שלוש חבילות בוסטר מהרחבת 30th Celebration, שמוסיפות לכל פתיחה רגע של הפתעה, התרגשות ואפשרות להרחיב את האוסף בקלפים נוספים מעולם Pokémon. זהו מארז נהדר לאספנים, למעריצי הסדרה ולכל מי שרוצה לציין את חגיגות ה-30 של Pokémon עם פריט צבעוני, חגיגי ומלא נוסטלגיה.",
+      "sku": null,
+      "brand": null,
+      "price": 548,
+      "base_price": 649,
+      "sale_price": 548,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-1796938052783-wcepnh.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/klpy-aspnvt-pvkymvn-pokemon-tcg-30th-collection-japanese-booster-box-marz-20-chpysvt-lxhixh",
+      "categories": [
+        "קלפי פוקימון יפנים מקוריים "
+      ],
+      "updated_at": "2026-12-10T21:29:17.635Z"
+    },
     {
       "id": "3e1d9f2d-865a-465f-8348-49aafb6d4183",
       "slug": "klpy-pvkymvn-trstl-pstybl-bvstr-bvks-ypnyt-terastal-festival-ex-sv8a-wqk43m",
