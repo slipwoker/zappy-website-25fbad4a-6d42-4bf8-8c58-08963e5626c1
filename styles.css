@@ -27051,6 +27051,34 @@ html body .zappy-category-showcase .cat-product-strip--8 { -webkit-overflow-scro
 body .cart-promo-note {
 
 }
+
+.pokemon-carousel-section .pokemon-carousel {
+  aspect-ratio: 16/9 !important;
+  max-width: 100% !important;
+}
+
+.pokemon-carousel-section .zappy-carousel-slide img {
+  object-fit: cover !important;
+}
+
+.pokemon-carousel-section .zappy-carousel-item {
+  background: var(--background-color, var(--background, var(--bg-light, #ffffff)));
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.pokemon-carousel-section .zappy-carousel-item img {
+  width: 100% !important;
+  height: 240px !important;
+  object-fit: cover !important;
+  max-width: none !important;
+}
+
+.pokemon-carousel-section .zappy-carousel-track {
+  align-items: stretch;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
