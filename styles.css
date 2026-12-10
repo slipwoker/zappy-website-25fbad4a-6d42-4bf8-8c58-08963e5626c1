@@ -27079,6 +27079,54 @@ body .cart-promo-note {
 .pokemon-carousel-section .zappy-carousel-track {
   align-items: stretch;
 }
+
+#pokemon-carousel #zappy-carousel-1796934588644-yq0hmh {
+  aspect-ratio: auto !important;
+  height: auto !important;
+}
+
+#zappy-carousel-1796934588644-yq0hmh .zappy-carousel-container-wrapper {
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scroll-behavior: smooth;
+}
+
+#zappy-carousel-1796934588644-yq0hmh .zappy-carousel-track {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  gap: 16px !important;
+  transform: none !important;
+}
+
+#zappy-carousel-1796934588644-yq0hmh .zappy-carousel-slide {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  z-index: auto !important;
+  flex: 0 0 220px !important;
+  width: 220px !important;
+}
+
+#zappy-carousel-1796934588644-yq0hmh .zappy-carousel-slide img {
+  width: 100% !important;
+  height: 220px !important;
+  object-fit: cover !important;
+}
+
+#zappy-carousel-1796934588644-yq0hmh .zappy-carousel-btn {
+  display: none !important;
+}
+
+#zappy-carousel-1796934588644-yq0hmh .zappy-carousel-dots {
+  display: none !important;
+}
+/* zappy-self-heal */
+#zappy-carousel-1796934588644-yq0hmh .zappy-carousel-container-wrapper { overflow-x: auto !important; }
+
+/* zappy-self-heal */
+html body #zappy-carousel-1796934588644-yq0hmh .zappy-carousel-container-wrapper { overflow-x: auto !important; }
+
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
