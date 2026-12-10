@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-10T22:45:55.849Z",
+  "generated_at": "2026-12-10T23:02:27.401Z",
   "base_url": "https://parktoys.co.il",
   "currency": "ILS",
   "count": 578,
@@ -270,8 +270,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlypt-pvtr-pvrtvgl-34gsmm",
-      "categories": [],
-      "updated_at": "2026-12-07T16:30:30.251Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:55:01.982Z"
     },
     {
       "id": "0df48f93-695e-4b99-831c-1b4498798318",
@@ -316,8 +318,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlypt-chvrp-pvrtvgl-rshmy-njghjh",
-      "categories": [],
-      "updated_at": "2026-12-07T15:52:42.136Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T23:00:08.960Z"
     },
     {
       "id": "0ff74261-3976-407f-ab57-73743ce18069",
@@ -338,8 +342,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlypt-chvrp-brtslvnh-rshmy-rr5oig",
-      "categories": [],
-      "updated_at": "2026-12-07T15:47:23.040Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T23:00:08.858Z"
     },
     {
       "id": "70b5c4d0-73b6-48ee-a443-a8556b496c81",
@@ -360,8 +366,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-kvbyvt-rshmy-nyvm1i",
-      "categories": [],
-      "updated_at": "2026-12-07T15:43:29.256Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:55:01.869Z"
     },
     {
       "id": "d5877fd1-c84b-42b0-af28-f73cefb842d1",
@@ -382,8 +390,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-rshmy-bjyrje",
-      "categories": [],
-      "updated_at": "2026-12-07T15:39:54.037Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:55:36.121Z"
     },
     {
       "id": "5b3b780a-b1eb-40ca-83ce-f4ef8fb932b2",
@@ -450,8 +460,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlyph-pvtr-chyph-lw7f6y",
-      "categories": [],
-      "updated_at": "2026-11-24T11:32:58.718Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:57:53.936Z"
     },
     {
       "id": "1ad953af-8b65-49cb-a175-59a0944be01d",
@@ -472,8 +484,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/kpvtsvn-chyph-007d6f",
-      "categories": [],
-      "updated_at": "2026-11-24T11:40:22.174Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:57:53.834Z"
     },
     {
       "id": "f4453fce-545b-488d-a8d7-da10422d1bd5",
@@ -518,8 +532,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/kpvtsvn-mdryd-4islsd",
-      "categories": [],
-      "updated_at": "2026-11-24T11:41:01.236Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:56:22.459Z"
     },
     {
       "id": "d018d9d7-3fce-4670-a842-f01420ab37a6",
@@ -540,8 +556,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlypt-pvtr-mdryd-9c8ee0",
-      "categories": [],
-      "updated_at": "2026-11-18T14:36:54.584Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:56:22.570Z"
     },
     {
       "id": "a65f1a15-4471-4527-ae58-7b6764caf880",
@@ -606,8 +624,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/kpvtsvn-yrvshlym-x8z3yr",
-      "categories": [],
-      "updated_at": "2026-11-24T11:42:32.983Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:58:56.594Z"
     },
     {
       "id": "631e1e0b-4d9e-403b-b4e1-5384369e74d1",
@@ -628,8 +648,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlypt-pvtr-yrvshlym-3vn2rh",
-      "categories": [],
-      "updated_at": "2026-11-18T13:35:43.207Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:58:56.486Z"
     },
     {
       "id": "4b4946d1-50f9-44be-97a5-387c38f3afc6",
@@ -650,8 +672,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlypt-pvtr-tl-abyb-tshvb-pa11qv",
-      "categories": [],
-      "updated_at": "2026-11-18T13:33:57.702Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:57:14.378Z"
     },
     {
       "id": "c0998401-ec6b-4487-97fc-e92326fcb3a2",
@@ -722,8 +746,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlypt-chvrp-brzyl-35zydx",
-      "categories": [],
-      "updated_at": "2026-11-26T08:37:24.183Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T23:00:38.434Z"
     },
     {
       "id": "2c2e6904-1b9a-4d21-bca4-288feb42882b",
@@ -744,12 +770,14 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlypt-chvrp-argtynh-jy40so",
-      "categories": [],
-      "updated_at": "2026-11-26T08:38:52.711Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T23:01:11.127Z"
     },
     {
       "id": "a0a274ba-7854-441e-ba20-436e1d5e01f7",
-      "slug": "chlypt-kdvrgl-arvkh-mdryd-apvr-03fjah",
+      "slug": "chlypt-kdvrgl-arvkh-mdryd-apvr-arktlf",
       "name": "חליפת כדורגל ארוכה מדריד אפור ",
       "name_translations": {},
       "description": "",
@@ -765,9 +793,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-arvkh-mdryd-apvr-03fjah",
-      "categories": [],
-      "updated_at": "2026-11-20T11:32:09.751Z"
+      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-arvkh-mdryd-apvr-arktlf",
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:51:45.165Z"
     },
     {
       "id": "72e6f497-c9eb-46e8-bcea-93e39b959ce5",
@@ -810,8 +840,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlypt-chvrp-yshral-ojx453",
-      "categories": [],
-      "updated_at": "2026-11-24T09:00:59.407Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T23:01:43.169Z"
     },
     {
       "id": "4864dc52-f3aa-4a3f-8fa7-c0fc598087ad",
@@ -832,8 +864,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlypt-chvrp-tl-abyb-026ksa",
-      "categories": [],
-      "updated_at": "2026-11-12T17:42:50.727Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:57:14.278Z"
     },
     {
       "id": "2f85b02c-e1c3-4c57-980d-fb203cef9cc6",
@@ -854,8 +888,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlypt-chvrp-chyph-hgcbao",
-      "categories": [],
-      "updated_at": "2026-12-03T16:25:16.594Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:58:16.144Z"
     },
     {
       "id": "47c3eb57-f9ae-4c86-b582-97864afa8ae6",
@@ -876,8 +912,10 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://parktoys.co.il/product/chlypt-chvrp-yrvshlym-eqmyfw",
-      "categories": [],
-      "updated_at": "2026-11-24T08:58:56.471Z"
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:59:32.501Z"
     },
     {
       "id": "04c99d9b-c7db-49a5-ae81-7aeded104240",
@@ -905,7 +943,7 @@
     },
     {
       "id": "7f0e3652-9b7b-4e87-b631-8ce2118e4ddd",
-      "slug": "chlypt-kdvrgl-arvkh-tsrpt-ambph-ql7jlq",
+      "slug": "chlypt-kdvrgl-arvkh-tsrpt-ambph-2c2hb3",
       "name": "חליפת כדורגל ארוכה צרפת אמבפה",
       "name_translations": {},
       "description": "",
@@ -921,9 +959,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-arvkh-tsrpt-ambph-ql7jlq",
-      "categories": [],
-      "updated_at": "2026-11-12T17:36:05.313Z"
+      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-arvkh-tsrpt-ambph-2c2hb3",
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-10T22:50:13.659Z"
     },
     {
       "id": "4bfd10b7-c485-45c8-a6e3-d6bfa4237811",
@@ -1145,7 +1185,7 @@
     },
     {
       "id": "ecf83d19-3ded-4369-8038-99de8c310ffb",
-      "slug": "chlypt-kdvrgl-tl-abyb-arvkh-59g08y",
+      "slug": "chlypt-kdvrgl-tl-abyb-arvkh-5h1cl4",
       "name": "חליפת כדורגל תל אביב  ארוכה ",
       "name_translations": {},
       "description": "",
@@ -1161,15 +1201,15 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-tl-abyb-arvkh-59g08y",
+      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-tl-abyb-arvkh-5h1cl4",
       "categories": [
-        "חליפות כדורגל קצרות לילדים"
+        "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-11-12T17:35:40.273Z"
+      "updated_at": "2026-12-10T22:53:13.663Z"
     },
     {
       "id": "da341ca4-8c03-4932-ba5d-623af0122582",
-      "slug": "chlypt-kdvrgl-chyph-arvkh-c3a3nq",
+      "slug": "chlypt-kdvrgl-chyph-arvkh-1yefo6",
       "name": "חליפת כדורגל חיפה ארוכה",
       "name_translations": {},
       "description": "",
@@ -1185,15 +1225,15 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-chyph-arvkh-c3a3nq",
+      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-chyph-arvkh-1yefo6",
       "categories": [
-        "חליפות כדורגל קצרות לילדים"
+        "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-11-12T17:35:20.690Z"
+      "updated_at": "2026-12-10T22:53:47.476Z"
     },
     {
       "id": "9c5661ac-f37d-4e7d-b015-89617c7f7c15",
-      "slug": "chlypt-kdvrgl-mdryd-arvkh-ambph-7lf00x",
+      "slug": "chlypt-kdvrgl-mdryd-arvkh-ambph-wy3p7b",
       "name": "חליפת כדורגל מדריד ארוכה אמבפה",
       "name_translations": {},
       "description": "",
@@ -1209,15 +1249,15 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-mdryd-arvkh-ambph-7lf00x",
+      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-mdryd-arvkh-ambph-wy3p7b",
       "categories": [
-        "חליפות כדורגל קצרות לילדים"
+        "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-11-12T17:37:56.343Z"
+      "updated_at": "2026-12-10T22:52:22.628Z"
     },
     {
       "id": "b9f4f068-2222-48cd-b019-f22eed7347a0",
-      "slug": "chlypt-kdvrgl-arvkh-sprd-lamyn-yaml-dpryzs",
+      "slug": "chlypt-kdvrgl-arvkh-sprd-lamyn-yaml-koqsez",
       "name": "חליפת כדורגל ארוכה ספרד- לאמין יאמל ",
       "name_translations": {},
       "description": "",
@@ -1233,11 +1273,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-arvkh-sprd-lamyn-yaml-dpryzs",
+      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-arvkh-sprd-lamyn-yaml-koqsez",
       "categories": [
-        "חליפות כדורגל קצרות לילדים"
+        "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-11-12T17:34:26.343Z"
+      "updated_at": "2026-12-10T22:51:13.559Z"
     },
     {
       "id": "ad0e2a36-90dd-478f-82a7-566ff529ef55",
@@ -1265,7 +1305,7 @@
     },
     {
       "id": "e9fbc6ff-2b98-4886-a15f-6ee854765bcb",
-      "slug": "chlypt-kdvrgl-argtynh-arvkh-msy-b6mqb1",
+      "slug": "chlypt-kdvrgl-argtynh-arvkh-msy-v8cn2l",
       "name": "חליפת כדורגל ארגטינה ארוכה -מסי",
       "name_translations": {},
       "description": "",
@@ -1281,11 +1321,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-argtynh-arvkh-msy-b6mqb1",
+      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-argtynh-arvkh-msy-v8cn2l",
       "categories": [
-        "חליפות כדורגל קצרות לילדים"
+        "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-11-12T17:34:57.738Z"
+      "updated_at": "2026-12-10T22:49:46.989Z"
     },
     {
       "id": "e467d0af-493d-48ee-8cba-a9fd79c681e0",
