@@ -76,7 +76,14 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 578** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+**Total active products: 579** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+
+### חבילה קלפים פוקימון יפני 30 שנה מקורי
+https://parktoys.co.il/product/chbylh-klpym-pvkymvn-ypny-30-shnh-mkvry-i1o3q5
+- Price: 35.00 ILS (sale, was 50.00 ILS)
+- Availability: In stock
+- Category: קלפי פוקימון יפנים מקוריים 
+- Image: https://parktoys.co.il/assets/product-enhanced-1797342683439-dl3af6.webp
 
 ### קלפי אספנות פוקימון Pokemon TCG: 30th Collection (Japanese) Booster Box - מארז 20 חפיסות
 https://parktoys.co.il/product/klpy-aspnvt-pvkymvn-pokemon-tcg-30th-collection-japanese-booster-box-marz-20-chpysvt-lxhixh
@@ -251,9 +258,10 @@ https://parktoys.co.il/product/chlypt-pvtr-mdryd-9c8ee0
 - Image: https://parktoys.co.il/assets/product-enhanced-1795012555448-kyukf.webp
 
 ### חליפת פוטר ברצלונה 
-https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-1uuyy3
+https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-divcy1
 - Price: 120.00 ILS (sale, was 150.00 ILS)
 - Availability: In stock
+- Category: חליפות כדורגל ארוכות
 - Image: https://parktoys.co.il/assets/product-enhanced-1795012387377-qiap9.webp
 
 ### קפוצון ברצלונה
@@ -1609,14 +1617,6 @@ https://parktoys.co.il/product/mzvvdh-yvpy-shl-byt-hbvbvt-shl-gby-wnlltz
 - Category: בובות/ברבי
 - Description: מזווודה יופי של בית הבובות של גבי כולל מבחר אביזרים עשיר
 - Image: https://parktoys.co.il/assets/product-enhanced-1785928095152-2evd3.webp
-
-### מזוודה יופי ברבי 
-https://parktoys.co.il/product/mzvvdh-yvpy-brby-diiewf
-- Price: 59.00 ILS
-- Availability: In stock
-- Category: בובות/ברבי
-- Description: מזוודה יופי ברבי כולל מבחר אביזרים
-- Image: https://parktoys.co.il/assets/product-enhanced-1785927867633-iujg7h.webp
 
 ---
 

@@ -38,9 +38,10 @@ Description: היכנסו לפארק הצעצועים ומצאו את הלהיט
 - קורקינטים ←
 - רובלוקס ←
 - קלפי פוקימון יפנים מקוריים ←
-0
+0                                    משלוח מהיר לכל הארץ | 3-5 ימי עסקים  משלוח חינם מעל ₪399  איסוף עצמי מראש העין  תשלום מאובטח
 
 ## חליפות כדורגל ארוכות
+
 
 
 לכל חליפות הכדורגל הארוכות
@@ -4411,6 +4412,13 @@ Description: פארק הצעצועים - תודה שפניתם אלינו
 
 ## Product Catalog
 
+### חבילה קלפים פוקימון יפני 30 שנה מקורי
+URL: https://parktoys.co.il/product/chbylh-klpym-pvkymvn-ypny-30-shnh-mkvry-i1o3q5
+Price: 35.00 ILS (sale, was 50.00 ILS)
+Availability: In stock
+
+---
+
 ### קלפי אספנות פוקימון Pokemon TCG: 30th Collection (Japanese) Booster Box - מארז 20 חפיסות
 URL: https://parktoys.co.il/product/klpy-aspnvt-pvkymvn-pokemon-tcg-30th-collection-japanese-booster-box-marz-20-chpysvt-lxhixh
 Price: 548.00 ILS (sale, was 649.00 ILS)
@@ -4581,7 +4589,7 @@ Availability: In stock
 ---
 
 ### חליפת פוטר ברצלונה 
-URL: https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-1uuyy3
+URL: https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-divcy1
 Price: 120.00 ILS (sale, was 150.00 ILS)
 Availability: In stock
 
