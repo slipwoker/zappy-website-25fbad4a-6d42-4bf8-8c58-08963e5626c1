@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-15T13:52:13.402Z",
+  "generated_at": "2026-12-16T10:02:50.778Z",
   "base_url": "https://parktoys.co.il",
   "currency": "ILS",
   "count": 579,
@@ -248,7 +248,7 @@
     },
     {
       "id": "bbb2fae4-c1a2-440d-99f3-134f019b7b1c",
-      "slug": "6-chlypvt-kdvrgl-b200-mydh-12-rk-1tsf6u",
+      "slug": "6-chlypvt-kdvrgl-b200-mydh-12-rk-8jnfhe",
       "name": "6 חליפות כדורגל ב200 מידה 12 רק",
       "name_translations": {},
       "description": "",
@@ -271,9 +271,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/6-chlypvt-kdvrgl-b200-mydh-12-rk-1tsf6u",
-      "categories": [],
-      "updated_at": "2026-12-08T12:09:54.225Z"
+      "url": "https://parktoys.co.il/product/6-chlypvt-kdvrgl-b200-mydh-12-rk-8jnfhe",
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-16T10:02:30.322Z"
     },
     {
       "id": "ff74bf31-f6e6-4d2d-9653-4c85ca3becb3",
