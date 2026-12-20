@@ -4413,16 +4413,16 @@ Description: פארק הצעצועים - תודה שפניתם אלינו
 ## Product Catalog
 
 ### חבילה קלפים פוקימון יפני 30 שנה מקורי
-URL: https://parktoys.co.il/product/chbylh-klpym-pvkymvn-ypny-30-shnh-mkvry-i1o3q5
+URL: https://parktoys.co.il/product/chbylh-klpym-pvkymvn-ypny-30-shnh-mkvry-r15a67
 Price: 35.00 ILS (sale, was 50.00 ILS)
-Availability: In stock
+Availability: Out of stock
 
 ---
 
 ### קלפי אספנות פוקימון Pokemon TCG: 30th Collection (Japanese) Booster Box - מארז 20 חפיסות
-URL: https://parktoys.co.il/product/klpy-aspnvt-pvkymvn-pokemon-tcg-30th-collection-japanese-booster-box-marz-20-chpysvt-lxhixh
+URL: https://parktoys.co.il/product/klpy-aspnvt-pvkymvn-pokemon-tcg-30th-collection-japanese-booster-box-marz-20-chpysvt-ei4ex5
 Price: 548.00 ILS (sale, was 649.00 ILS)
-Availability: In stock
+Availability: Out of stock
 
 ---
 
