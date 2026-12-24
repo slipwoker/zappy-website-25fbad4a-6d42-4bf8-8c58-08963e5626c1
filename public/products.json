@@ -1,10 +1,103 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-20T18:07:11.624Z",
+  "generated_at": "2026-12-24T09:40:00.428Z",
   "base_url": "https://parktoys.co.il",
   "currency": "ILS",
-  "count": 579,
+  "count": 582,
   "products": [
+    {
+      "id": "d192eeb1-acef-40c8-90c4-f4dffb71ba5e",
+      "slug": "marz-avhdym-mkby-tl-abyb-nq3ova",
+      "name": "מארז אוהדים מכבי תל אביב ",
+      "name_translations": {},
+      "description": "",
+      "short_description": "### 💛💙 מארז אוהדים מפנק – מכבי תל אביב 💙💛\n\nהמארז המושלם לכל אוהד ואוהדת של מכבי תל אביב! ⚽\n\nמארז אוהדים ענק ומיוחד עם מגוון אביזרים מדליקים ושימושיים, כדי להראות את האהבה לקבוצה בכל מקום!\n\n**מה כולל המארז?**\n- 🧢 כובע אוהדים של מכבי תל אביב\n- ⌚ שעון בעיצוב הקבוצה\n- 📿 שרשרת אוהדים\n- 🕶️ משקפי אוהדים\n- 👛 ארנק בעיצוב מכבי תל אביב\n- 🧣 צעיף אוהדים\n- 💡 מנורת לילה בעיצוב הקבוצה\n- 🧤 כפפות אוהדים\n\n🎁 מתנה מושלמת לימי הולדת, לחגים ולכל אוהד שרוף של הצהובים!\n\n**יאללה מכבי! 💛💙**",
+      "sku": null,
+      "brand": null,
+      "price": 249,
+      "base_price": 249,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-1798103683496-gjix1.webp",
+        "https://parktoys.co.il/assets/product-1798103703243-2ops6m.webp",
+        "https://parktoys.co.il/assets/product-1798103722299-jtgdhj.webp",
+        "https://parktoys.co.il/assets/product-1798103740959-zg7u4.webp",
+        "https://parktoys.co.il/assets/product-1798103760215-3yp1a.webp",
+        "https://parktoys.co.il/assets/product-1798103928711-ez2nop.webp",
+        "https://parktoys.co.il/assets/product-1798104389725-iudtp2.webp",
+        "https://parktoys.co.il/assets/product-1798105127816-bob7f.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/marz-avhdym-mkby-tl-abyb-nq3ova",
+      "categories": [
+        "מארזי אוהדים"
+      ],
+      "updated_at": "2026-12-24T09:39:26.496Z"
+    },
+    {
+      "id": "b990093e-3f67-496e-8dc5-982330b86c10",
+      "slug": "marz-avhdym-mkby-chyph-d472n4",
+      "name": "מארז אוהדים מכבי חיפה",
+      "name_translations": {},
+      "description": "",
+      "short_description": "### 💚⚽ מארז אוהדים מפנק – מכבי חיפה ⚽💚\n\nהמתנה המושלמת לכל אוהד ואוהדת של מכבי חיפה! 💚\n\nמארז אוהדים מיוחד ומפנק עם כל מה שצריך כדי להראות את האהבה לקבוצה בכל מקום ובכל זמן.\n\n**מה כולל המארז?**\n- ⌚ שעון בעיצוב מכבי חיפה\n- 🧢 כובע אוהדים\n- 🧣 צעיף של מכבי חיפה\n- 💡 מנורת לילה בעיצוב הקבוצה\n- 🧤 כפפות אוהדים\n- 📿 שרשרת אוהדים\n- 👛 ארנק בעיצוב מכבי חיפה\n\n🎁 מתנה מושלמת לימי הולדת, חגים ולכל אוהד שרוף של הירוקים!\n\n**יאללה מכבי חיפה! 💚🤍**",
+      "sku": null,
+      "brand": null,
+      "price": 249,
+      "base_price": 249,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-1798103054277-lxq8zv.webp",
+        "https://parktoys.co.il/assets/product-1798103073628-rha3z.webp",
+        "https://parktoys.co.il/assets/product-1798103090921-v2xuk8.webp",
+        "https://parktoys.co.il/assets/product-1798103121430-fio10n.webp",
+        "https://parktoys.co.il/assets/product-1798103139106-rd23i2.webp",
+        "https://parktoys.co.il/assets/product-1798103159220-sfrbuf.webp",
+        "https://parktoys.co.il/assets/product-1798103179575-rg0opti.webp",
+        "https://parktoys.co.il/assets/product-1798103399261-invpko.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/marz-avhdym-mkby-chyph-d472n4",
+      "categories": [
+        "מארזי אוהדים"
+      ],
+      "updated_at": "2026-12-24T09:13:24.085Z"
+    },
+    {
+      "id": "754485d5-6863-424c-bdbe-280e6d388f8f",
+      "slug": "marz-avhdym-bytr-yrvshlym-6bpoq1",
+      "name": "מארז אוהדים ביתר ירושלים ",
+      "name_translations": {},
+      "description": "",
+      "short_description": "### 🟡⚫ מארז אוהדים מפנק – בית\"ר ירושלים ⚫🟡\n\nהמתנה המושלמת לכל אוהד ואוהדת של בית\"ר ירושלים! 💛🖤\n\nמארז אוהדים מיוחד ומלא בפריטים שימושיים ומדליקים, שיכניסו את האווירה של הקבוצה האהובה לכל מקום.\n\n**מה כולל המארז?**\n- 🧣 צעיף אוהדים של בית\"ר ירושלים\n- ⌚ שעון בעיצוב הקבוצה\n- 🧦 גרביים של בית\"ר ירושלים\n- 📿 שרשרת אוהדים\n- 💡 מנורת לילה בעיצוב בית\"ר ירושלים\n- 👛 ארנק ממותג\n- 🧢 כובע של בית\"ר ירושלים\n\n🎁 מתנה מושלמת לימי הולדת, לחגים ולכל אוהד שרוצה להראות את הצהוב-שחור בגאווה!\n\n**יאללה בית\"ר! 💛🖤*",
+      "sku": null,
+      "brand": null,
+      "price": 249,
+      "base_price": 249,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-1798101432087-yww7ff.webp",
+        "https://parktoys.co.il/assets/product-1798101449225-bxonq8.webp",
+        "https://parktoys.co.il/assets/product-1798101466784-enmhn.webp",
+        "https://parktoys.co.il/assets/product-1798101482997-qi1co8.webp",
+        "https://parktoys.co.il/assets/product-1798101631155-8ulss8.webp",
+        "https://parktoys.co.il/assets/product-1798101752661-y73jpk.webp",
+        "https://parktoys.co.il/assets/product-1798102794558-3nc6mm.webp",
+        "https://parktoys.co.il/assets/product-1798102891220-dl5axg.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/marz-avhdym-bytr-yrvshlym-6bpoq1",
+      "categories": [
+        "מארזי אוהדים"
+      ],
+      "updated_at": "2026-12-24T09:01:59.628Z"
+    },
     {
       "id": "a5d862db-382d-4fe5-bb8f-354eee3a3335",
       "slug": "chbylh-klpym-pvkymvn-ypny-30-shnh-mkvry-r15a67",
@@ -103,51 +196,51 @@
     },
     {
       "id": "b0199e89-2084-459f-bcc8-3049a4bdbef4",
-      "slug": "pokmon-tcg-mega-expansion-pack-storm-emeralda-m6-stqwks",
+      "slug": "pokmon-tcg-mega-expansion-pack-storm-emeralda-m6-rrat41",
       "name": "Pokémon TCG MEGA Expansion Pack – Storm Emeralda (M6)",
       "name_translations": {},
       "description": "<p>Booster Box יפני מקורי וסגור של Storm Emeralda (M6) – סט MEGA Evolution בכיכובו של Mega Rayquaza ex.</p><ul><li>📦 30 חבילות בוסטר בקופסה</li><li>🎴 5 קלפים בכל חבילה</li><li>🎴 150 קלפים בסך הכול</li><li>🇯🇵 גרסה יפנית מקורית</li><li>🐉 כולל Mega Rayquaza ex וקלפים נוספים מהסט</li><li>📅 תאריך השקה ביפן: 31 ביולי 2026</li></ul><p>ה־Booster Box מתאים במיוחד לאספנים ולחובבי Pokémon TCG שרוצים לפתוח 30 חבילות יפניות מקוריות במארז אחד.</p><p><strong>פרטי המוצר:</strong></p><ul><li>סט: Storm Emeralda</li><li>קוד סט: M6</li><li>שפה: יפנית</li><li>תכולה: 30 Booster Packs</li><li>5 קלפים בכל חבילה</li><li>סך הכול: 150 קלפים</li><li>מצב: Factory Sealed</li></ul><p><strong>⚠️ חשוב לדעת:</strong> הקלפים בחבילות נבחרים באופן אקראי. רכישת Booster Box אינה מבטיחה קלף, Pokémon או רמת נדירות מסוימים, ולא ניתן להבטיח השלמת סט מלא.</p>",
       "short_description": null,
       "sku": null,
       "brand": null,
-      "price": 399,
+      "price": 319,
       "base_price": 499,
-      "sale_price": 399,
+      "sale_price": 319,
       "currency": "ILS",
       "images": [
         "https://parktoys.co.il/assets/product-1796925616108-hpnap.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/pokmon-tcg-mega-expansion-pack-storm-emeralda-m6-stqwks",
+      "url": "https://parktoys.co.il/product/pokmon-tcg-mega-expansion-pack-storm-emeralda-m6-rrat41",
       "categories": [
         "קלפי פוקימון יפנים מקוריים "
       ],
-      "updated_at": "2026-12-10T18:01:06.104Z"
+      "updated_at": "2026-12-20T19:15:56.782Z"
     },
     {
       "id": "3aadf669-693d-49da-8c57-d7a7a252120d",
-      "slug": "klpy-pvkymvn-vy-star-yvnybrs-bvstr-bvks-ypnyt-vstar-universe-s12a-w27xt0",
+      "slug": "klpy-pvkymvn-vy-star-yvnybrs-bvstr-bvks-ypnyt-vstar-universe-s12a-2665ke",
       "name": "קלפי פוקימון וי סטאר יוניברס בוסטר בוקס (יפנית) VSTAR Universe S12a",
       "name_translations": {},
       "description": "",
       "short_description": "VSTAR Universe S12a הוא High Class Booster Box יפני מסדרת Pokémon TCG Sword & Shield, עם דגש על Pokémon V, ‏VMAX ו־VSTAR ואיורי AR ו־SAR מיוחדים.\n\nהבוקס כולל 10 חבילות Booster, ובכל חבילה 10 קלפים אקראיים – סך הכול 100 קלפים לפני כפילויות.מקורי 100%",
       "sku": null,
       "brand": null,
-      "price": 849,
+      "price": 699,
       "base_price": 949,
-      "sale_price": 849,
+      "sale_price": 699,
       "currency": "ILS",
       "images": [
         "https://parktoys.co.il/assets/product-1796925281202-8v7mw.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/klpy-pvkymvn-vy-star-yvnybrs-bvstr-bvks-ypnyt-vstar-universe-s12a-w27xt0",
+      "url": "https://parktoys.co.il/product/klpy-pvkymvn-vy-star-yvnybrs-bvstr-bvks-ypnyt-vstar-universe-s12a-2665ke",
       "categories": [
         "קלפי פוקימון יפנים מקוריים "
       ],
-      "updated_at": "2026-12-10T17:56:04.244Z"
+      "updated_at": "2026-12-21T06:21:04.756Z"
     },
     {
       "id": "d3d6ad1d-8c89-43c9-8133-1ab20a5d230a",

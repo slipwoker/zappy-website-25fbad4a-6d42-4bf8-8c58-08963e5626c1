@@ -76,7 +76,31 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 579** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+**Total active products: 582** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+
+### מארז אוהדים מכבי תל אביב 
+https://parktoys.co.il/product/marz-avhdym-mkby-tl-abyb-nq3ova
+- Price: 249.00 ILS
+- Availability: In stock
+- Category: מארזי אוהדים
+- Description: ### 💛💙 מארז אוהדים מפנק – מכבי תל אביב 💙💛 המארז המושלם לכל אוהד ואוהדת של מכבי תל אביב! ⚽ מארז אוהדים ענק ומיוחד עם מגוון אביזרים מדליקים ושימושיים, כדי להראות את האהבה לקבוצה בכל מקום! **מה כולל המארז?** - 🧢 כובע אוהדים של מכבי תל אביב - ⌚ שעון בעיצוב הקבוצה - 📿 שרשרת אוהדים - 🕶️ משקפי אוהדים - 👛 ארנק בעיצוב מכבי תל אביב - 🧣 צעיף אוהדים - 💡 מנורת לילה בעיצוב הקבוצה - 🧤 כפפות אוהדים 🎁 מתנה מושלמת לימי הולדת, לחגים ולכל אוהד שרוף של הצהובים! **יאללה מכבי! 💛💙**
+- Image: https://parktoys.co.il/assets/product-1798103683496-gjix1.webp
+
+### מארז אוהדים מכבי חיפה
+https://parktoys.co.il/product/marz-avhdym-mkby-chyph-d472n4
+- Price: 249.00 ILS
+- Availability: In stock
+- Category: מארזי אוהדים
+- Description: ### 💚⚽ מארז אוהדים מפנק – מכבי חיפה ⚽💚 המתנה המושלמת לכל אוהד ואוהדת של מכבי חיפה! 💚 מארז אוהדים מיוחד ומפנק עם כל מה שצריך כדי להראות את האהבה לקבוצה בכל מקום ובכל זמן. **מה כולל המארז?** - ⌚ שעון בעיצוב מכבי חיפה - 🧢 כובע אוהדים - 🧣 צעיף של מכבי חיפה - 💡 מנורת לילה בעיצוב הקבוצה - 🧤 כפפות אוהדים - 📿 שרשרת אוהדים - 👛 ארנק בעיצוב מכבי חיפה 🎁 מתנה מושלמת לימי הולדת, חגים ולכל אוהד שרוף של הירוקים! **יאללה מכבי חיפה! 💚🤍**
+- Image: https://parktoys.co.il/assets/product-1798103054277-lxq8zv.webp
+
+### מארז אוהדים ביתר ירושלים 
+https://parktoys.co.il/product/marz-avhdym-bytr-yrvshlym-6bpoq1
+- Price: 249.00 ILS
+- Availability: In stock
+- Category: מארזי אוהדים
+- Description: ### 🟡⚫ מארז אוהדים מפנק – בית"ר ירושלים ⚫🟡 המתנה המושלמת לכל אוהד ואוהדת של בית"ר ירושלים! 💛🖤 מארז אוהדים מיוחד ומלא בפריטים שימושיים ומדליקים, שיכניסו את האווירה של הקבוצה האהובה לכל מקום. **מה כולל המארז?** - 🧣 צעיף אוהדים של בית"ר ירושלים - ⌚ שעון בעיצוב הקבוצה - 🧦 גרביים של בית"ר ירושלים - 📿 שרשרת אוהדים - 💡 מנורת לילה בעיצוב בית"ר ירושלים - 👛 ארנק ממותג - 🧢 כובע של בית"ר ירושלים 🎁 מתנה מושלמת לימי הולדת, לחגים ולכל אוהד שרוצה להראות את הצהוב-שחור בגאווה! **יאללה בית"ר! 💛🖤*
+- Image: https://parktoys.co.il/assets/product-1798101432087-yww7ff.webp
 
 ### חבילה קלפים פוקימון יפני 30 שנה מקורי
 https://parktoys.co.il/product/chbylh-klpym-pvkymvn-ypny-30-shnh-mkvry-r15a67
@@ -110,16 +134,16 @@ https://parktoys.co.il/product/marz-klpy-pvkymvn-pokmon-tcg-scarlet-violet-151-b
 - Image: https://parktoys.co.il/assets/product-1796925943275-zu489.webp
 
 ### Pokémon TCG MEGA Expansion Pack – Storm Emeralda (M6)
-https://parktoys.co.il/product/pokmon-tcg-mega-expansion-pack-storm-emeralda-m6-stqwks
-- Price: 399.00 ILS (sale, was 499.00 ILS)
+https://parktoys.co.il/product/pokmon-tcg-mega-expansion-pack-storm-emeralda-m6-rrat41
+- Price: 319.00 ILS (sale, was 499.00 ILS)
 - Availability: In stock
 - Category: קלפי פוקימון יפנים מקוריים 
 - Description: Booster Box יפני מקורי וסגור של Storm Emeralda (M6) – סט MEGA Evolution בכיכובו של Mega Rayquaza ex. 📦 30 חבילות בוסטר בקופסה 🎴 5 קלפים בכל חבילה 🎴 150 קלפים בסך הכול 🇯🇵 גרסה יפנית מקורית 🐉 כולל Mega Rayquaza ex וקלפים נוספים מהסט 📅 תאריך השקה ביפן: 31 ביולי 2026 ה־Booster Box מתאים במיוחד לאספנים ולחובבי Pokémon TCG שרוצים לפתוח 30 חבילות יפניות מקוריות במארז אחד. פרטי המוצר: סט: Storm Emeralda קוד סט: M6 שפה: יפנית תכולה: 30 Booster Packs 5 קלפים בכל חבילה סך הכול: 150 קלפים מצב: Factor…
 - Image: https://parktoys.co.il/assets/product-1796925616108-hpnap.webp
 
 ### קלפי פוקימון וי סטאר יוניברס בוסטר בוקס (יפנית) VSTAR Universe S12a
-https://parktoys.co.il/product/klpy-pvkymvn-vy-star-yvnybrs-bvstr-bvks-ypnyt-vstar-universe-s12a-w27xt0
-- Price: 849.00 ILS (sale, was 949.00 ILS)
+https://parktoys.co.il/product/klpy-pvkymvn-vy-star-yvnybrs-bvstr-bvks-ypnyt-vstar-universe-s12a-2665ke
+- Price: 699.00 ILS (sale, was 949.00 ILS)
 - Availability: In stock
 - Category: קלפי פוקימון יפנים מקוריים 
 - Description: VSTAR Universe S12a הוא High Class Booster Box יפני מסדרת Pokémon TCG Sword & Shield, עם דגש על Pokémon V, ‏VMAX ו־VSTAR ואיורי AR ו־SAR מיוחדים. הבוקס כולל 10 חבילות Booster, ובכל חבילה 10 קלפים אקראיים – סך הכול 100 קלפים לפני כפילויות.מקורי 100%
@@ -1594,30 +1618,6 @@ https://parktoys.co.il/product/mykrvpvn-am-rmkvlym-styts-jrt23b
 - Category: מוצרי תינוקות/מוצרי כוכבי ילדים/כלי נגינה
 - Description: מיקרופון עם רמקול ממותג סטיץ עם אורות וצלילים עם חיבור לטלפון
 - Image: https://parktoys.co.il/assets/product-enhanced-1785939379786-b5br5.webp
-
-### קוביית ההפתעות
-https://parktoys.co.il/product/kvbyyt-hhptavt-k59wts
-- Price: 139.99 ILS
-- Availability: In stock
-- Category: מוצרי תינוקות/מוצרי כוכבי ילדים/כלי נגינה
-- Description: מכל כיוון שתסתכלו - הפתעות בה תגלו! קופיף מטפס על עץ, פרפר מנופף בכנפיו, קולות בעלי חיים, תיפוף בתופים וכפתורי צורות ואותיות בלועזית הן רק חלק קטן מההפתעות המחכות לכם בקוביית ההפתעות שלנו - הופכים והופכים אותה - והכיף לא נגמר! חוויית משחק ולימוד מלהיבה המלווה בשירים בעברית וצלילי מוזיקה.
-- Image: https://parktoys.co.il/assets/product-enhanced-1785935004009-k5oeti.webp
-
-### הליכון כדורים דובר עברית מבית
-https://parktoys.co.il/product/hlykvn-kdvrym-dvbr-abryt-mbyt-qkfjqg
-- Price: 100.00 ILS
-- Availability: In stock
-- Category: מוצרי תינוקות/מוצרי כוכבי ילדים/כלי נגינה
-- Description: הכירו את ההליכון כדורים דובר עברית. ההליכון אוסף, מערבל ומקפיץ כדורים! כשהילד מתקרב עם ההליכון אל הכדורים, ההליכון אוסף את הכדורים מהרצפה, מערבל ומפזר אותם בחדר. הכדורים המתפזרים מגרים את הפעוט לעקוב אחריהם ולאסוף אותם. המשחק מפתח את המוטוריקה והחשיבה של הפעוט, הכל בליווי מנגינות משעשעות ומקטעים מוזיקליים בעברית.
-- Image: https://parktoys.co.il/assets/product-enhanced-1785934816513-b8zrn7.webp
-
-### מזוודה יופי של בית הבובות של גבי 
-https://parktoys.co.il/product/mzvvdh-yvpy-shl-byt-hbvbvt-shl-gby-wnlltz
-- Price: 59.00 ILS
-- Availability: In stock
-- Category: בובות/ברבי
-- Description: מזווודה יופי של בית הבובות של גבי כולל מבחר אביזרים עשיר
-- Image: https://parktoys.co.il/assets/product-enhanced-1785928095152-2evd3.webp
 
 ---
 
