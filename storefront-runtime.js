@@ -260,7 +260,6 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 ;
 
-
 /* Accessibility Features */
 
 /* Mickidum Accessibility Toolbar Initialization - Zappy Style */
@@ -320,7 +319,6 @@ window.onload = function() {
         }
     }, true);
 };
-
 
 // Zappy Contact Form API Integration (Fallback)
 (function() {
@@ -567,7 +565,6 @@ window.onload = function() {
 ;
 
 ;
-
 
 /* ZAPPY_CUSTOM_JS_START:1a3915c5f4b6 */
 (function () {
@@ -10881,7 +10878,6 @@ function stripHtmlToText(html) {
   return text;
 }
 
-
 function zappyApplyCustomerPercentToPrice(basePrice, productId) {
   function applyFromWindowConfig() {
     var cfg = window.__zappyCustomerDiscountConfig;
@@ -15440,14 +15436,12 @@ async function loadRelatedProducts(currentProduct, t) {
 })();
 /* ZAPPY_CUSTOM_JS_END:3471217a3411 */
 
-
 /* Integration Scripts */
 /* ZAPPY_INTEGRATION_START unknown:setup_contact_form_emails */
 // setup_contact_form_emails functionality
 /* Integration Scripts */
 // setup_contact_form_emails functionality
 // Email integration configured for פארק הצעצועים
-
 
     // Enhanced contact form handling with Elastic Email integration
     // API URL: https://api.zappy5.com
@@ -16372,6 +16366,150 @@ async function loadRelatedProducts(currentProduct, t) {
   }
 })();
 /* ZAPPY_CUSTOM_JS_END:7742e04a027c */
+
+/* ZAPPY_CUSTOM_JS_START:5b113aaff6fa */
+(function () {
+  function __zappyCustomInit() {
+    try {
+(function(){
+  var WA_NUMBER = '972527343842';
+  var existingWa = document.querySelector('a[href*="wa.me"]');
+  if (existingWa) {
+    var m = existingWa.getAttribute('href').match(/wa\.me\/(\d+)/);
+    if (m && m[1]) WA_NUMBER = m[1];
+  }
+
+  function build() {
+    if (document.getElementById('zappy-gift-help-banner')) return;
+
+    var banner = document.createElement('div');
+    banner.id = 'zappy-gift-help-banner';
+    banner.setAttribute('dir', 'rtl');
+    banner.innerHTML =
+      '<div class="zappy-gift-help-card">' +
+        '<button class="zappy-gift-help-close" aria-label="סגור">&times;</button>' +
+        '<div class="zappy-gift-help-head">' +
+          '<div class="zappy-gift-help-emoji">🎁</div>' +
+          '<div class="zappy-gift-help-title">צריכים עזרה בבחירת מתנה?</div>' +
+        '</div>' +
+        '<p class="zappy-gift-help-text">הצוות שלנו ישמח לעזור לכם למצוא את הצעצוע המושלם — דברו איתנו עכשיו בוואטסאפ 🙂</p>' +
+        '<a class="zappy-gift-help-btn" target="_blank" rel="noopener noreferrer" href="https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent('היי! אשמח לעזרה בבחירת מתנה 🎁') + '">' +
+          '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.25-.13-1.48-.73-1.7-.81-.23-.09-.4-.13-.57.12-.16.25-.64.81-.79.98-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-1.98-1.22 7.4 7.4 0 0 1-1.37-1.7c-.14-.25 0-.4.11-.53.11-.11.25-.29.38-.43.12-.15.16-.25.25-.42.08-.16.04-.3-.02-.42-.06-.12-.57-1.37-.78-1.88-.2-.49-.4-.42-.57-.43h-.48c-.17 0-.44.06-.67.3-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.6.12.17 1.77 2.7 4.28 3.79.6.26 1.06.41 1.43.53.6.19 1.14.16 1.57.1.48-.07 1.48-.6 1.69-1.19.2-.58.2-1.08.14-1.19-.06-.1-.23-.16-.48-.29z"/></svg>' +
+          '<span>דברו איתנו בוואטסאפ</span>' +
+        '</a>' +
+      '</div>';
+
+    var style = document.createElement('style');
+    style.id = 'zappy-gift-help-style';
+    style.textContent =
+      '#zappy-gift-help-banner{position:fixed;bottom:20px;inset-inline-start:20px;z-index:9000;max-width:340px;width:calc(100% - 40px);font-family:"Nunito","Heebo",sans-serif;direction:rtl}' +
+      '#zappy-gift-help-banner .zappy-gift-help-card{background:#ffffff;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,0.22);padding:20px 18px;border:1px solid #e5e7eb;position:relative}' +
+      '#zappy-gift-help-banner .zappy-gift-help-close{position:absolute;top:10px;inset-inline-end:12px;background:none;border:none;font-size:22px;line-height:1;color:#9ca3af;cursor:pointer;padding:0}' +
+      '#zappy-gift-help-banner .zappy-gift-help-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}' +
+      '#zappy-gift-help-banner .zappy-gift-help-emoji{font-size:26px}' +
+      '#zappy-gift-help-banner .zappy-gift-help-title{font-weight:800;font-size:16px;color:#1F2937;line-height:1.3}' +
+      '#zappy-gift-help-banner .zappy-gift-help-text{font-size:14px;color:#4a4a4a;margin:0 0 14px;line-height:1.5}' +
+      '#zappy-gift-help-banner .zappy-gift-help-btn{display:flex;align-items:center;justify-content:center;gap:8px;background:#25D366;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 16px;border-radius:999px;transition:transform .15s ease, box-shadow .15s ease}' +
+      '#zappy-gift-help-banner .zappy-gift-help-btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(37,211,102,0.4)}' +
+      '@media(max-width:480px){#zappy-gift-help-banner{bottom:80px}}';
+
+    document.head.appendChild(style);
+    document.body.appendChild(banner);
+
+    var dismissed = false;
+    try { dismissed = localStorage.getItem('zappy-gift-help-dismissed') === '1'; } catch(e){}
+    if (dismissed) { banner.style.display = 'none'; }
+
+    banner.querySelector('.zappy-gift-help-close').addEventListener('click', function(){
+      banner.style.display = 'none';
+      try { localStorage.setItem('zappy-gift-help-dismissed', '1'); } catch(e){}
+    });
+  }
+
+  // Build immediately, no delay
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', build);
+  } else {
+    build();
+  }
+})();
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:5b113aaff6fa */
+
+/* ZAPPY_BLOCK_RUNTIME_V3 */
+(function(){
+  if (window.__zappyBlockRuntimeInstalled) return;
+  window.__zappyBlockRuntimeInstalled = true;
+  function b64ToUtf8(b64){
+    try {
+      var bin = atob(String(b64 || ''));
+      var bytes = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder('utf-8').decode(bytes);
+    } catch (e) { return ''; }
+  }
+  function hydrate(section){
+    try {
+      if (!section || section.getAttribute('data-zappy-hydrated') === '1') return;
+      var frame = section.querySelector('iframe[data-zappy-block-frame]');
+      if (!frame) return;
+      var doc = b64ToUtf8(section.getAttribute('data-zappy-block-doc'));
+      if (!doc) return;
+      frame.setAttribute('srcdoc', doc);
+      section.setAttribute('data-zappy-hydrated', '1');
+    } catch (e) {}
+  }
+  function hydrateAll(root){
+    var scope = (root && root.querySelectorAll) ? root : document;
+    var nodes = scope.querySelectorAll('section[data-zappy-block][data-zappy-block-doc]');
+    for (var i = 0; i < nodes.length; i++) hydrate(nodes[i]);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function(){ hydrateAll(document); });
+  } else {
+    hydrateAll(document);
+  }
+  // Catch blocks inserted later (editor live-insert / SPA navigation).
+  try {
+    var mo = new MutationObserver(function(muts){
+      for (var i = 0; i < muts.length; i++){
+        var added = muts[i].addedNodes || [];
+        for (var j = 0; j < added.length; j++){
+          var n = added[j];
+          if (!n || n.nodeType !== 1) continue;
+          if (n.matches && n.matches('section[data-zappy-block][data-zappy-block-doc]')) hydrate(n);
+          if (n.querySelectorAll) hydrateAll(n);
+        }
+      }
+    });
+    mo.observe(document.documentElement || document.body, { childList: true, subtree: true });
+  } catch (e) {}
+  // Auto-size block iframes from their inner CONTENT height. The inner bridge
+  // measures a content wrapper (not the iframe viewport), so this is a stable
+  // fixed point — setting the iframe height does NOT change the reported content
+  // height, hence no feedback loop and no need for an arbitrary upper clamp. We
+  // only write when the value actually changed to avoid redundant style churn.
+  window.addEventListener('message', function(e){
+    var d = e && e.data;
+    if (!d || d.__zappyBlock !== true || d.type !== 'resize') return;
+    if (typeof d.id !== 'string') return;
+    var frame = document.querySelector('iframe[data-zappy-block-frame="' + d.id.replace(/"/g, '') + '"]');
+    var h = parseInt(d.height, 10);
+    if (!frame || !(h > 0)) return;
+    var cur = parseInt(frame.style.height, 10) || 0;
+    if (Math.abs(cur - h) >= 1) frame.style.height = h + 'px';
+  });
+})();
+/* ZAPPY_BLOCK_RUNTIME_END */
 
 
 /* ZAPPY_PUBLISHED_LIGHTBOX_RUNTIME */
