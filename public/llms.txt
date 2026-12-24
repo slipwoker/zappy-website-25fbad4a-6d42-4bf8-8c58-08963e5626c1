@@ -76,7 +76,14 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 582** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+**Total active products: 583** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+
+### חליפת כדורגל חורף ברצלונה רשמי 
+https://parktoys.co.il/product/chlypt-kdvrgl-chvrp-brtslvnh-rshmy-vo9mhw
+- Price: 120.00 ILS (sale, was 150.00 ILS)
+- Availability: In stock
+- Category: חליפות כדורגל ארוכות
+- Image: https://parktoys.co.il/assets/product-enhanced-1798118276081-18ky1m.webp
 
 ### מארז אוהדים מכבי תל אביב 
 https://parktoys.co.il/product/marz-avhdym-mkby-tl-abyb-67rddu
@@ -1610,14 +1617,6 @@ https://parktoys.co.il/product/mykrvpvn-am-rmkvlym-svnyk-5akgnm
 - Price: 80.00 ILS
 - Availability: In stock
 - Image: https://parktoys.co.il/assets/product-enhanced-1785940316566-o8egvh.webp
-
-### מיקרופון עם רמקולים סטיץ'
-https://parktoys.co.il/product/mykrvpvn-am-rmkvlym-styts-jrt23b
-- Price: 79.90 ILS
-- Availability: Out of stock
-- Category: מוצרי תינוקות/מוצרי כוכבי ילדים/כלי נגינה
-- Description: מיקרופון עם רמקול ממותג סטיץ עם אורות וצלילים עם חיבור לטלפון
-- Image: https://parktoys.co.il/assets/product-enhanced-1785939379786-b5br5.webp
 
 ---
 

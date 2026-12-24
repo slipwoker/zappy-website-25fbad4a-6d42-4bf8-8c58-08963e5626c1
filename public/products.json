@@ -1,10 +1,34 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-24T13:12:36.233Z",
+  "generated_at": "2026-12-24T13:19:48.126Z",
   "base_url": "https://parktoys.co.il",
   "currency": "ILS",
-  "count": 582,
+  "count": 583,
   "products": [
+    {
+      "id": "d98a0582-d145-4f7d-9d12-926764d268ed",
+      "slug": "chlypt-kdvrgl-chvrp-brtslvnh-rshmy-vo9mhw",
+      "name": "חליפת כדורגל חורף ברצלונה רשמי ",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 120,
+      "base_price": 150,
+      "sale_price": 120,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-enhanced-1798118276081-18ky1m.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-chvrp-brtslvnh-rshmy-vo9mhw",
+      "categories": [
+        "חליפות כדורגל ארוכות"
+      ],
+      "updated_at": "2026-12-24T13:19:28.787Z"
+    },
     {
       "id": "d192eeb1-acef-40c8-90c4-f4dffb71ba5e",
       "slug": "marz-avhdym-mkby-tl-abyb-67rddu",
