@@ -4413,21 +4413,21 @@ Description: פארק הצעצועים - תודה שפניתם אלינו
 ## Product Catalog
 
 ### מארז אוהדים מכבי תל אביב 
-URL: https://parktoys.co.il/product/marz-avhdym-mkby-tl-abyb-nq3ova
+URL: https://parktoys.co.il/product/marz-avhdym-mkby-tl-abyb-67rddu
 Price: 249.00 ILS
 Availability: In stock
 
 ---
 
 ### מארז אוהדים מכבי חיפה
-URL: https://parktoys.co.il/product/marz-avhdym-mkby-chyph-d472n4
+URL: https://parktoys.co.il/product/marz-avhdym-mkby-chyph-m3i07n
 Price: 249.00 ILS
 Availability: In stock
 
 ---
 
 ### מארז אוהדים ביתר ירושלים 
-URL: https://parktoys.co.il/product/marz-avhdym-bytr-yrvshlym-6bpoq1
+URL: https://parktoys.co.il/product/marz-avhdym-bytr-yrvshlym-8gb4g5
 Price: 249.00 ILS
 Availability: In stock
 

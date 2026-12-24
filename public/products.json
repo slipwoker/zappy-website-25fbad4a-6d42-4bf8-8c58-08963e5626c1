@@ -1,13 +1,13 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-24T09:40:00.428Z",
+  "generated_at": "2026-12-24T09:43:52.855Z",
   "base_url": "https://parktoys.co.il",
   "currency": "ILS",
   "count": 582,
   "products": [
     {
       "id": "d192eeb1-acef-40c8-90c4-f4dffb71ba5e",
-      "slug": "marz-avhdym-mkby-tl-abyb-nq3ova",
+      "slug": "marz-avhdym-mkby-tl-abyb-67rddu",
       "name": "מארז אוהדים מכבי תל אביב ",
       "name_translations": {},
       "description": "",
@@ -19,26 +19,26 @@
       "sale_price": null,
       "currency": "ILS",
       "images": [
+        "https://parktoys.co.il/assets/product-1798105127816-bob7f.webp",
         "https://parktoys.co.il/assets/product-1798103683496-gjix1.webp",
         "https://parktoys.co.il/assets/product-1798103703243-2ops6m.webp",
         "https://parktoys.co.il/assets/product-1798103722299-jtgdhj.webp",
         "https://parktoys.co.il/assets/product-1798103740959-zg7u4.webp",
         "https://parktoys.co.il/assets/product-1798103760215-3yp1a.webp",
         "https://parktoys.co.il/assets/product-1798103928711-ez2nop.webp",
-        "https://parktoys.co.il/assets/product-1798104389725-iudtp2.webp",
-        "https://parktoys.co.il/assets/product-1798105127816-bob7f.webp"
+        "https://parktoys.co.il/assets/product-1798104389725-iudtp2.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/marz-avhdym-mkby-tl-abyb-nq3ova",
+      "url": "https://parktoys.co.il/product/marz-avhdym-mkby-tl-abyb-67rddu",
       "categories": [
         "מארזי אוהדים"
       ],
-      "updated_at": "2026-12-24T09:39:26.496Z"
+      "updated_at": "2026-12-24T09:41:58.443Z"
     },
     {
       "id": "b990093e-3f67-496e-8dc5-982330b86c10",
-      "slug": "marz-avhdym-mkby-chyph-d472n4",
+      "slug": "marz-avhdym-mkby-chyph-m3i07n",
       "name": "מארז אוהדים מכבי חיפה",
       "name_translations": {},
       "description": "",
@@ -50,26 +50,26 @@
       "sale_price": null,
       "currency": "ILS",
       "images": [
+        "https://parktoys.co.il/assets/product-1798103399261-invpko.webp",
         "https://parktoys.co.il/assets/product-1798103054277-lxq8zv.webp",
         "https://parktoys.co.il/assets/product-1798103073628-rha3z.webp",
         "https://parktoys.co.il/assets/product-1798103090921-v2xuk8.webp",
         "https://parktoys.co.il/assets/product-1798103121430-fio10n.webp",
         "https://parktoys.co.il/assets/product-1798103139106-rd23i2.webp",
         "https://parktoys.co.il/assets/product-1798103159220-sfrbuf.webp",
-        "https://parktoys.co.il/assets/product-1798103179575-rg0opti.webp",
-        "https://parktoys.co.il/assets/product-1798103399261-invpko.webp"
+        "https://parktoys.co.il/assets/product-1798103179575-rg0opti.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/marz-avhdym-mkby-chyph-d472n4",
+      "url": "https://parktoys.co.il/product/marz-avhdym-mkby-chyph-m3i07n",
       "categories": [
         "מארזי אוהדים"
       ],
-      "updated_at": "2026-12-24T09:13:24.085Z"
+      "updated_at": "2026-12-24T09:42:25.492Z"
     },
     {
       "id": "754485d5-6863-424c-bdbe-280e6d388f8f",
-      "slug": "marz-avhdym-bytr-yrvshlym-6bpoq1",
+      "slug": "marz-avhdym-bytr-yrvshlym-8gb4g5",
       "name": "מארז אוהדים ביתר ירושלים ",
       "name_translations": {},
       "description": "",
@@ -81,22 +81,22 @@
       "sale_price": null,
       "currency": "ILS",
       "images": [
+        "https://parktoys.co.il/assets/product-1798102794558-3nc6mm.webp",
         "https://parktoys.co.il/assets/product-1798101432087-yww7ff.webp",
         "https://parktoys.co.il/assets/product-1798101449225-bxonq8.webp",
         "https://parktoys.co.il/assets/product-1798101466784-enmhn.webp",
         "https://parktoys.co.il/assets/product-1798101482997-qi1co8.webp",
         "https://parktoys.co.il/assets/product-1798101631155-8ulss8.webp",
         "https://parktoys.co.il/assets/product-1798101752661-y73jpk.webp",
-        "https://parktoys.co.il/assets/product-1798102794558-3nc6mm.webp",
         "https://parktoys.co.il/assets/product-1798102891220-dl5axg.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/marz-avhdym-bytr-yrvshlym-6bpoq1",
+      "url": "https://parktoys.co.il/product/marz-avhdym-bytr-yrvshlym-8gb4g5",
       "categories": [
         "מארזי אוהדים"
       ],
-      "updated_at": "2026-12-24T09:01:59.628Z"
+      "updated_at": "2026-12-24T09:43:11.977Z"
     },
     {
       "id": "a5d862db-382d-4fe5-bb8f-354eee3a3335",
