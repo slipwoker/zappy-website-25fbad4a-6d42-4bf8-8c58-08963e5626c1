@@ -4422,6 +4422,13 @@ Description: פארק הצעצועים - תודה שפניתם אלינו
 
 ## Product Catalog
 
+### חליפת חורף ריאל מדריד
+URL: https://parktoys.co.il/product/chlypt-chvrp-ryal-mdryd-035dex
+Price: 120.00 ILS
+Availability: In stock
+
+---
+
 ### חליפת כדורגל חורף ברצלונה רשמי 
 URL: https://parktoys.co.il/product/chlypt-kdvrgl-chvrp-brtslvnh-rshmy-vo9mhw
 Price: 120.00 ILS (sale, was 150.00 ILS)
@@ -5835,7 +5842,7 @@ Availability: In stock
 ### אופנוע ממונע 6V אנה ואלזה 
 URL: https://parktoys.co.il/product/avpnva-mmvna-6v-anh-valzh-7rbu53
 Price: 549.00 ILS (sale, was 699.00 ILS)
-Availability: In stock
+Availability: Out of stock
 
 אופנוע ממונע בטיחותי לילדים בעיצוב פרוזן מתאים מגיל שלוש ומעלה תכונות האופנוע הראשון שלי 6V: סוללה נטענת 6 וולט מידות: 55 על 38.5 על 71 ס&quot;מ סוללה: 6V 5.0HS מטען: A0.8 7V מעמסה מקסימלית: 50 ק&quot;ג האופנוע הממונע בעל 3 גלגלים גלגלים רחבים ליציבות מלאה לאופנוע תא איכסון קטן מתחת למושב למצבר נסיעה קדימה ואחורה דוושת האצה (גז) ברגל בעלת בלם אלקטרוני (ע&quot;פ דרישות התקן החדש) מהירות 2-3 קמ&quot;ש בעל אישור תו תקן ישראלי אחריות לשנה לא כולל שבר נדרשת הרכבה ראשונית ע&quot;י אדם מבוגר
 

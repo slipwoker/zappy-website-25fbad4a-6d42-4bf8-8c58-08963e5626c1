@@ -76,7 +76,15 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 583** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+**Total active products: 584** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+
+### חליפת חורף ריאל מדריד
+https://parktoys.co.il/product/chlypt-chvrp-ryal-mdryd-035dex
+- Price: 120.00 ILS
+- Availability: In stock
+- Category: חליפות כדורגל ארוכות
+- Description: חליפת חורף ריאל מדריד רישמי
+- Image: https://parktoys.co.il/assets/product-1798186784478-7k8jj8.webp
 
 ### חליפת כדורגל חורף ברצלונה רשמי 
 https://parktoys.co.il/product/chlypt-kdvrgl-chvrp-brtslvnh-rshmy-vo9mhw
@@ -1560,7 +1568,7 @@ https://parktoys.co.il/product/avpnva-police-6v-mpvar-am-apktym-vavr-kchvl-zaqbe
 ### אופנוע ממונע 6V אנה ואלזה 
 https://parktoys.co.il/product/avpnva-mmvna-6v-anh-valzh-7rbu53
 - Price: 549.00 ILS (sale, was 699.00 ILS)
-- Availability: In stock
+- Availability: Out of stock
 - Category: גלגלים
 - Description: אופנוע ממונע בטיחותי לילדים בעיצוב פרוזן מתאים מגיל שלוש ומעלה תכונות האופנוע הראשון שלי 6V: סוללה נטענת 6 וולט מידות: 55 על 38.5 על 71 ס&quot;מ סוללה: 6V 5.0HS מטען: A0.8 7V מעמסה מקסימלית: 50 ק&quot;ג האופנוע הממונע בעל 3 גלגלים גלגלים רחבים ליציבות מלאה לאופנוע תא איכסון קטן מתחת למושב למצבר נסיעה קדימה ואחורה דוושת האצה (גז) ברגל בעלת בלם אלקטרוני (ע&quot;פ דרישות התקן החדש) מהירות 2-3 קמ&quot;ש בעל אישור תו תקן ישראלי אחריות לשנה לא כולל שבר נדרשת הרכבה ראשונית ע&quot;י אדם מבוגר
 - Image: https://parktoys.co.il/assets/product-1786010223421-pc4k4p.webp
@@ -1611,12 +1619,6 @@ https://parktoys.co.il/product/plmyngv-vrvd-31170-lego-creator-3-in-1-5qm0s4
 - Category: לגו-lego
 - Description: פנקו את הילדים הצעירים עם ערכת לגו המביאה איתה יחודיות של חיות ג'ונגל אקזוטיות. אם אתם אוהבים חיות, טבע וצבעים מדהימים זו הערכה בשבילכם. עם צבעים חיים, עיצוב מרהיב ורגליים ארוכות שניתן לכוון, הפלמינגו הזה לא רק יאיר כל חדר – הוא גם יהפוך לחלק מושלם באוסף שלכם! תוכלו לבנות פלמינגו אלגנטי על גזע עץ טרופי, ולאחר מכן לפרק ולהרכיב דג אקולוטל ורוד או תוכי קקדו ורוד. שלושה דגמים שונים בהשראת חיות אקזוטיות המביאות איתן אינסוף כיף ויצירתיות למשחק דימיוני מהנה.
 - Image: https://parktoys.co.il/assets/product-enhanced-1785946357264-vrgbao.webp
-
-### מיקרופון עם רמקולים סוניק
-https://parktoys.co.il/product/mykrvpvn-am-rmkvlym-svnyk-5akgnm
-- Price: 80.00 ILS
-- Availability: In stock
-- Image: https://parktoys.co.il/assets/product-enhanced-1785940316566-o8egvh.webp
 
 ---
 
