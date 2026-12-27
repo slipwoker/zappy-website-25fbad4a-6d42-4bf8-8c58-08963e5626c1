@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-26T17:19:28.478Z",
+  "generated_at": "2026-12-27T16:59:54.051Z",
   "base_url": "https://parktoys.co.il",
   "currency": "ILS",
   "count": 584,
@@ -282,17 +282,17 @@
       "images": [
         "https://parktoys.co.il/assets/product-1796925281202-8v7mw.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/klpy-pvkymvn-vy-star-yvnybrs-bvstr-bvks-ypnyt-vstar-universe-s12a-2665ke",
       "categories": [
         "קלפי פוקימון יפנים מקוריים "
       ],
-      "updated_at": "2026-12-21T06:21:04.756Z"
+      "updated_at": "2026-12-27T12:55:23.454Z"
     },
     {
       "id": "d3d6ad1d-8c89-43c9-8133-1ab20a5d230a",
-      "slug": "klpy-aspnvt-pvkymvn-pokemon-tcg-mega-dream-booster-box-japanese-marz-10-chpysvt-5dv9l7",
+      "slug": "klpy-aspnvt-pvkymvn-pokemon-tcg-mega-dream-booster-box-japanese-marz-10-chpysvt-en5hf2",
       "name": "קלפי אספנות פוקימון Pokemon TCG - Mega Dream Booster Box (Japanese) - מארז 10 חפיסות",
       "name_translations": {},
       "description": "<p></p><p>✓ בהרחבה יש יותר מ-250 קלפים</p><p>✓ 25 פוקימוני EX</p><p>✓ הסט מחזיר את המגה-התפתחויות האהובות של סדרתX&amp;Y</p>",
@@ -307,13 +307,13 @@
         "https://parktoys.co.il/assets/product-1796924761475-4f8n4l.webp",
         "https://parktoys.co.il/assets/product-1796924837468-n2xg.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/klpy-aspnvt-pvkymvn-pokemon-tcg-mega-dream-booster-box-japanese-marz-10-chpysvt-5dv9l7",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/klpy-aspnvt-pvkymvn-pokemon-tcg-mega-dream-booster-box-japanese-marz-10-chpysvt-en5hf2",
       "categories": [
         "קלפי פוקימון יפנים מקוריים "
       ],
-      "updated_at": "2026-12-10T17:47:43.944Z"
+      "updated_at": "2026-12-27T16:59:16.048Z"
     },
     {
       "id": "80681761-4cca-4abf-b0cf-2f7fdb305b94",
@@ -4727,7 +4727,7 @@
     },
     {
       "id": "442b54b8-9522-4a99-8505-d5ba7e130c0e",
-      "slug": "avpnva-mmvna-6v-anh-valzh-7rbu53",
+      "slug": "avpnva-mmvna-6v-anh-valzh-2x3emm",
       "name": "אופנוע ממונע 6V אנה ואלזה ",
       "name_translations": {},
       "description": "<p>אופנוע ממונע בטיחותי לילדים בעיצוב פרוזן</p><p>מתאים מגיל שלוש ומעלה</p><p></p><p></p><p></p><p><strong>תכונות האופנוע הראשון שלי 6V:</strong></p><p></p><p></p><p>סוללה נטענת 6 וולט</p><p></p><p></p><p>מידות: 55 על 38.5 על 71 ס&quot;מ</p><p></p><p></p><p>סוללה: 6V 5.0HS</p><p></p><p></p><p>מטען: A0.8 7V</p><p></p><p></p><p>מעמסה מקסימלית: 50 ק&quot;ג</p><p></p><p></p><p>האופנוע הממונע בעל 3 גלגלים גלגלים רחבים ליציבות מלאה</p><p></p><p></p><p>לאופנוע תא איכסון קטן מתחת למושב למצבר</p><p></p><p></p><p></p><p></p><p>נסיעה קדימה ואחורה</p><p></p><p></p><p>דוושת האצה (גז) ברגל בעלת בלם אלקטרוני (ע&quot;פ דרישות התקן החדש)</p><p></p><p></p><p>מהירות 2-3 קמ&quot;ש</p><p></p><p></p><p>בעל אישור תו תקן ישראלי</p><p></p><p></p><p>אחריות לשנה לא כולל שבר</p><p></p><p></p><p>נדרשת הרכבה ראשונית ע&quot;י אדם מבוגר</p>",
@@ -4744,12 +4744,12 @@
       ],
       "in_stock": false,
       "stock_status": "out_of_stock",
-      "url": "https://parktoys.co.il/product/avpnva-mmvna-6v-anh-valzh-7rbu53",
+      "url": "https://parktoys.co.il/product/avpnva-mmvna-6v-anh-valzh-2x3emm",
       "categories": [
         "גלגלים",
         "ממונעים לילדים "
       ],
-      "updated_at": "2026-12-25T07:44:36.842Z"
+      "updated_at": "2026-12-27T12:54:07.241Z"
     },
     {
       "id": "7b7c320f-1ef9-48e5-a4b2-c9b50fc45855",
@@ -10674,11 +10674,11 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1784284609741-j5v2d.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://parktoys.co.il/product/marz-dmyvt-pvkymvn-h5iw3o",
       "categories": [],
-      "updated_at": "2026-07-17T10:37:03.538Z"
+      "updated_at": "2026-12-27T12:55:30.668Z"
     },
     {
       "id": "3f527276-3337-4f27-b8fe-665f68d5c116",
