@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-27T16:59:54.051Z",
+  "generated_at": "2026-12-27T17:17:57.498Z",
   "base_url": "https://parktoys.co.il",
   "currency": "ILS",
   "count": 584,
@@ -244,7 +244,7 @@
     },
     {
       "id": "b0199e89-2084-459f-bcc8-3049a4bdbef4",
-      "slug": "pokmon-tcg-mega-expansion-pack-storm-emeralda-m6-rrat41",
+      "slug": "pokmon-tcg-mega-expansion-pack-storm-emeralda-m6-61l3v0",
       "name": "Pokémon TCG MEGA Expansion Pack – Storm Emeralda (M6)",
       "name_translations": {},
       "description": "<p>Booster Box יפני מקורי וסגור של Storm Emeralda (M6) – סט MEGA Evolution בכיכובו של Mega Rayquaza ex.</p><ul><li>📦 30 חבילות בוסטר בקופסה</li><li>🎴 5 קלפים בכל חבילה</li><li>🎴 150 קלפים בסך הכול</li><li>🇯🇵 גרסה יפנית מקורית</li><li>🐉 כולל Mega Rayquaza ex וקלפים נוספים מהסט</li><li>📅 תאריך השקה ביפן: 31 ביולי 2026</li></ul><p>ה־Booster Box מתאים במיוחד לאספנים ולחובבי Pokémon TCG שרוצים לפתוח 30 חבילות יפניות מקוריות במארז אחד.</p><p><strong>פרטי המוצר:</strong></p><ul><li>סט: Storm Emeralda</li><li>קוד סט: M6</li><li>שפה: יפנית</li><li>תכולה: 30 Booster Packs</li><li>5 קלפים בכל חבילה</li><li>סך הכול: 150 קלפים</li><li>מצב: Factory Sealed</li></ul><p><strong>⚠️ חשוב לדעת:</strong> הקלפים בחבילות נבחרים באופן אקראי. רכישת Booster Box אינה מבטיחה קלף, Pokémon או רמת נדירות מסוימים, ולא ניתן להבטיח השלמת סט מלא.</p>",
@@ -258,13 +258,13 @@
       "images": [
         "https://parktoys.co.il/assets/product-1796925616108-hpnap.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/pokmon-tcg-mega-expansion-pack-storm-emeralda-m6-rrat41",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/pokmon-tcg-mega-expansion-pack-storm-emeralda-m6-61l3v0",
       "categories": [
         "קלפי פוקימון יפנים מקוריים "
       ],
-      "updated_at": "2026-12-20T19:15:56.782Z"
+      "updated_at": "2026-12-27T17:17:08.929Z"
     },
     {
       "id": "3aadf669-693d-49da-8c57-d7a7a252120d",
