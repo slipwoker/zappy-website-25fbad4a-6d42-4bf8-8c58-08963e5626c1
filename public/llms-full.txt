@@ -4566,7 +4566,7 @@ Availability: In stock
 ---
 
 ### חליפת פוטר פורטוגל 
-URL: https://parktoys.co.il/product/chlypt-pvtr-pvrtvgl-34gsmm
+URL: https://parktoys.co.il/product/chlypt-pvtr-pvrtvgl-2yqoch
 Price: 100.00 ILS (sale, was 179.00 ILS)
 Availability: In stock
 
@@ -4594,15 +4594,15 @@ Availability: In stock
 ---
 
 ### חליפת פוטר ברצלונה קוביות רשמי 
-URL: https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-kvbyvt-rshmy-nyvm1i
-Price: 100.00 ILS (sale, was 179.00 ILS)
+URL: https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-kvbyvt-rshmy-vkeess
+Price: 120.00 ILS (sale, was 179.00 ILS)
 Availability: In stock
 
 ---
 
 ### חליפת פוטר ברצלונה רשמי 
-URL: https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-rshmy-bjyrje
-Price: 100.00 ILS (sale, was 179.00 ILS)
+URL: https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-rshmy-jf3osp
+Price: 120.00 ILS (sale, was 179.00 ILS)
 Availability: In stock
 
 ---
@@ -4622,8 +4622,8 @@ Availability: In stock
 ---
 
 ### חליפה פוטר חיפה
-URL: https://parktoys.co.il/product/chlyph-pvtr-chyph-lw7f6y
-Price: 100.00 ILS (sale, was 120.00 ILS)
+URL: https://parktoys.co.il/product/chlyph-pvtr-chyph-tfnhvm
+Price: 120.00 ILS (sale, was 179.00 ILS)
 Availability: In stock
 
 ---
@@ -4650,8 +4650,8 @@ Availability: In stock
 ---
 
 ### חליפת פוטר מדריד
-URL: https://parktoys.co.il/product/chlypt-pvtr-mdryd-9c8ee0
-Price: 150.00 ILS
+URL: https://parktoys.co.il/product/chlypt-pvtr-mdryd-tyvmlc
+Price: 120.00 ILS (sale, was 179.00 ILS)
 Availability: In stock
 
 ---
@@ -4678,14 +4678,14 @@ Availability: In stock
 ---
 
 ### חליפת פוטר ירושלים 
-URL: https://parktoys.co.il/product/chlypt-pvtr-yrvshlym-3vn2rh
+URL: https://parktoys.co.il/product/chlypt-pvtr-yrvshlym-0k9v83
 Price: 120.00 ILS (sale, was 150.00 ILS)
 Availability: In stock
 
 ---
 
 ### חליפת פוטר תל אביב צהוב
-URL: https://parktoys.co.il/product/chlypt-pvtr-tl-abyb-tshvb-pa11qv
+URL: https://parktoys.co.il/product/chlypt-pvtr-tl-abyb-tshvb-xwf5c0
 Price: 120.00 ILS (sale, was 150.00 ILS)
 Availability: In stock
 
@@ -4748,7 +4748,7 @@ Availability: Out of stock
 ---
 
 ### חליפת חורף חיפה
-URL: https://parktoys.co.il/product/chlypt-chvrp-chyph-hgcbao
+URL: https://parktoys.co.il/product/chlypt-chvrp-chyph-33qemg
 Price: 120.00 ILS (sale, was 149.00 ILS)
 Availability: In stock
 

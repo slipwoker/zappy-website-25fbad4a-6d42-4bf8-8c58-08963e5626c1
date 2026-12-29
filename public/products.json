@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-29T12:27:03.412Z",
+  "generated_at": "2026-12-29T13:06:30.605Z",
   "base_url": "https://parktoys.co.il",
   "currency": "ILS",
   "count": 587,
@@ -492,7 +492,7 @@
     },
     {
       "id": "ff74bf31-f6e6-4d2d-9653-4c85ca3becb3",
-      "slug": "chlypt-pvtr-pvrtvgl-34gsmm",
+      "slug": "chlypt-pvtr-pvrtvgl-2yqoch",
       "name": "חליפת פוטר פורטוגל ",
       "name_translations": {},
       "description": "",
@@ -508,11 +508,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-pvtr-pvrtvgl-34gsmm",
+      "url": "https://parktoys.co.il/product/chlypt-pvtr-pvrtvgl-2yqoch",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T22:55:01.982Z"
+      "updated_at": "2026-12-29T12:53:26.031Z"
     },
     {
       "id": "0df48f93-695e-4b99-831c-1b4498798318",
@@ -588,51 +588,51 @@
     },
     {
       "id": "70b5c4d0-73b6-48ee-a443-a8556b496c81",
-      "slug": "chlypt-pvtr-brtslvnh-kvbyvt-rshmy-nyvm1i",
+      "slug": "chlypt-pvtr-brtslvnh-kvbyvt-rshmy-vkeess",
       "name": "חליפת פוטר ברצלונה קוביות רשמי ",
       "name_translations": {},
       "description": "",
       "short_description": null,
       "sku": null,
       "brand": null,
-      "price": 100,
+      "price": 120,
       "base_price": 179,
-      "sale_price": 100,
+      "sale_price": 120,
       "currency": "ILS",
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1796658116413-9slvfe.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-kvbyvt-rshmy-nyvm1i",
+      "url": "https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-kvbyvt-rshmy-vkeess",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T22:55:01.869Z"
+      "updated_at": "2026-12-29T12:56:05.541Z"
     },
     {
       "id": "d5877fd1-c84b-42b0-af28-f73cefb842d1",
-      "slug": "chlypt-pvtr-brtslvnh-rshmy-bjyrje",
+      "slug": "chlypt-pvtr-brtslvnh-rshmy-jf3osp",
       "name": "חליפת פוטר ברצלונה רשמי ",
       "name_translations": {},
       "description": "",
       "short_description": null,
       "sku": null,
       "brand": null,
-      "price": 100,
+      "price": 120,
       "base_price": 179,
-      "sale_price": 100,
+      "sale_price": 120,
       "currency": "ILS",
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1796657894629-f1lm24.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-rshmy-bjyrje",
+      "url": "https://parktoys.co.il/product/chlypt-pvtr-brtslvnh-rshmy-jf3osp",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T22:55:36.121Z"
+      "updated_at": "2026-12-29T12:54:13.167Z"
     },
     {
       "id": "5b3b780a-b1eb-40ca-83ce-f4ef8fb932b2",
@@ -682,27 +682,27 @@
     },
     {
       "id": "554d5491-12b9-4a11-acaa-58fd855db8e2",
-      "slug": "chlyph-pvtr-chyph-lw7f6y",
+      "slug": "chlyph-pvtr-chyph-tfnhvm",
       "name": "חליפה פוטר חיפה",
       "name_translations": {},
       "description": "",
       "short_description": null,
       "sku": null,
       "brand": null,
-      "price": 100,
-      "base_price": 120,
-      "sale_price": 100,
+      "price": 120,
+      "base_price": 179,
+      "sale_price": 120,
       "currency": "ILS",
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1795519856113-kcolsm.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlyph-pvtr-chyph-lw7f6y",
+      "url": "https://parktoys.co.il/product/chlyph-pvtr-chyph-tfnhvm",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T22:57:53.936Z"
+      "updated_at": "2026-12-29T12:57:01.259Z"
     },
     {
       "id": "1ad953af-8b65-49cb-a175-59a0944be01d",
@@ -778,27 +778,27 @@
     },
     {
       "id": "d018d9d7-3fce-4670-a842-f01420ab37a6",
-      "slug": "chlypt-pvtr-mdryd-9c8ee0",
+      "slug": "chlypt-pvtr-mdryd-tyvmlc",
       "name": "חליפת פוטר מדריד",
       "name_translations": {},
       "description": "",
       "short_description": null,
       "sku": null,
       "brand": null,
-      "price": 150,
-      "base_price": 120,
-      "sale_price": 150,
+      "price": 120,
+      "base_price": 179,
+      "sale_price": 120,
       "currency": "ILS",
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1795012555448-kyukf.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-pvtr-mdryd-9c8ee0",
+      "url": "https://parktoys.co.il/product/chlypt-pvtr-mdryd-tyvmlc",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T22:56:22.570Z"
+      "updated_at": "2026-12-29T12:57:59.194Z"
     },
     {
       "id": "a65f1a15-4471-4527-ae58-7b6764caf880",
@@ -872,7 +872,7 @@
     },
     {
       "id": "631e1e0b-4d9e-403b-b4e1-5384369e74d1",
-      "slug": "chlypt-pvtr-yrvshlym-3vn2rh",
+      "slug": "chlypt-pvtr-yrvshlym-0k9v83",
       "name": "חליפת פוטר ירושלים ",
       "name_translations": {},
       "description": "",
@@ -888,15 +888,15 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-pvtr-yrvshlym-3vn2rh",
+      "url": "https://parktoys.co.il/product/chlypt-pvtr-yrvshlym-0k9v83",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-29T12:04:35.277Z"
+      "updated_at": "2026-12-29T12:59:27.200Z"
     },
     {
       "id": "4b4946d1-50f9-44be-97a5-387c38f3afc6",
-      "slug": "chlypt-pvtr-tl-abyb-tshvb-pa11qv",
+      "slug": "chlypt-pvtr-tl-abyb-tshvb-xwf5c0",
       "name": "חליפת פוטר תל אביב צהוב",
       "name_translations": {},
       "description": "",
@@ -912,11 +912,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-pvtr-tl-abyb-tshvb-pa11qv",
+      "url": "https://parktoys.co.il/product/chlypt-pvtr-tl-abyb-tshvb-xwf5c0",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T22:57:14.378Z"
+      "updated_at": "2026-12-29T13:00:17.649Z"
     },
     {
       "id": "c0998401-ec6b-4487-97fc-e92326fcb3a2",
@@ -1112,7 +1112,7 @@
     },
     {
       "id": "2f85b02c-e1c3-4c57-980d-fb203cef9cc6",
-      "slug": "chlypt-chvrp-chyph-hgcbao",
+      "slug": "chlypt-chvrp-chyph-33qemg",
       "name": "חליפת חורף חיפה",
       "name_translations": {},
       "description": "",
@@ -1128,11 +1128,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-chvrp-chyph-hgcbao",
+      "url": "https://parktoys.co.il/product/chlypt-chvrp-chyph-33qemg",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T22:58:16.144Z"
+      "updated_at": "2026-12-29T13:01:06.163Z"
     },
     {
       "id": "47c3eb57-f9ae-4c86-b582-97864afa8ae6",
