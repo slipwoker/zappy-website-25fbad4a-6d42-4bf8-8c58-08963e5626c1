@@ -1,13 +1,85 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-27T17:17:57.498Z",
+  "generated_at": "2026-12-29T12:27:03.412Z",
   "base_url": "https://parktoys.co.il",
   "currency": "ILS",
-  "count": 584,
+  "count": 587,
   "products": [
     {
+      "id": "1b8a7fa4-5a9b-40e9-91d3-eb26f3094bfd",
+      "slug": "slslt-hhptavt-e1us2c",
+      "name": "סלסלת ההפתעות",
+      "name_translations": {},
+      "description": "",
+      "short_description": "סלסלת ההפתעות מבית דיאמנט. 5 מתנות בסלסלה אחת.",
+      "sku": null,
+      "brand": null,
+      "price": 80,
+      "base_price": 80,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-enhanced-1798462297325-xamw1s.webp",
+        "https://parktoys.co.il/assets/product-1798462267150-zy3ab7.webp",
+        "https://parktoys.co.il/assets/product-1798462282430-tocntq.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/slslt-hhptavt-e1us2c",
+      "categories": [],
+      "updated_at": "2026-12-28T12:53:31.258Z"
+    },
+    {
+      "id": "7226bba5-4a0a-4f0f-bd30-536f988049cf",
+      "slug": "lytl-lyyb-pts-kvpyp-ktn-shly-k5tqzt",
+      "name": "ליטל לייב פטס - קופיף קטן שלי",
+      "name_translations": {},
+      "description": "<p><strong>ליטל לייב פטס - קופיף קטן שלי</strong></p><p>ליטל לייב פטס - קופיף קטן שלי הוא חיית תינוק אינטראקטיבית מקסימה המגיבה למגע שלך!</p><p><strong>מראה ומגע</strong></p><p>ליטל לייב פטס - קופיף קטן שלי יש מראה ריאליסטי עם פנים מקסימות, מגע רך ופרווה רכה!</p><p><strong>התנהגויות ופעולות</strong></p><p>לקוף התינוק שלי יש פה מרגש והוא מוצץ את האגודל והאוכל מהבקבוק שלו.</p><p>ליטל לייב פטס - הידיים של הקופיף קטן שלי יכולות לאחוז, לתפוס ולתלות על דברים כמו הבקבוק שלו!</p><p>ליטל לייב פטס - קופיף קטן שלי אוהב לשחק ושהמטפלים בו: האכילו אותו, דגדגו אותו ושלחו אותו לישון!</p><p><strong>מידע נוסף</strong></p><p>מתאים לגילאים: 3+ שנים</p><p></p><p></p><p>ברקוד מוצר: 630996265581</p>",
+      "short_description": "ליטל לייב פטס - קופיף קטן שלי\nליטל לייב פטס - קופיף קטן שלי הוא חיית תינוק אינטראקטיבית מקסימה המגיבה למגע שלך!\n\nמראה ומגע\nליטל לייב פטס - קופיף קטן שלי יש מראה ריאליסטי עם פנים מקסימות, מגע רך ופרווה רכה!\n\nהתנהגויות ופעולות\nלקוף התינוק שלי יש פה מרגש והוא מוצץ את האגודל והאוכל מהבקבוק שלו.\nליטל לייב פטס - הידיים של הקופיף קטן שלי יכולות לאחוז, לתפוס ולתלות על דברים כמו הבקבוק שלו!\nליטל לייב פטס - קופיף קטן שלי אוהב לשחק ושהמטפלים בו: האכילו אותו, דגדגו אותו ושלחו אותו לישון!",
+      "sku": null,
+      "brand": null,
+      "price": 230,
+      "base_price": 230,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-enhanced-1798460889975-kqyuq4.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/lytl-lyyb-pts-kvpyp-ktn-shly-k5tqzt",
+      "categories": [
+        "בובות/ברבי"
+      ],
+      "updated_at": "2026-12-28T12:28:42.997Z"
+    },
+    {
+      "id": "ce5497e1-568d-49d4-b798-f8eedd2656b4",
+      "slug": "lytl-lyyb-pts-byyby-pndh-42i42k",
+      "name": "ליטל לייב פטס בייבי פנדה",
+      "name_translations": {},
+      "description": "",
+      "short_description": "ליטל לייב פטס בייבי פנדה. חיית מחמד אינטראקטיבית רכה מסדרת ליטל לייב פטס.\nאוכל במבוק, עושה קקי ומשמיע קולות. האכילו דגדגו והשכיבו אותו ליששון עם יותר מ 50 תגובות וצלילים",
+      "sku": null,
+      "brand": null,
+      "price": 240,
+      "base_price": 240,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://parktoys.co.il/assets/product-enhanced-1798460706681-eszo1.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://parktoys.co.il/product/lytl-lyyb-pts-byyby-pndh-42i42k",
+      "categories": [
+        "בובות/ברבי"
+      ],
+      "updated_at": "2026-12-28T12:25:19.019Z"
+    },
+    {
       "id": "709ca915-a0d2-46f1-8f47-a39e20b326fa",
-      "slug": "chlypt-chvrp-ryal-mdryd-035dex",
+      "slug": "chlypt-chvrp-ryal-mdryd-7zumre",
       "name": "חליפת חורף ריאל מדריד",
       "name_translations": {},
       "description": "",
@@ -23,15 +95,15 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-chvrp-ryal-mdryd-035dex",
+      "url": "https://parktoys.co.il/product/chlypt-chvrp-ryal-mdryd-7zumre",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-25T08:26:48.871Z"
+      "updated_at": "2026-12-29T12:17:33.785Z"
     },
     {
       "id": "d98a0582-d145-4f7d-9d12-926764d268ed",
-      "slug": "chlypt-kdvrgl-chvrp-brtslvnh-rshmy-vo9mhw",
+      "slug": "chlypt-kdvrgl-chvrp-brtslvnh-rshmy-s9eln0",
       "name": "חליפת כדורגל חורף ברצלונה רשמי ",
       "name_translations": {},
       "description": "",
@@ -47,11 +119,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-chvrp-brtslvnh-rshmy-vo9mhw",
+      "url": "https://parktoys.co.il/product/chlypt-kdvrgl-chvrp-brtslvnh-rshmy-s9eln0",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-24T13:19:28.787Z"
+      "updated_at": "2026-12-29T12:18:23.972Z"
     },
     {
       "id": "d192eeb1-acef-40c8-90c4-f4dffb71ba5e",
@@ -468,7 +540,7 @@
     },
     {
       "id": "765b4462-4a42-451c-86a8-89b838ae57be",
-      "slug": "chlypt-chvrp-pvrtvgl-rshmy-njghjh",
+      "slug": "chlypt-chvrp-pvrtvgl-rshmy-86tech",
       "name": "חליפת חורף פורטוגל רשמי ",
       "name_translations": {},
       "description": "",
@@ -484,15 +556,15 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-chvrp-pvrtvgl-rshmy-njghjh",
+      "url": "https://parktoys.co.il/product/chlypt-chvrp-pvrtvgl-rshmy-86tech",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T23:00:08.960Z"
+      "updated_at": "2026-12-29T12:16:44.941Z"
     },
     {
       "id": "0ff74261-3976-407f-ab57-73743ce18069",
-      "slug": "chlypt-chvrp-brtslvnh-rshmy-rr5oig",
+      "slug": "chlypt-chvrp-brtslvnh-rshmy-xxuoon",
       "name": "חליפת חורף ברצלונה רשמי ",
       "name_translations": {},
       "description": "",
@@ -508,11 +580,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-chvrp-brtslvnh-rshmy-rr5oig",
+      "url": "https://parktoys.co.il/product/chlypt-chvrp-brtslvnh-rshmy-xxuoon",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T23:00:08.858Z"
+      "updated_at": "2026-12-29T12:16:10.295Z"
     },
     {
       "id": "70b5c4d0-73b6-48ee-a443-a8556b496c81",
@@ -820,7 +892,7 @@
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T22:58:56.486Z"
+      "updated_at": "2026-12-29T12:04:35.277Z"
     },
     {
       "id": "4b4946d1-50f9-44be-97a5-387c38f3afc6",
@@ -898,7 +970,7 @@
     },
     {
       "id": "c62234b6-02da-4ab3-bb42-2c7103929db1",
-      "slug": "chlypt-chvrp-brzyl-35zydx",
+      "slug": "chlypt-chvrp-brzyl-p144qm",
       "name": "חליפת חורף ברזיל ",
       "name_translations": {},
       "description": "",
@@ -914,15 +986,15 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-chvrp-brzyl-35zydx",
+      "url": "https://parktoys.co.il/product/chlypt-chvrp-brzyl-p144qm",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T23:00:38.434Z"
+      "updated_at": "2026-12-29T12:12:12.240Z"
     },
     {
       "id": "2c2e6904-1b9a-4d21-bca4-288feb42882b",
-      "slug": "chlypt-chvrp-argtynh-jy40so",
+      "slug": "chlypt-chvrp-argtynh-wzejo1",
       "name": "חליפת חורף ארגטינה ",
       "name_translations": {},
       "description": "",
@@ -938,11 +1010,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-chvrp-argtynh-jy40so",
+      "url": "https://parktoys.co.il/product/chlypt-chvrp-argtynh-wzejo1",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T23:01:11.127Z"
+      "updated_at": "2026-12-29T12:13:05.413Z"
     },
     {
       "id": "a0a274ba-7854-441e-ba20-436e1d5e01f7",
@@ -992,7 +1064,7 @@
     },
     {
       "id": "86c74cff-1527-4042-9c05-43a27d10d799",
-      "slug": "chlypt-chvrp-yshral-ojx453",
+      "slug": "chlypt-chvrp-yshral-6ls535",
       "name": "חליפת חורף ישראל",
       "name_translations": {},
       "description": "",
@@ -1008,15 +1080,15 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-chvrp-yshral-ojx453",
+      "url": "https://parktoys.co.il/product/chlypt-chvrp-yshral-6ls535",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T23:01:43.169Z"
+      "updated_at": "2026-12-29T12:14:01.951Z"
     },
     {
       "id": "4864dc52-f3aa-4a3f-8fa7-c0fc598087ad",
-      "slug": "chlypt-chvrp-tl-abyb-026ksa",
+      "slug": "chlypt-chvrp-tl-abyb-zhm7xp",
       "name": "חליפת חורף תל אביב ",
       "name_translations": {},
       "description": "",
@@ -1030,13 +1102,13 @@
       "images": [
         "https://parktoys.co.il/assets/product-enhanced-1794319250702-u3ufh8.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-chvrp-tl-abyb-026ksa",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://parktoys.co.il/product/chlypt-chvrp-tl-abyb-zhm7xp",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T22:57:14.278Z"
+      "updated_at": "2026-12-29T11:42:25.568Z"
     },
     {
       "id": "2f85b02c-e1c3-4c57-980d-fb203cef9cc6",
@@ -1064,7 +1136,7 @@
     },
     {
       "id": "47c3eb57-f9ae-4c86-b582-97864afa8ae6",
-      "slug": "chlypt-chvrp-yrvshlym-eqmyfw",
+      "slug": "chlypt-chvrp-yrvshlym-1f509t",
       "name": "חליפת חורף ירושלים",
       "name_translations": {},
       "description": "",
@@ -1080,11 +1152,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://parktoys.co.il/product/chlypt-chvrp-yrvshlym-eqmyfw",
+      "url": "https://parktoys.co.il/product/chlypt-chvrp-yrvshlym-1f509t",
       "categories": [
         "חליפות כדורגל ארוכות"
       ],
-      "updated_at": "2026-12-10T22:59:32.501Z"
+      "updated_at": "2026-12-29T12:14:53.902Z"
     },
     {
       "id": "04c99d9b-c7db-49a5-ae81-7aeded104240",

@@ -2,109 +2,127 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://parktoys.co.il</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/categories-benefits</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/about</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/contact</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/products</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/cart</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/checkout</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/login</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/account</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/order-success</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/product/:slug</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/category/:slug</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/thank-you</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/privacy</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/terms</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://parktoys.co.il/accessibility</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://parktoys.co.il/product/chlypt-chvrp-ryal-mdryd-035dex</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://parktoys.co.il/product/slslt-hhptavt-e1us2c</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://parktoys.co.il/product/chlypt-kdvrgl-chvrp-brtslvnh-rshmy-vo9mhw</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://parktoys.co.il/product/lytl-lyyb-pts-kvpyp-ktn-shly-k5tqzt</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://parktoys.co.il/product/lytl-lyyb-pts-byyby-pndh-42i42k</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://parktoys.co.il/product/chlypt-chvrp-ryal-mdryd-7zumre</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://parktoys.co.il/product/chlypt-kdvrgl-chvrp-brtslvnh-rshmy-s9eln0</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -205,14 +223,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://parktoys.co.il/product/chlypt-chvrp-pvrtvgl-rshmy-njghjh</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://parktoys.co.il/product/chlypt-chvrp-pvrtvgl-rshmy-86tech</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://parktoys.co.il/product/chlypt-chvrp-brtslvnh-rshmy-rr5oig</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://parktoys.co.il/product/chlypt-chvrp-brtslvnh-rshmy-xxuoon</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -290,7 +308,7 @@
   </url>
   <url>
     <loc>https://parktoys.co.il/product/chlypt-pvtr-yrvshlym-3vn2rh</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -313,14 +331,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://parktoys.co.il/product/chlypt-chvrp-brzyl-35zydx</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://parktoys.co.il/product/chlypt-chvrp-brzyl-p144qm</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://parktoys.co.il/product/chlypt-chvrp-argtynh-jy40so</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://parktoys.co.il/product/chlypt-chvrp-argtynh-wzejo1</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -337,14 +355,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://parktoys.co.il/product/chlypt-chvrp-yshral-ojx453</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://parktoys.co.il/product/chlypt-chvrp-yshral-6ls535</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://parktoys.co.il/product/chlypt-chvrp-tl-abyb-026ksa</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://parktoys.co.il/product/chlypt-chvrp-tl-abyb-zhm7xp</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -355,8 +373,8 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://parktoys.co.il/product/chlypt-chvrp-yrvshlym-eqmyfw</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://parktoys.co.il/product/chlypt-chvrp-yrvshlym-1f509t</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -38,7 +38,7 @@ Description: היכנסו לפארק הצעצועים ומצאו את הלהיט
 - קורקינטים ←
 - רובלוקס ←
 - קלפי פוקימון יפנים מקוריים ←
-0                                    משלוח מהיר לכל הארץ | 3-5 ימי עסקים  משלוח חינם מעל ₪399  איסוף עצמי מראש העין  תשלום מאובטח
+0                                    משלוח מהיר לכל הארץ | 3-5 ימי עסקים  משלוח חינם מעל ₪399  איסוף עצמי מראש העין  תשלום מאובטח    משלוח מהיר לכל הארץ | 3-5 ימי עסקים  משלוח חינם מעל ₪399  איסוף עצמי מראש העין  תשלום מאובטח
 
 ## חליפות כדורגל ארוכות
 
@@ -4422,15 +4422,38 @@ Description: פארק הצעצועים - תודה שפניתם אלינו
 
 ## Product Catalog
 
+### סלסלת ההפתעות
+URL: https://parktoys.co.il/product/slslt-hhptavt-e1us2c
+Price: 80.00 ILS
+Availability: In stock
+
+---
+
+### ליטל לייב פטס - קופיף קטן שלי
+URL: https://parktoys.co.il/product/lytl-lyyb-pts-kvpyp-ktn-shly-k5tqzt
+Price: 230.00 ILS
+Availability: In stock
+
+ליטל לייב פטס - קופיף קטן שלי ליטל לייב פטס - קופיף קטן שלי הוא חיית תינוק אינטראקטיבית מקסימה המגיבה למגע שלך! מראה ומגע ליטל לייב פטס - קופיף קטן שלי יש מראה ריאליסטי עם פנים מקסימות, מגע רך ופרווה רכה! התנהגויות ופעולות לקוף התינוק שלי יש פה מרגש והוא מוצץ את האגודל והאוכל מהבקבוק שלו. ליטל לייב פטס - הידיים של הקופיף קטן שלי יכולות לאחוז, לתפוס ולתלות על דברים כמו הבקבוק שלו! ליטל לייב פטס - קופיף קטן שלי אוהב לשחק ושהמטפלים בו: האכילו אותו, דגדגו אותו ושלחו אותו לישון! מידע נוסף מתאים לגילאים: 3+ שנים ברקוד מוצר: 630996265581
+
+---
+
+### ליטל לייב פטס בייבי פנדה
+URL: https://parktoys.co.il/product/lytl-lyyb-pts-byyby-pndh-42i42k
+Price: 240.00 ILS
+Availability: In stock
+
+---
+
 ### חליפת חורף ריאל מדריד
-URL: https://parktoys.co.il/product/chlypt-chvrp-ryal-mdryd-035dex
+URL: https://parktoys.co.il/product/chlypt-chvrp-ryal-mdryd-7zumre
 Price: 120.00 ILS
 Availability: In stock
 
 ---
 
 ### חליפת כדורגל חורף ברצלונה רשמי 
-URL: https://parktoys.co.il/product/chlypt-kdvrgl-chvrp-brtslvnh-rshmy-vo9mhw
+URL: https://parktoys.co.il/product/chlypt-kdvrgl-chvrp-brtslvnh-rshmy-s9eln0
 Price: 120.00 ILS (sale, was 150.00 ILS)
 Availability: In stock
 
@@ -4557,14 +4580,14 @@ Availability: In stock
 ---
 
 ### חליפת חורף פורטוגל רשמי 
-URL: https://parktoys.co.il/product/chlypt-chvrp-pvrtvgl-rshmy-njghjh
+URL: https://parktoys.co.il/product/chlypt-chvrp-pvrtvgl-rshmy-86tech
 Price: 120.00 ILS (sale, was 179.00 ILS)
 Availability: In stock
 
 ---
 
 ### חליפת חורף ברצלונה רשמי 
-URL: https://parktoys.co.il/product/chlypt-chvrp-brtslvnh-rshmy-rr5oig
+URL: https://parktoys.co.il/product/chlypt-chvrp-brtslvnh-rshmy-xxuoon
 Price: 120.00 ILS (sale, was 179.00 ILS)
 Availability: In stock
 
@@ -4683,14 +4706,14 @@ Availability: In stock
 ---
 
 ### חליפת חורף ברזיל 
-URL: https://parktoys.co.il/product/chlypt-chvrp-brzyl-35zydx
+URL: https://parktoys.co.il/product/chlypt-chvrp-brzyl-p144qm
 Price: 120.00 ILS (sale, was 149.00 ILS)
 Availability: In stock
 
 ---
 
 ### חליפת חורף ארגטינה 
-URL: https://parktoys.co.il/product/chlypt-chvrp-argtynh-jy40so
+URL: https://parktoys.co.il/product/chlypt-chvrp-argtynh-wzejo1
 Price: 120.00 ILS (sale, was 149.00 ILS)
 Availability: In stock
 
@@ -4711,16 +4734,16 @@ Availability: In stock
 ---
 
 ### חליפת חורף ישראל
-URL: https://parktoys.co.il/product/chlypt-chvrp-yshral-ojx453
+URL: https://parktoys.co.il/product/chlypt-chvrp-yshral-6ls535
 Price: 120.00 ILS (sale, was 149.00 ILS)
 Availability: In stock
 
 ---
 
 ### חליפת חורף תל אביב 
-URL: https://parktoys.co.il/product/chlypt-chvrp-tl-abyb-026ksa
+URL: https://parktoys.co.il/product/chlypt-chvrp-tl-abyb-zhm7xp
 Price: 120.00 ILS (sale, was 149.00 ILS)
-Availability: In stock
+Availability: Out of stock
 
 ---
 
@@ -4732,7 +4755,7 @@ Availability: In stock
 ---
 
 ### חליפת חורף ירושלים
-URL: https://parktoys.co.il/product/chlypt-chvrp-yrvshlym-eqmyfw
+URL: https://parktoys.co.il/product/chlypt-chvrp-yrvshlym-1f509t
 Price: 120.00 ILS (sale, was 149.00 ILS)
 Availability: In stock
 

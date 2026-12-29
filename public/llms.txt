@@ -76,10 +76,33 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 584** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+**Total active products: 587** (showing first 200; full catalog at https://parktoys.co.il/products.json)
+
+### סלסלת ההפתעות
+https://parktoys.co.il/product/slslt-hhptavt-e1us2c
+- Price: 80.00 ILS
+- Availability: In stock
+- Description: סלסלת ההפתעות מבית דיאמנט. 5 מתנות בסלסלה אחת.
+- Image: https://parktoys.co.il/assets/product-enhanced-1798462297325-xamw1s.webp
+
+### ליטל לייב פטס - קופיף קטן שלי
+https://parktoys.co.il/product/lytl-lyyb-pts-kvpyp-ktn-shly-k5tqzt
+- Price: 230.00 ILS
+- Availability: In stock
+- Category: בובות/ברבי
+- Description: ליטל לייב פטס - קופיף קטן שלי ליטל לייב פטס - קופיף קטן שלי הוא חיית תינוק אינטראקטיבית מקסימה המגיבה למגע שלך! מראה ומגע ליטל לייב פטס - קופיף קטן שלי יש מראה ריאליסטי עם פנים מקסימות, מגע רך ופרווה רכה! התנהגויות ופעולות לקוף התינוק שלי יש פה מרגש והוא מוצץ את האגודל והאוכל מהבקבוק שלו. ליטל לייב פטס - הידיים של הקופיף קטן שלי יכולות לאחוז, לתפוס ולתלות על דברים כמו הבקבוק שלו! ליטל לייב פטס - קופיף קטן שלי אוהב לשחק ושהמטפלים בו: האכילו אותו, דגדגו אותו ושלחו אותו לישון!
+- Image: https://parktoys.co.il/assets/product-enhanced-1798460889975-kqyuq4.webp
+
+### ליטל לייב פטס בייבי פנדה
+https://parktoys.co.il/product/lytl-lyyb-pts-byyby-pndh-42i42k
+- Price: 240.00 ILS
+- Availability: In stock
+- Category: בובות/ברבי
+- Description: ליטל לייב פטס בייבי פנדה. חיית מחמד אינטראקטיבית רכה מסדרת ליטל לייב פטס. אוכל במבוק, עושה קקי ומשמיע קולות. האכילו דגדגו והשכיבו אותו ליששון עם יותר מ 50 תגובות וצלילים
+- Image: https://parktoys.co.il/assets/product-enhanced-1798460706681-eszo1.webp
 
 ### חליפת חורף ריאל מדריד
-https://parktoys.co.il/product/chlypt-chvrp-ryal-mdryd-035dex
+https://parktoys.co.il/product/chlypt-chvrp-ryal-mdryd-7zumre
 - Price: 120.00 ILS
 - Availability: In stock
 - Category: חליפות כדורגל ארוכות
@@ -87,7 +110,7 @@ https://parktoys.co.il/product/chlypt-chvrp-ryal-mdryd-035dex
 - Image: https://parktoys.co.il/assets/product-1798186784478-7k8jj8.webp
 
 ### חליפת כדורגל חורף ברצלונה רשמי 
-https://parktoys.co.il/product/chlypt-kdvrgl-chvrp-brtslvnh-rshmy-vo9mhw
+https://parktoys.co.il/product/chlypt-kdvrgl-chvrp-brtslvnh-rshmy-s9eln0
 - Price: 120.00 ILS (sale, was 150.00 ILS)
 - Availability: In stock
 - Category: חליפות כדורגל ארוכות
@@ -220,14 +243,14 @@ https://parktoys.co.il/product/gyp-mmvna-bmvv-bmw-kvph-x6-j3fu6m
 - Image: https://parktoys.co.il/assets/product-enhanced-1796659933034-7r1318.webp
 
 ### חליפת חורף פורטוגל רשמי 
-https://parktoys.co.il/product/chlypt-chvrp-pvrtvgl-rshmy-njghjh
+https://parktoys.co.il/product/chlypt-chvrp-pvrtvgl-rshmy-86tech
 - Price: 120.00 ILS (sale, was 179.00 ILS)
 - Availability: In stock
 - Category: חליפות כדורגל ארוכות
 - Image: https://parktoys.co.il/assets/product-enhanced-1796658665177-0dojcl.webp
 
 ### חליפת חורף ברצלונה רשמי 
-https://parktoys.co.il/product/chlypt-chvrp-brtslvnh-rshmy-rr5oig
+https://parktoys.co.il/product/chlypt-chvrp-brtslvnh-rshmy-xxuoon
 - Price: 120.00 ILS (sale, was 179.00 ILS)
 - Availability: In stock
 - Category: חליפות כדורגל ארוכות
@@ -348,14 +371,14 @@ https://parktoys.co.il/product/kvrkynt-palvlym-mktsvay-vyypr-ksvp-slt1yh
 - Image: https://parktoys.co.il/assets/product-1794923467265-chdjui.webp
 
 ### חליפת חורף ברזיל 
-https://parktoys.co.il/product/chlypt-chvrp-brzyl-35zydx
+https://parktoys.co.il/product/chlypt-chvrp-brzyl-p144qm
 - Price: 120.00 ILS (sale, was 149.00 ILS)
 - Availability: In stock
 - Category: חליפות כדורגל ארוכות
 - Image: https://parktoys.co.il/assets/product-enhanced-1795682229083-61vrx5.webp
 
 ### חליפת חורף ארגטינה 
-https://parktoys.co.il/product/chlypt-chvrp-argtynh-jy40so
+https://parktoys.co.il/product/chlypt-chvrp-argtynh-wzejo1
 - Price: 120.00 ILS (sale, was 149.00 ILS)
 - Availability: In stock
 - Category: חליפות כדורגל ארוכות
@@ -377,16 +400,16 @@ https://parktoys.co.il/product/chvltsh-kdvrgl-syty-halnd-9upias
 - Image: https://parktoys.co.il/assets/product-enhanced-1794408166608-4tg5.webp
 
 ### חליפת חורף ישראל
-https://parktoys.co.il/product/chlypt-chvrp-yshral-ojx453
+https://parktoys.co.il/product/chlypt-chvrp-yshral-6ls535
 - Price: 120.00 ILS (sale, was 149.00 ILS)
 - Availability: In stock
 - Category: חליפות כדורגל ארוכות
 - Image: https://parktoys.co.il/assets/product-enhanced-1794319424623-qiuo9l.webp
 
 ### חליפת חורף תל אביב 
-https://parktoys.co.il/product/chlypt-chvrp-tl-abyb-026ksa
+https://parktoys.co.il/product/chlypt-chvrp-tl-abyb-zhm7xp
 - Price: 120.00 ILS (sale, was 149.00 ILS)
-- Availability: In stock
+- Availability: Out of stock
 - Category: חליפות כדורגל ארוכות
 - Image: https://parktoys.co.il/assets/product-enhanced-1794319250702-u3ufh8.webp
 
@@ -398,7 +421,7 @@ https://parktoys.co.il/product/chlypt-chvrp-chyph-hgcbao
 - Image: https://parktoys.co.il/assets/product-enhanced-1794319110894-vfxlbh.webp
 
 ### חליפת חורף ירושלים
-https://parktoys.co.il/product/chlypt-chvrp-yrvshlym-eqmyfw
+https://parktoys.co.il/product/chlypt-chvrp-yrvshlym-1f509t
 - Price: 120.00 ILS (sale, was 149.00 ILS)
 - Availability: In stock
 - Category: חליפות כדורגל ארוכות
@@ -1595,30 +1618,6 @@ https://parktoys.co.il/product/chvvt-trngvlvt-21585-lego-minecraft-i2gg37
 - Category: לגו-lego
 - Description: הצטרפו לחוויה חקלאית, טפלו בתרנגולות וגדלו יבולים עם חוות התרנגולות של LEGO Minecraft (דגם 21585), צעצוע מושלם לילדים וילדות מגיל 7 ומעלה המאתגר אתכם לטפל בתרנגולת ובאפרוח יחד עם מיני דמות של "חובב תרנגולות", וכל זאת תוך התמודדות עם שועל רעב וזומבי תינוק שאוהב לרכוב על תרנגולות; בנו לול המעוצב כתרנגולת ענקית עם כנפיים זזות ומכלאה קדמית עם שער נפתח, הפעילו את המנגנון המטיל ביצים מאחור ומשחרר זרעים מהפה לתוך מיכל האכלה מתכוונן, ותיהנו ממשחק עשיר באביזרים כמו לפידים, חציר, תנור מעשנת, ביצים, זרעים
 - Image: https://parktoys.co.il/assets/product-enhanced-1785948896773-jbwks.webp
-
-### שפן חמוד 31162 LEGO Creator 3 in 1 
-https://parktoys.co.il/product/shpn-chmvd-31162-lego-creator-3-in-1-uka7g8
-- Price: 119.00 ILS
-- Availability: In stock
-- Category: לגו-lego
-- Description: העניקו לילדכם מגיל 8 ומעלה להנות מהרפתקאות כיפיות עם ערכת ארנב חמוד LEGO® Creator 3in1 (31162). ערכת המשחק כוללת צעצוע של ארנב עם ראש, אוזניים, רגליים קדמיות ואחוריות שניתן להזיז, ויכול לעמוד על 2 או 4 רגליים. הערכה כוללת גם חמניה וגזר. בנות ובנים יכולים לבנות 3 דגמים שונים של חיות עם אותה חבילת אבני בנייה: דגם ארנב חמוד עם חמניה וגזר, צעצוע של למה עם דשא ירוק וחצי גזר, ודגם של כלב ים עם פיסת קרח ודג. כל שלושת הסצנות האלה יהפכו למתנה נהדרת לילדים למשחק חוויתי ומהנה.
-- Image: https://parktoys.co.il/assets/product-enhanced-1785947170213-to55hg.webp
-
-### טוקאן טרופי LEGO Creator 3 in 1 31173
-https://parktoys.co.il/product/tvkan-trvpy-lego-creator-3-in-1-31173-cgl5w9
-- Price: 89.00 ILS
-- Availability: In stock
-- Category: לגו-lego
-- Description: חיות בר: טוקאן טרופי LEGO Creator 3 in 1 31173 תיהנו מכיף טרופי עם סט ההרכבה המרהיב LEGO Creator 3in1 - חיות בר: טוקן טרופי (31173). דגם הציפור כולל טוקן צבעוני היושב על ענף מעוטר בפרח גדול ומלון מפוסל, וניתן להזיז לו את הכנפיים, המקור ונוצות הזנב למשחק מגוון ומהנה. הסט מציע שלוש אפשרויות בנייה שונות מאותם חלקים: טוקן מפרקי עם פלח מלון שאפשר להכניס למקור, פרפר צבעוני עם כנפיים ניתנות לכיוון שעף מעל מדשאה ופרח, ודג טרופי עם סנפירים ניתנים לתנועה שמסתובב על גבי מעמד קרקעית ים.
-- Image: https://parktoys.co.il/assets/product-enhanced-1785946565346-66a7do.webp
-
-### פלמינגו ורוד 31170  LEGO Creator 3 in 1 
-https://parktoys.co.il/product/plmyngv-vrvd-31170-lego-creator-3-in-1-5qm0s4
-- Price: 129.00 ILS
-- Availability: In stock
-- Category: לגו-lego
-- Description: פנקו את הילדים הצעירים עם ערכת לגו המביאה איתה יחודיות של חיות ג'ונגל אקזוטיות. אם אתם אוהבים חיות, טבע וצבעים מדהימים זו הערכה בשבילכם. עם צבעים חיים, עיצוב מרהיב ורגליים ארוכות שניתן לכוון, הפלמינגו הזה לא רק יאיר כל חדר – הוא גם יהפוך לחלק מושלם באוסף שלכם! תוכלו לבנות פלמינגו אלגנטי על גזע עץ טרופי, ולאחר מכן לפרק ולהרכיב דג אקולוטל ורוד או תוכי קקדו ורוד. שלושה דגמים שונים בהשראת חיות אקזוטיות המביאות איתן אינסוף כיף ויצירתיות למשחק דימיוני מהנה.
-- Image: https://parktoys.co.il/assets/product-enhanced-1785946357264-vrgbao.webp
 
 ---
 
